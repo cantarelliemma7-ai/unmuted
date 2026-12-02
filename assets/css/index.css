@@ -282,6 +282,11 @@ body {
   padding: 1rem 0;
 }
 
+.page-blocks .block-rectangle-text {
+  width: 100%;
+  max-width: none;
+}
+
 .home-text-section {
   width: 100%;
   padding: 126px 24px 80px 101px;

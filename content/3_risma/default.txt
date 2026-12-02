@@ -26,18 +26,26 @@ Blocks:
     },
     {
         "content": {
-            "level": "h2",
-            "text": "RISMA"
+            "bg_color": "#6DA6D0",
+            "overlay_opacity": 100,
+            "text_color": "#64002f",
+            "width": "1440",
+            "height": 416,
+            "radius": 0,
+            "title": "RISMA",
+            "link": "",
+            "text": "<p>Risma è il nuovo spazio di UNIRSM Design a disposizione degli studenti e della comunità universitaria. Nasce come un luogo aperto e flessibile, pensato per accogliere attività diverse: incontri, talk, workshop, momento di scambio e vendita temporanea dei prodotti nati dalle esperienze didattiche. Un sistema aperto, pensato per rinnovarsi e riconfigurarsi in base agli usi dello spazio, diventando parte attiva dell'identità di RISMA senza invaderla.</p>",
+            "image": []
         },
-        "id": "35ac6252-f171-472c-897b-9fbed2bcfd53",
+        "id": "8a921379-7119-430e-9d94-495316a9c476",
         "isHidden": false,
-        "type": "heading"
+        "type": "rectangle"
     }
 ]
 
 ----
 
-Text: Risma è il nuovo spazio di UNIRSM Design a disposizione degli studenti e della comunità universitaria. Nasce come un luogo aperto e flessibile, pensato per accogliere attività diverse: incontri, talk, workshop, momento di scambio e vendita temporanea dei prodotti nati dalle esperienze didattiche.   Un sistema aperto, pensato per rinnovarsi e riconfigurarsi in base agli usi dello spazio, diventando parte attiva dell'identità di RISMA senza invaderla.
+Text: 
 
 ----
 
