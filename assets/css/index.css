@@ -99,9 +99,10 @@ body {
   color: var(--fg);
   text-decoration: none;
   font-family: "HAL Four Grotesk", sans-serif;
-  font-size: 0.95rem;
+  font-size: 16px;
+  font-weight: 450;
+  font-variation-settings: "wght" 450, "slnt" 0;
   line-height: 1;
-  letter-spacing: 0.04em;
   text-transform: lowercase;
   transition: opacity 0.2s ease;
 }
