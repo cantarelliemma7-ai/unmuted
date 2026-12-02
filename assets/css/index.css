@@ -72,20 +72,27 @@ body {
   text-transform: uppercase;
 }
 
+.site-nav {
+  align-self: flex-end;
+}
+
 .site-nav ul {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
-  gap: 1.75rem;
+  align-items: flex-end;
+  gap: 60px;
   list-style: none;
 }
 
 .site-nav a {
+  display: block;
   color: var(--fg);
   text-decoration: none;
   font-size: 0.95rem;
+  line-height: 1;
   letter-spacing: 0.04em;
   text-transform: lowercase;
+  padding-bottom: 2px;
   transition: opacity 0.2s ease;
 }
 
