@@ -22,3 +22,7 @@ Menu:
 -
   label: about
   link: 'page://nmr3oz1rok707lxb'
+
+----
+
+Logo: - 'file://qmotvea7iqbiyryz'
