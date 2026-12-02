@@ -1,1 +1,24 @@
 Title: unmuted
+
+----
+
+Menu:
+
+-
+  label: risma
+  link: 'page://nmr3oz1rok707lxb'
+-
+  label: events
+  link: 'page://nmr3oz1rok707lxb'
+-
+  label: shop
+  link: 'page://nmr3oz1rok707lxb'
+-
+  label: podcast
+  link: 'page://nmr3oz1rok707lxb'
+-
+  label: gallery
+  link: 'page://nmr3oz1rok707lxb'
+-
+  label: about
+  link: 'page://nmr3oz1rok707lxb'

@@ -25,6 +25,15 @@ fields:
         required: true
         width: 1/2
 
+  logo:
+    label: Logo del sito
+    type: filepicker
+    multiple: false
+    layout: cards
+    size: small
+    empty: Nessun logo selezionato
+    help: Carica o seleziona il file del logo (es. SVG, PNG o WebP).
+
 tabs:
   pages:
     label: Pagine
@@ -37,3 +46,9 @@ tabs:
     icon: bars
     fields:
       - menu
+
+  settings:
+    label: Impostazioni
+    icon: cog
+    fields:
+      - logo
