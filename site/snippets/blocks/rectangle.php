@@ -68,16 +68,7 @@ $href = $linkUrl ? ' href="' . esc($linkUrl, 'attr') . '"' : '';
   <?php if ($block->title()->isNotEmpty() || $block->text()->isNotEmpty()): ?>
     <div class="block-rectangle-content">
       <?php if ($block->title()->isNotEmpty()): ?>
-        <h2 class="block-rectangle-title" aria-label="<?= $block->title()->esc() ?>">
-          <svg class="block-rectangle-title-svg" viewBox="0 0 1412 107" preserveAspectRatio="xMidYMid meet" role="presentation" aria-hidden="true">
-            <text
-              x="0"
-              y="95"
-              textLength="1412"
-              lengthAdjust="spacingAndGlyphs"
-            ><?= $block->title()->esc() ?></text>
-          </svg>
-        </h2>
+        <h2 class="block-rectangle-title"><?= $block->title()->esc() ?></h2>
       <?php endif ?>
       <?php if ($block->text()->isNotEmpty()): ?>
         <div class="block-rectangle-text"><?= $block->text() ?></div>

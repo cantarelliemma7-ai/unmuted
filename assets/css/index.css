@@ -7,6 +7,16 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "ABC Gravity";
+  src: url("../fonts/ABCGravitySuperfamilyVariableTrial.ttf") format("truetype-variations"),
+       url("../fonts/ABCGravitySuperfamilyVariableTrial.ttf") format("truetype");
+  font-weight: 100 1000;
+  font-stretch: 37.5% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -229,22 +239,14 @@ body {
 .block-rectangle-title {
   width: 100%;
   margin: 0;
-  line-height: 0;
-}
-
-.block-rectangle-title-svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  overflow: visible;
-}
-
-.block-rectangle-title-svg text {
-  fill: currentColor;
-  font-family: inherit;
-  font-size: 118px;
-  font-weight: 700;
-  font-variation-settings: "wght" 700, "slnt" 0;
+  text-align: center;
+  font-family: "ABC Gravity", sans-serif;
+  font-size: 7.9167vw;
+  font-weight: 900;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125, "wght" 900, "slnt" 0;
+  line-height: 0.94;
+  white-space: nowrap;
 }
 
 .block-rectangle-text {
