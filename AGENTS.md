@@ -1,7 +1,7 @@
 # unmuted — Project Guidelines
 
 ## Progetto
-Sito web per eventi podcast **unmuted**, basato su **Kirby CMS 6.0.0** (Plainkit).
+Sito web per eventi podcast **unmuted**, basato su **Kirby CMS 6.0.1** (Plainkit).
 
 ## Regola Git (obbligatoria dopo ogni modifica)
 - Repository remota: `https://github.com/cantarelliemma7-ai/unmuted.git` (remote `origin`, branch `main`).
