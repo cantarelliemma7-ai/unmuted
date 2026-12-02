@@ -27,8 +27,8 @@ body {
   min-height: 100%;
   background: var(--bg);
   color: var(--fg);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  line-height: 1.5;
+  font-family: "HAL Four Grotesk", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.45;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -36,6 +36,9 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  font-size: 20px;
+  font-weight: 450;
+  font-variation-settings: "wght" 450, "slnt" 0;
 }
 
 .site-header {
@@ -241,6 +244,7 @@ body {
   font-family: inherit;
   font-size: 118px;
   font-weight: 700;
+  font-variation-settings: "wght" 700, "slnt" 0;
 }
 
 .block-rectangle-text {
@@ -250,8 +254,11 @@ body {
   justify-content: center;
   text-align: left;
   max-width: 720px;
-  font-size: 1.125rem;
-  line-height: 1.55;
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: 20px;
+  font-weight: 450;
+  font-variation-settings: "wght" 450, "slnt" 0;
+  line-height: 1.45;
   padding: 1rem 0;
 }
 
