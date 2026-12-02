@@ -42,7 +42,7 @@ body {
 
 .site-header-inner {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
   gap: 2rem;
   width: 100%;
@@ -52,7 +52,9 @@ body {
 
 .site-brand {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-end;
+  align-self: flex-end;
+  padding-bottom: 2px;
   text-decoration: none;
   color: var(--fg);
   flex-shrink: 0;
