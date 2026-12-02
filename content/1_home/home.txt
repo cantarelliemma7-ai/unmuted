@@ -16,6 +16,7 @@ Blocks:
     {
         "content": {
             "bg_color": "#64002f",
+            "overlay_opacity": "",
             "text_color": "#0E0E0E",
             "width": "1440",
             "height": 49,
@@ -45,6 +46,23 @@ Blocks:
             ]
         },
         "id": "9d0a308d-f41f-4cec-987c-94b32d5cf778",
+        "isHidden": false,
+        "type": "rectangle"
+    },
+    {
+        "content": {
+            "bg_color": "#6DA6D0",
+            "overlay_opacity": 100,
+            "text_color": "#64002f",
+            "width": "1440",
+            "height": 416,
+            "radius": 0,
+            "title": "SAY THE UNSAID",
+            "link": "page://nmr3oz1rok707lxb",
+            "text": "<p>Vogliamo creare eventi attraverso un podcast che dia voce agli studenti e a chiunque abbia qualcosa da dire. Uno spazio senza filtri, senza giudizi e senza limiti. Un luogo dove le idee prendono voce, le opinioni si incontrano e ogni pensiero può diventare una conversazione. Qui non esistono voci di troppo.  Esistono solo storie ancora da raccontare.</p>",
+            "image": []
+        },
+        "id": "3a6e966a-7436-47c7-b5b4-08fe65514e1d",
         "isHidden": false,
         "type": "rectangle"
     }

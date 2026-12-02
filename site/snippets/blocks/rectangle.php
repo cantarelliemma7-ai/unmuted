@@ -24,10 +24,12 @@ $media   = $block->image()->toFile();
 $isVideo = $media && $media->type() === 'video';
 $linkUrl = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
 
-// Sanitize CSS width value (allow bare numbers as px, or px, %, vw, rem, em, auto)
+// Sanitize CSS width value: treat 1440 / 1440px (Figma artboard width) as full screen 100%
 $widthCss = null;
 if ($rawWidth !== '') {
-  if (preg_match('/^\d+(?:\.\d+)?$/', $rawWidth)) {
+  if ($rawWidth === '1440' || strtolower($rawWidth) === '1440px') {
+    $widthCss = '100%';
+  } elseif (preg_match('/^\d+(?:\.\d+)?$/', $rawWidth)) {
     $widthCss = $rawWidth . 'px';
   } elseif (preg_match('/^(\d+(?:\.\d+)?(?:px|%|vw|rem|em)|auto)$/', $rawWidth)) {
     $widthCss = $rawWidth;
