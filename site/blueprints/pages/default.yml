@@ -1,18 +1,41 @@
 title: Default Page
 
 fields:
+  blocks:
+    label: Blocchi
+    type: blocks
+    pretty: true
+    fieldsets:
+      custom:
+        label: Blocchi custom
+        type: group
+        fieldsets:
+          - rectangle
+      standard:
+        label: Blocchi base
+        type: group
+        fieldsets:
+          - heading
+          - text
+          - image
+          - gallery
+          - video
   text:
+    label: Testo
     type: textarea
-    size: huge
+    size: medium
   pages:
+    label: Sottopagine
     type: pagelist
     templates: default
   files:
+    label: File
     type: filelist
 
 columns:
   - width: 2/3
     fields:
+      - blocks
       - text
   - width: 1/3
     fields:

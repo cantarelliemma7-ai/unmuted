@@ -6,7 +6,7 @@ Menu:
 
 -
   label: risma
-  link: 'page://nmr3oz1rok707lxb'
+  link: 'page://ndg2xyko4lnyttrz'
 -
   label: events
   link: 'page://nmr3oz1rok707lxb'
