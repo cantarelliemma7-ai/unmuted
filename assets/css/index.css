@@ -1,3 +1,12 @@
+@font-face {
+  font-family: "HAL Four Grotesk";
+  src: url("../fonts/HALFourGroteskVariableUnlicensed-Variable.ttf") format("truetype-variations"),
+       url("../fonts/HALFourGroteskVariableUnlicensed-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 *,
 *::before,
 *::after {
@@ -89,6 +98,7 @@ body {
   display: block;
   color: var(--fg);
   text-decoration: none;
+  font-family: "HAL Four Grotesk", sans-serif;
   font-size: 0.95rem;
   line-height: 1;
   letter-spacing: 0.04em;
