@@ -134,12 +134,35 @@ body {
   padding: 0;
 }
 
-.home-hero-stage {
+.home-hero-stage,
+.page-hero-stage {
   position: relative;
   width: 100%;
   height: var(--hero-height, 694px);
   overflow: hidden;
   background-color: #000;
+}
+
+.page-hero-heading-wrap {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 14px;
+}
+
+.page-hero-title {
+  margin: 0;
+  text-align: center;
+  font-family: "ABC Gravity", sans-serif;
+  font-size: 7.9167vw;
+  font-weight: 900;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125, "wght" 900, "slnt" 0;
+  line-height: 0.94;
+  color: var(--sky);
+  white-space: nowrap;
 }
 
 .home-hero-media {
