@@ -237,9 +237,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-self: center;
   text-align: left;
-  width: 100%;
   max-width: 720px;
   font-size: 1.125rem;
   line-height: 1.55;
