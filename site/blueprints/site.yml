@@ -2,4 +2,38 @@ title: Site
 
 fields:
   pages:
+    label: Pagine
     type: pagelist
+
+  menu:
+    label: Voci del menu
+    type: structure
+    help: Aggiungi, rinomina e riordina le voci del menu di navigazione.
+    fields:
+      label:
+        label: Etichetta
+        type: text
+        required: true
+        width: 1/2
+      link:
+        label: Collegamento
+        type: link
+        options:
+          - page
+          - url
+          - anchor
+        required: true
+        width: 1/2
+
+tabs:
+  pages:
+    label: Pagine
+    icon: page
+    fields:
+      - pages
+
+  menu:
+    label: Menu
+    icon: bars
+    fields:
+      - menu
