@@ -266,6 +266,20 @@ body {
   padding: 1rem 0;
 }
 
+.home-text-section {
+  width: 100%;
+  padding: 126px 24px 80px 101px;
+}
+
+.home-text {
+  max-width: 480px;
+  color: var(--burgundy);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
 .page-content h1 {
   font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 600;
@@ -289,6 +303,14 @@ body {
 
   .site-nav ul {
     gap: 1rem;
+  }
+
+  .home-text-section {
+    padding: 64px 14px;
+  }
+
+  .home-text {
+    margin: 0 auto;
   }
 
   .site-main,

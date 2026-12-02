@@ -83,8 +83,8 @@ if ($heroRect) {
 <?php endif ?>
 
 <?php if ($page->text()->isNotEmpty()): ?>
-  <section class="page-content">
-    <div class="page-text">
+  <section class="home-text-section">
+    <div class="home-text">
       <?= $page->text()->kt() ?>
     </div>
   </section>
