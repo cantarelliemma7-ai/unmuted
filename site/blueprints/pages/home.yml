@@ -1,0 +1,24 @@
+title: Home
+
+fields:
+  headline:
+    label: Titolo homepage
+    type: text
+    placeholder: unmuted
+    help: Titolo principale visualizzato sotto il menu nella homepage.
+  text:
+    label: Testo
+    type: textarea
+    size: medium
+  files:
+    label: File
+    type: filelist
+
+columns:
+  - width: 2/3
+    fields:
+      - headline
+      - text
+  - width: 1/3
+    fields:
+      - files

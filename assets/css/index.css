@@ -90,6 +90,17 @@ body {
   padding: 3rem 2.5rem;
 }
 
+.home-hero {
+  padding: 2rem 0 3rem;
+}
+
+.home-title {
+  font-size: clamp(3rem, 12vw, 9rem);
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
 .page-content h1 {
   font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 600;
