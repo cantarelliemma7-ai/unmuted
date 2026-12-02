@@ -32,9 +32,10 @@ Blocks:
     {
         "content": {
             "bg_color": "#64002f",
+            "overlay_opacity": 65,
             "text_color": "#0E0E0E",
             "width": "1440",
-            "height": 743,
+            "height": 694,
             "radius": 0,
             "title": "",
             "link": "",
