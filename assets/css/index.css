@@ -26,10 +26,13 @@
 }
 
 :root {
-  --bg: #0e0e0e;
-  --fg: #f5f4ef;
-  --muted: #a1a19a;
-  --border: rgba(245, 244, 239, 0.14);
+  --bg: #fcfaf2;
+  --cream: #fcfaf2;
+  --fg: #0e0e0e;
+  --burgundy: #64002f;
+  --sky: #6da6d0;
+  --muted: #5c5a54;
+  --border: rgba(14, 14, 14, 0.14);
 }
 
 html,
@@ -77,7 +80,7 @@ body {
   align-items: flex-end;
   align-self: flex-end;
   text-decoration: none;
-  color: var(--fg);
+  color: var(--cream);
   flex-shrink: 0;
 }
 
@@ -109,7 +112,7 @@ body {
 
 .site-nav a {
   display: block;
-  color: var(--fg);
+  color: var(--cream);
   text-decoration: none;
   font-family: "HAL Four Grotesk", sans-serif;
   font-size: 16px;
@@ -120,9 +123,8 @@ body {
   transition: opacity 0.2s ease;
 }
 
-.site-nav a:hover,
-.site-nav a[aria-current="page"] {
-  opacity: 0.65;
+.site-nav a:hover {
+  opacity: 0.72;
 }
 
 .site-main {
