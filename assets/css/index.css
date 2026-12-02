@@ -115,6 +115,55 @@ body {
   height: auto;
 }
 
+.home-blocks {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 1412px;
+  margin: 0 auto;
+}
+
+.block-rectangle {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  width: var(--rect-width, 100%);
+  max-width: 100%;
+  min-height: var(--rect-height, 280px);
+  background-color: var(--rect-bg, #6da6d0);
+  color: var(--rect-fg, #0e0e0e);
+  border-radius: var(--rect-radius, 0px);
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.block-rectangle-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.block-rectangle-content {
+  position: relative;
+  z-index: 1;
+  padding: 2rem;
+}
+
+.block-rectangle-title {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.block-rectangle-text {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
 .page-content h1 {
   font-size: clamp(2rem, 4vw, 3.25rem);
   font-weight: 600;

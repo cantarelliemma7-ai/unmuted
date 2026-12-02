@@ -1,0 +1,57 @@
+name: Rettangolo
+icon: box
+preview: fields
+wysiwyg: true
+fields:
+  bg_color:
+    label: Colore di sfondo
+    type: color
+    format: hex
+    alpha: true
+    default: "#6DA6D0"
+    width: 1/2
+  text_color:
+    label: Colore testo
+    type: color
+    format: hex
+    default: "#0E0E0E"
+    width: 1/2
+  width:
+    label: Larghezza
+    type: text
+    placeholder: "100% oppure 600px"
+    width: 1/3
+  height:
+    label: Altezza
+    type: number
+    after: px
+    placeholder: "360"
+    width: 1/3
+  radius:
+    label: Bordi arrotondati
+    type: number
+    after: px
+    default: 0
+    width: 1/3
+  title:
+    label: Titolo (opzionale)
+    type: text
+    width: 1/2
+  link:
+    label: Collegamento (opzionale)
+    type: link
+    options:
+      - page
+      - url
+      - anchor
+    width: 1/2
+  text:
+    label: Testo (opzionale)
+    type: writer
+    inline: false
+  image:
+    label: Immagine (opzionale)
+    type: filepicker
+    multiple: false
+    layout: cards
+    size: small

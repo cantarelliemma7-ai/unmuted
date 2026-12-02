@@ -17,6 +17,12 @@
   </section>
 <?php endif ?>
 
+<?php if ($page->blocks()->isNotEmpty()): ?>
+  <section class="home-blocks">
+    <?= $page->blocks()->toBlocks() ?>
+  </section>
+<?php endif ?>
+
 <?php if ($page->text()->isNotEmpty()): ?>
   <section class="page-content">
     <div class="page-text">
