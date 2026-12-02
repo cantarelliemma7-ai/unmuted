@@ -74,6 +74,20 @@ if (PHP_OS_FAMILY === 'Windows' && stripos(__DIR__, 'OneDrive') !== false) {
 		'cache' => $localCache,
 		'media' => $localMedia,
 	];
+
+	// Before Panel/API write requests on Windows OneDrive, clear any ReadOnly
+	// attributes that OneDrive Cloud Files sync may have re-applied to content folders.
+	$method = strtoupper($_SERVER['REQUEST_METHOD'] ?? 'GET');
+	if (in_array($method, ['POST', 'PATCH', 'PUT', 'DELETE'], true)) {
+		$contentDir  = __DIR__ . DIRECTORY_SEPARATOR . 'content';
+		$accountsDir = __DIR__ . DIRECTORY_SEPARATOR . 'site' . DIRECTORY_SEPARATOR . 'accounts';
+		@exec(
+			'attrib -R ' . escapeshellarg($contentDir) . ' /D'
+			. ' & attrib -R ' . escapeshellarg($contentDir . DIRECTORY_SEPARATOR . '*') . ' /S /D'
+			. ' & attrib -R ' . escapeshellarg($accountsDir) . ' /D'
+		);
+		clearstatcache();
+	}
 }
 
 echo (new Kirby($config))->render();
