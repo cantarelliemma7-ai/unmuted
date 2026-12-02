@@ -85,20 +85,34 @@ body {
 .site-main {
   flex: 1;
   width: 100%;
-  max-width: 1200px;
+  max-width: 1440px;
   margin: 0 auto;
-  padding: 3rem 2.5rem;
+  padding: 1.5rem 14px 3rem;
 }
 
 .home-hero {
-  padding: 2rem 0 3rem;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 1rem 0 2.5rem;
 }
 
 .home-title {
+  width: 100%;
+  max-width: 1412px;
   font-size: clamp(3rem, 12vw, 9rem);
   font-weight: 700;
   line-height: 0.95;
   letter-spacing: -0.03em;
+  color: #da06d0;
+}
+
+.home-title-img {
+  display: block;
+  width: 100%;
+  max-width: 1412px;
+  aspect-ratio: 1412 / 78.54;
+  height: auto;
 }
 
 .page-content h1 {

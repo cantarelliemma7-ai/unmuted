@@ -5,7 +5,15 @@ fields:
     label: Titolo homepage
     type: text
     placeholder: unmuted
-    help: Titolo principale visualizzato sotto il menu nella homepage.
+    help: Testo alternativo / titolo principale della homepage.
+  hero_logo:
+    label: Grafica titolo homepage
+    type: filepicker
+    multiple: false
+    layout: cards
+    size: small
+    empty: Nessuna immagine selezionata
+    help: File del logo usato come titolo grande sotto il menu (1412 × 78,54 px).
   text:
     label: Testo
     type: textarea
@@ -18,6 +26,7 @@ columns:
   - width: 2/3
     fields:
       - headline
+      - hero_logo
       - text
   - width: 1/3
     fields:

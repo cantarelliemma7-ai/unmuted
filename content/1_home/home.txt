@@ -6,6 +6,12 @@ Headline: unmuted
 
 ----
 
+Hero_logo:
+
+- 'file://h3r0t1tl3unmut3d'
+
+----
+
 Text: 
 
 ----
