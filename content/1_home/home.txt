@@ -28,6 +28,24 @@ Blocks:
         "id": "0a645ea4-395d-47a1-8764-85916057249f",
         "isHidden": false,
         "type": "rectangle"
+    },
+    {
+        "content": {
+            "bg_color": "#64002f",
+            "text_color": "#0E0E0E",
+            "width": "1440",
+            "height": 743,
+            "radius": 0,
+            "title": "",
+            "link": "",
+            "text": "",
+            "image": [
+                "file://lzukezppkfxitgdn"
+            ]
+        },
+        "id": "9d0a308d-f41f-4cec-987c-94b32d5cf778",
+        "isHidden": false,
+        "type": "rectangle"
     }
 ]
 

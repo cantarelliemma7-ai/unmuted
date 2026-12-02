@@ -34,8 +34,37 @@ if (PHP_OS_FAMILY === 'Windows' && stripos(__DIR__, 'OneDrive') !== false) {
 			is_file($file)
 		) {
 			$mime = \Kirby\Filesystem\Mime::type($file) ?: 'application/octet-stream';
+			$size = filesize($file);
 			header('Content-Type: ' . $mime);
-			header('Content-Length: ' . filesize($file));
+			header('Accept-Ranges: bytes');
+
+			if (isset($_SERVER['HTTP_RANGE']) && preg_match('/bytes=(\d+)-(\d*)/', $_SERVER['HTTP_RANGE'], $m)) {
+				$start  = (int)$m[1];
+				$end    = $m[2] !== '' ? min((int)$m[2], $size - 1) : $size - 1;
+				$length = max(0, $end - $start + 1);
+
+				http_response_code(206);
+				header("Content-Range: bytes {$start}-{$end}/{$size}");
+				header('Content-Length: ' . $length);
+
+				$fp = fopen($file, 'rb');
+				if ($fp !== false) {
+					fseek($fp, $start);
+					$remaining = $length;
+					while ($remaining > 0 && !feof($fp)) {
+						$chunk = fread($fp, min(65536, $remaining));
+						if ($chunk === false) {
+							break;
+						}
+						echo $chunk;
+						$remaining -= strlen($chunk);
+					}
+					fclose($fp);
+				}
+				exit;
+			}
+
+			header('Content-Length: ' . $size);
 			readfile($file);
 			exit;
 		}

@@ -4,22 +4,31 @@ preview: fields
 wysiwyg: true
 fields:
   bg_color:
-    label: Colore di sfondo
+    label: Colore di sfondo / overlay
     type: color
     format: hex
     alpha: true
     default: "#6DA6D0"
-    width: 1/2
+    width: 1/3
+  overlay_opacity:
+    label: Opacità overlay
+    type: number
+    min: 0
+    max: 100
+    default: 65
+    after: "%"
+    help: Trasparenza del colore sovrapposto a video o immagini.
+    width: 1/3
   text_color:
     label: Colore testo
     type: color
     format: hex
     default: "#0E0E0E"
-    width: 1/2
+    width: 1/3
   width:
     label: Larghezza
     type: text
-    placeholder: "100% oppure 600px"
+    placeholder: "100% oppure 1440px"
     width: 1/3
   height:
     label: Altezza
@@ -50,7 +59,7 @@ fields:
     type: writer
     inline: false
   image:
-    label: Immagine (opzionale)
+    label: Immagine o Video (opzionale)
     type: filepicker
     multiple: false
     layout: cards

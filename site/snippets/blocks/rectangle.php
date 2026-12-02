@@ -11,11 +11,18 @@ if (!preg_match('/^#[0-9a-fA-F]{3,8}$/', $textColor)) {
   $textColor = '#0E0E0E';
 }
 
-$rawWidth  = trim((string)$block->width()->value());
-$height    = $block->height()->isNotEmpty() ? (float)$block->height()->value() : null;
-$radius    = $block->radius()->isNotEmpty() ? (float)$block->radius()->value() : 0;
-$image     = $block->image()->toFile();
-$linkUrl   = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
+$rawWidth = trim((string)$block->width()->value());
+$height   = $block->height()->isNotEmpty() ? (float)$block->height()->value() : null;
+$radius   = $block->radius()->isNotEmpty() ? (float)$block->radius()->value() : 0;
+
+$overlayPct = $block->overlay_opacity()->isNotEmpty()
+  ? max(0, min(100, (float)$block->overlay_opacity()->value()))
+  : 65;
+$overlayOpacity = round($overlayPct / 100, 4);
+
+$media   = $block->image()->toFile();
+$isVideo = $media && $media->type() === 'video';
+$linkUrl = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
 
 // Sanitize CSS width value (allow bare numbers as px, or px, %, vw, rem, em, auto)
 $widthCss = null;
@@ -31,6 +38,7 @@ $styles = [
   '--rect-bg: ' . $bgColor,
   '--rect-fg: ' . $textColor,
   '--rect-radius: ' . $radius . 'px',
+  '--rect-overlay-opacity: ' . $overlayOpacity,
 ];
 
 if ($widthCss !== null) {
@@ -44,9 +52,15 @@ if ($height !== null && $height > 0) {
 $tag  = $linkUrl ? 'a' : 'div';
 $href = $linkUrl ? ' href="' . esc($linkUrl, 'attr') . '"' : '';
 ?>
-<<?= $tag ?><?= $href ?> class="block-rectangle<?= $image ? ' has-image' : '' ?>" style="<?= implode('; ', $styles) ?>">
-  <?php if ($image): ?>
-    <img src="<?= $image->url() ?>" alt="<?= $block->title()->or($image->alt())->esc() ?>" class="block-rectangle-img">
+<<?= $tag ?><?= $href ?> class="block-rectangle<?= $media ? ' has-media' : '' ?><?= $isVideo ? ' has-video' : '' ?>" style="<?= implode('; ', $styles) ?>">
+  <?php if ($isVideo): ?>
+    <video class="block-rectangle-media" autoplay muted loop playsinline preload="auto">
+      <source src="<?= $media->url() ?>" type="<?= esc($media->mime(), 'attr') ?>">
+    </video>
+    <div class="block-rectangle-overlay" aria-hidden="true"></div>
+  <?php elseif ($media): ?>
+    <img src="<?= $media->url() ?>" alt="<?= $block->title()->or($media->alt())->esc() ?>" class="block-rectangle-media">
+    <div class="block-rectangle-overlay" aria-hidden="true"></div>
   <?php endif ?>
 
   <?php if ($block->title()->isNotEmpty() || $block->text()->isNotEmpty()): ?>
