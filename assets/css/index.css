@@ -207,12 +207,22 @@ body {
 
 .block-rectangle-title {
   width: 100%;
-  text-align: center;
-  font-size: clamp(2.5rem, 7.9vw, 114px);
-  line-height: 0.94;
-  font-weight: 700;
-  letter-spacing: -0.02em;
   margin: 0;
+  line-height: 0;
+}
+
+.block-rectangle-title-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.block-rectangle-title-svg text {
+  fill: currentColor;
+  font-family: inherit;
+  font-size: 118px;
+  font-weight: 700;
 }
 
 .block-rectangle-text {
