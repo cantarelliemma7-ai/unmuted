@@ -47,14 +47,13 @@ body {
   gap: 2rem;
   width: 100%;
   min-height: var(--header-height, 49px);
-  padding: 0 14px;
+  padding: 0 14px 6px;
 }
 
 .site-brand {
   display: inline-flex;
   align-items: flex-end;
   align-self: flex-end;
-  padding-bottom: 2px;
   text-decoration: none;
   color: var(--fg);
   flex-shrink: 0;
@@ -94,7 +93,6 @@ body {
   line-height: 1;
   letter-spacing: 0.04em;
   text-transform: lowercase;
-  padding-bottom: 2px;
   transition: opacity 0.2s ease;
 }
 
