@@ -6,9 +6,30 @@ Headline: unmuted
 
 ----
 
-Hero_logo:
+Hero-logo: - 'file://h3r0t1tl3unmut3d'
 
-- 'file://h3r0t1tl3unmut3d'
+----
+
+Blocks:
+
+[
+    {
+        "content": {
+            "bg_color": "#64002f",
+            "text_color": "#0E0E0E",
+            "width": "1440",
+            "height": 49,
+            "radius": 0,
+            "title": "",
+            "link": "page://nmr3oz1rok707lxb",
+            "text": "",
+            "image": []
+        },
+        "id": "0a645ea4-395d-47a1-8764-85916057249f",
+        "isHidden": false,
+        "type": "rectangle"
+    }
+]
 
 ----
 

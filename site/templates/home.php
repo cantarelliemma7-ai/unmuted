@@ -1,6 +1,6 @@
 <?php snippet('header') ?>
 
-<?php $heroLogo = $page->hero_logo()->toFile(); ?>
+<?php $heroLogo = $page->content()->get('hero-logo')->or($page->content()->get('hero_logo'))->toFile(); ?>
 <?php if ($heroLogo || $page->headline()->isNotEmpty()): ?>
   <section class="home-hero">
     <h1 class="home-title">
@@ -17,9 +17,16 @@
   </section>
 <?php endif ?>
 
-<?php if ($page->blocks()->isNotEmpty()): ?>
+<?php
+$allBlocks  = $page->blocks()->toBlocks();
+$headerRect = $allBlocks->filterBy('type', 'rectangle')->first();
+$bodyBlocks = $headerRect
+  ? $allBlocks->filter(fn ($block) => $block->id() !== $headerRect->id())
+  : $allBlocks;
+?>
+<?php if ($bodyBlocks->isNotEmpty()): ?>
   <section class="home-blocks">
-    <?= $page->blocks()->toBlocks() ?>
+    <?= $bodyBlocks ?>
   </section>
 <?php endif ?>
 

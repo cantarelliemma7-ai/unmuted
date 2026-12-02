@@ -17,10 +17,14 @@ $radius    = $block->radius()->isNotEmpty() ? (float)$block->radius()->value() :
 $image     = $block->image()->toFile();
 $linkUrl   = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
 
-// Sanitize CSS width value (allow px, %, vw, rem, em, auto)
+// Sanitize CSS width value (allow bare numbers as px, or px, %, vw, rem, em, auto)
 $widthCss = null;
-if ($rawWidth !== '' && preg_match('/^(\d+(?:\.\d+)?(?:px|%|vw|rem|em)|auto)$/', $rawWidth)) {
-  $widthCss = $rawWidth;
+if ($rawWidth !== '') {
+  if (preg_match('/^\d+(?:\.\d+)?$/', $rawWidth)) {
+    $widthCss = $rawWidth . 'px';
+  } elseif (preg_match('/^(\d+(?:\.\d+)?(?:px|%|vw|rem|em)|auto)$/', $rawWidth)) {
+    $widthCss = $rawWidth;
+  }
 }
 
 $styles = [
