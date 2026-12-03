@@ -37,13 +37,15 @@ if ($headerRect) {
 <body>
   <header class="site-header<?= $headerRect ? ' has-rect-bg' : '' ?>"<?= $headerStyles ? ' style="' . implode('; ', $headerStyles) . '"' : '' ?>>
     <div class="site-header-inner">
-      <a class="site-brand" href="<?= $site->url() ?>" aria-label="<?= $site->title()->esc() ?>">
-        <?php if ($logo = $site->logo()->toFile()): ?>
-          <img src="<?= $logo->url() ?>" alt="<?= $site->title()->esc() ?>" class="site-logo">
-        <?php else: ?>
-          <span class="site-title"><?= $site->title()->esc() ?></span>
-        <?php endif ?>
-      </a>
+      <?php if (!$page->isHomePage()): ?>
+        <a class="site-brand" href="<?= $site->url() ?>" aria-label="<?= $site->title()->esc() ?>">
+          <?php if ($logo = $site->logo()->toFile()): ?>
+            <img src="<?= $logo->url() ?>" alt="<?= $site->title()->esc() ?>" class="site-logo">
+          <?php else: ?>
+            <span class="site-title"><?= $site->title()->esc() ?></span>
+          <?php endif ?>
+        </a>
+      <?php endif ?>
 
       <?php $menuItems = $site->menu()->toStructure(); ?>
       <?php if ($menuItems->isNotEmpty()): ?>
