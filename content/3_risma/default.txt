@@ -83,6 +83,23 @@ Blocks:
         "id": "27796127-0ba4-45bf-86e8-103167777685",
         "isHidden": false,
         "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://nxqlnq4cvmr5xiqy"
+            ],
+            "src": "",
+            "alt": "",
+            "caption": "Swag a Risma                                                                09/11 <br>Al termine della tavola rotonda prevista per i  Workshop Autunnali, i partecipanti si sono spostati presso Risma per un momento informale di confronto e aperitivo tra colleghi, sulle note del set di Swag Marino.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "30cbabbb-43e8-41eb-b2fb-bc9d84ccb2ba",
+        "isHidden": false,
+        "type": "image"
     }
 ]
 

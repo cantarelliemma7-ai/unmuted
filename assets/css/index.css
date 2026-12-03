@@ -289,10 +289,9 @@ body {
 }
 
 .event-cards-row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-start;
-  justify-content: flex-start;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
   column-gap: 53px;
   row-gap: 48px;
   width: 100%;
@@ -309,14 +308,14 @@ body {
 
 .event-cards-row .block-event-card {
   margin: 0;
-  max-width: 100%;
+  width: 100%;
+  max-width: none;
 }
 
 .block-event-media {
   display: block;
-  width: 422px;
-  max-width: 100%;
-  height: 378px;
+  width: 100%;
+  aspect-ratio: 422 / 378;
   overflow: hidden;
 }
 
@@ -497,7 +496,19 @@ body {
   text-align: center;
 }
 
+@media (max-width: 1024px) {
+  .event-cards-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 32px;
+  }
+}
+
 @media (max-width: 768px) {
+  .event-cards-row {
+    grid-template-columns: 1fr;
+    padding: 1.5rem 14px;
+  }
+
   .site-header-inner {
     flex-direction: column;
     align-items: flex-start;
