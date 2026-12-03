@@ -65,15 +65,10 @@ if ($heroRect) {
     <?php if ($heroLogo || $page->headline()->isNotEmpty()): ?>
       <div class="home-hero">
         <h1 class="home-title">
-          <?php if ($heroLogo): ?>
-            <img
-              src="<?= $heroLogo->url() ?>"
-              alt="<?= $page->headline()->or($site->title())->esc() ?>"
-              class="home-title-img"
-            >
-          <?php else: ?>
-            <?= $page->headline()->esc() ?>
-          <?php endif ?>
+          <?php snippet('unmuted-wordmark', [
+            'variant' => 'hero',
+            'label'   => $page->headline()->or($site->title())->esc(),
+          ]) ?>
         </h1>
       </div>
     <?php endif ?>

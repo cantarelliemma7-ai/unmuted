@@ -79,11 +79,10 @@ $footerStyles = implode('; ', [
 ]);
 ?>
   <div class="site-footer-wordmark">
-    <img
-      src="<?= url('assets/images/unmuted-footer.png') ?>"
-      alt="<?= $site->title()->esc() ?>"
-      class="site-footer-wordmark-img"
-    >
+    <?php snippet('unmuted-wordmark', [
+      'variant' => 'footer',
+      'label'   => $site->title()->esc(),
+    ]) ?>
   </div>
 
   <footer class="site-footer" style="<?= $footerStyles ?>">
@@ -113,5 +112,6 @@ $footerStyles = implode('; ', [
       <p><?= esc($legalLine) ?></p>
     </div>
   </footer>
+  <?= js('assets/js/wordmark-motion.js', ['defer' => true]) ?>
 </body>
 </html>

@@ -182,11 +182,26 @@ body {
   color: #6da6d0;
 }
 
-.home-title-img {
+.home-title-img,
+.unmuted-wordmark-svg {
   display: block;
   width: 100%;
   aspect-ratio: 1412 / 78.54;
   height: auto;
+  overflow: visible;
+}
+
+.unmuted-wordmark-svg path {
+  fill: currentColor;
+  fill-rule: evenodd;
+}
+
+.unmuted-wordmark-svg--hero {
+  color: var(--sky);
+}
+
+.unmuted-wordmark-svg--footer {
+  color: var(--burgundy);
 }
 
 .page-sticky-hero {
