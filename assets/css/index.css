@@ -345,6 +345,19 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.site-footer-wordmark {
+  width: 100%;
+  padding: 2rem 14px 14px;
+  background-color: var(--bg);
+}
+
+.site-footer-wordmark-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1412 / 78.54;
+  height: auto;
+}
+
 .site-footer {
   width: 100%;
   min-height: var(--footer-height, 96px);

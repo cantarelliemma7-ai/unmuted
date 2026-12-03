@@ -78,6 +78,14 @@ $footerStyles = implode('; ', [
   '--footer-height: ' . $footerH . 'px',
 ]);
 ?>
+  <div class="site-footer-wordmark">
+    <img
+      src="<?= url('assets/images/unmuted-footer.png') ?>"
+      alt="<?= $site->title()->esc() ?>"
+      class="site-footer-wordmark-img"
+    >
+  </div>
+
   <footer class="site-footer" style="<?= $footerStyles ?>">
     <div class="site-footer-top">
       <div class="site-footer-col site-footer-address">
