@@ -17,7 +17,7 @@ Blocks:
             "link": "",
             "text": "",
             "image": [
-                "file://kgps0xwzhixy1ozb"
+                "file://rnc0jmzzi8n7yqxh"
             ]
         },
         "id": "b1736007-50a8-405f-97fc-4684795ec87f",

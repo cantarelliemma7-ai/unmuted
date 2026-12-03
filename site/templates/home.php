@@ -80,18 +80,22 @@ if ($heroRect) {
   </section>
 <?php endif ?>
 
-<?php if ($bodyBlocks->isNotEmpty()): ?>
-  <section class="home-blocks">
-    <?= $bodyBlocks ?>
-  </section>
-<?php endif ?>
+<?php if ($bodyBlocks->isNotEmpty() || $page->text()->isNotEmpty()): ?>
+  <div class="page-scroll-sheet">
+    <?php if ($bodyBlocks->isNotEmpty()): ?>
+      <section class="home-blocks">
+        <?= $bodyBlocks ?>
+      </section>
+    <?php endif ?>
 
-<?php if ($page->text()->isNotEmpty()): ?>
-  <section class="home-text-section">
-    <div class="home-text">
-      <?= $page->text()->kt() ?>
-    </div>
-  </section>
+    <?php if ($page->text()->isNotEmpty()): ?>
+      <section class="home-text-section">
+        <div class="home-text">
+          <?= $page->text()->kt() ?>
+        </div>
+      </section>
+    <?php endif ?>
+  </div>
 <?php endif ?>
 
 <?php snippet('footer') ?>

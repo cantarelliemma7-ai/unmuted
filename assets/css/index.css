@@ -139,7 +139,9 @@ body {
 }
 
 .home-hero-stage {
-  position: relative;
+  position: sticky;
+  top: var(--header-height, 49px);
+  z-index: 0;
   width: 100%;
   height: var(--hero-height, 694px);
   overflow: hidden;
