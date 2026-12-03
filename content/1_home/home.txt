@@ -65,6 +65,23 @@ Blocks:
         "id": "3a6e966a-7436-47c7-b5b4-08fe65514e1d",
         "isHidden": false,
         "type": "rectangle"
+    },
+    {
+        "content": {
+            "bg_color": "#64002f",
+            "overlay_opacity": 100,
+            "text_color": "#fcfaf2",
+            "width": "1440",
+            "height": 96,
+            "radius": 0,
+            "title": "",
+            "link": "",
+            "text": "<p>Via Eugippo 3                                                unmuted@gmail.com                                 IG: scoinquiline</p><p>47890 Città di San Marino                             scoinquiline@gmail.com                            YT: (s)coinquiline</p><p>San Marino                                                                                                                        SP:(s)coinquiline</p><p>___________________________________________________________________________________________________________________</p><p>Privacy Policy | Termini e Condizioni | Supporto e FAQ</p>",
+            "image": []
+        },
+        "id": "4b30d826-3723-4fb2-b8ca-fc8ce4b26c82",
+        "isHidden": false,
+        "type": "rectangle"
     }
 ]
 

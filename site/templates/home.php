@@ -5,8 +5,12 @@ $allBlocks  = $page->blocks()->toBlocks();
 $rectangles = $allBlocks->filterBy('type', 'rectangle');
 $headerRect = $rectangles->nth(0);
 $heroRect   = $rectangles->nth(1);
+$footerRect = $rectangles->filter(function ($b) {
+  $txt = (string)$b->text()->value();
+  return stripos($txt, 'Privacy Policy') !== false || stripos($txt, 'Via Eugippo') !== false;
+})->first();
 
-$usedIds = array_filter([$headerRect?->id(), $heroRect?->id()]);
+$usedIds = array_filter([$headerRect?->id(), $heroRect?->id(), $footerRect?->id()]);
 $bodyBlocks = $allBlocks->filter(fn ($block) => !in_array($block->id(), $usedIds, true));
 
 $heroLogo = $page->content()->get('hero-logo')->or($page->content()->get('hero_logo'))->toFile();
