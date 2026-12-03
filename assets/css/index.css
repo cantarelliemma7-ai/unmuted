@@ -352,7 +352,7 @@ body {
   width: 100%;
   text-align: left;
   font-family: "HAL Four Grotesk", sans-serif;
-  font-size: 25px;
+  font-size: 20px;
   font-weight: 450;
   font-variation-settings: "wght" 450, "slnt" 0;
   line-height: 1.45;
@@ -367,6 +367,7 @@ body {
 .home-text {
   max-width: 480px;
   color: var(--burgundy);
+  font-size: 20px;
   text-align: left;
   display: flex;
   flex-direction: column;
