@@ -40,6 +40,32 @@ Blocks:
         "id": "8a921379-7119-430e-9d94-495316a9c476",
         "isHidden": false,
         "type": "rectangle"
+    },
+    {
+        "content": {
+            "level": "h2",
+            "text": "PAST EVENTS"
+        },
+        "id": "c436e585-d271-4da2-a1a1-0f4bbdfba3fe",
+        "isHidden": false,
+        "type": "heading"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://k80cp5x1cheymlng"
+            ],
+            "src": "",
+            "alt": "",
+            "caption": "Live Coding                                         19/11<br>Una performance audiovisiva di live coding, in cui suono e grafica generativa hanno preso forma e sono stati modificati in tempo reale.",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "dfddf5bf-adf8-4769-a261-c76006367f17",
+        "isHidden": false,
+        "type": "image"
     }
 ]
 

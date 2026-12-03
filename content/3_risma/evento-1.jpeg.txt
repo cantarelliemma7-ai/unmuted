@@ -1,0 +1,5 @@
+Uuid: k80cp5x1cheymlng
+
+----
+
+Template: blocks/image
