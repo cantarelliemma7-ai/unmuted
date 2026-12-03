@@ -3,7 +3,23 @@
 <?php $blocks = $page->blocks()->toBlocks(); ?>
 <?php if ($blocks->isNotEmpty()): ?>
   <section class="page-blocks">
-    <?= $blocks ?>
+    <?php
+    $inImageRow = false;
+    foreach ($blocks as $block):
+      $isImage = $block->type() === 'image';
+      if ($isImage && !$inImageRow):
+        $inImageRow = true;
+        echo '<div class="event-cards-row">';
+      elseif (!$isImage && $inImageRow):
+        $inImageRow = false;
+        echo '</div>';
+      endif;
+      echo $block;
+    endforeach;
+    if ($inImageRow):
+      echo '</div>';
+    endif;
+    ?>
   </section>
 <?php else: ?>
   <section class="page-content">

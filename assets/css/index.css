@@ -288,12 +288,28 @@ body {
   max-width: none;
 }
 
+.event-cards-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  column-gap: 53px;
+  row-gap: 48px;
+  width: 100%;
+  padding: 2rem 34px;
+}
+
 .block-event-card {
   align-self: flex-start;
   width: 422px;
   max-width: calc(100% - 68px);
   margin: 2rem 0 2rem 34px;
   color: var(--burgundy);
+}
+
+.event-cards-row .block-event-card {
+  margin: 0;
+  max-width: 100%;
 }
 
 .block-event-media {

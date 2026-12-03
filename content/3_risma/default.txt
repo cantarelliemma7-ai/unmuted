@@ -66,6 +66,23 @@ Blocks:
         "id": "dfddf5bf-adf8-4769-a261-c76006367f17",
         "isHidden": false,
         "type": "image"
+    },
+    {
+        "content": {
+            "location": "kirby",
+            "image": [
+                "file://5oemt3racejzil2z"
+            ],
+            "src": "",
+            "alt": "",
+            "caption": "Design for children                                 16/11<br>Giorgio Camuffo è stato ospite di RISMA per un incontro dedicato al rapporto tra design, infanzia, educazione e immaginazione, moderato da Elena Brigi<br>",
+            "link": "",
+            "ratio": "",
+            "crop": "false"
+        },
+        "id": "27796127-0ba4-45bf-86e8-103167777685",
+        "isHidden": false,
+        "type": "image"
     }
 ]
 
