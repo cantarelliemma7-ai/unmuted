@@ -25,11 +25,14 @@
     let activeDomIdx = -1;
     let activeBaseIdx = 0;
     let rafId = null;
+    let isPointerDown = false;
     let isDragging = false;
+    let activePointerId = null;
     let dragStartX = 0;
     let dragStartTarget = 0;
     let lastDragX = 0;
     let dragVelocity = 0;
+    let suppressNextClick = false;
     let initialized = false;
 
     // Keep offset seamlessly inside the middle copy [-2 * loopWidth, -loopWidth)
@@ -169,19 +172,31 @@
       startLoop();
     }, { passive: false });
 
-    // Pointer / mouse / touch drag with momentum
+    // Pointer / mouse / touch drag with momentum (only capture pointer once dragged > 6px
+    // so normal clicks on product <a> links navigate directly to the product detail page)
     viewport.addEventListener('pointerdown', (e) => {
-      isDragging = true;
+      if (e.button !== 0 && e.pointerType === 'mouse') return;
+      isPointerDown = true;
+      isDragging = false;
+      activePointerId = e.pointerId;
       dragStartX = e.clientX;
       lastDragX = e.clientX;
       dragStartTarget = targetX;
       dragVelocity = 0;
-      viewport.setPointerCapture(e.pointerId);
+      suppressNextClick = false;
     });
 
     viewport.addEventListener('pointermove', (e) => {
-      if (!isDragging) return;
+      if (!isPointerDown) return;
       const dx = e.clientX - dragStartX;
+      if (!isDragging && Math.abs(dx) > 6) {
+        isDragging = true;
+        suppressNextClick = true;
+        if (activePointerId !== null) {
+          try { viewport.setPointerCapture(activePointerId); } catch (_) {}
+        }
+      }
+      if (!isDragging) return;
       dragVelocity = e.clientX - lastDragX;
       lastDragX = e.clientX;
       targetX = dragStartTarget + dx;
@@ -189,28 +204,28 @@
     });
 
     const endDrag = () => {
-      if (!isDragging) return;
-      isDragging = false;
-      if (Math.abs(dragVelocity) > 1.5) {
-        targetX += dragVelocity * 10;
-        startLoop();
+      if (!isPointerDown) return;
+      if (isDragging && activePointerId !== null) {
+        try { viewport.releasePointerCapture(activePointerId); } catch (_) {}
+        if (Math.abs(dragVelocity) > 1.5) {
+          targetX += dragVelocity * 10;
+          startLoop();
+        }
       }
+      isPointerDown = false;
+      isDragging = false;
+      activePointerId = null;
     };
 
     viewport.addEventListener('pointerup', endDrag);
     viewport.addEventListener('pointercancel', endDrag);
 
-    // Click on non-active card centers it
+    // Prevent accidental navigation right after a horizontal drag, otherwise allow normal link navigation
     cards.forEach((card) => {
       card.addEventListener('click', (e) => {
-        if (Math.abs(lastDragX - dragStartX) > 8) {
+        if (suppressNextClick) {
           e.preventDefault();
-          return;
-        }
-        const idx = Number(card.dataset.index);
-        if (idx !== activeBaseIdx) {
-          e.preventDefault();
-          centerOnBaseIndex(idx);
+          suppressNextClick = false;
         }
       });
     });
