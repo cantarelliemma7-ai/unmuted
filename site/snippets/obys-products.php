@@ -48,7 +48,7 @@ $presets = ['portrait', 'landscape', 'square', 'tall', 'square-lg'];
 
     <div class="obys-products-viewport" role="region" aria-label="Prodotti">
       <div class="obys-products-track" data-obys-track>
-        <?php for ($copy = 0; $copy < 2; $copy++): ?>
+        <?php for ($copy = 0; $copy < 3; $copy++): ?>
           <?php foreach ($products as $index => $block): ?>
             <?php
             $image  = $block->image()->toFile();
@@ -70,10 +70,10 @@ $presets = ['portrait', 'landscape', 'square', 'tall', 'square-lg'];
               data-price="<?= esc($price, 'attr') ?>"
               data-badge="<?= esc($badge, 'attr') ?>"
               data-desc="<?= esc($desc, 'attr') ?>"
-              <?= $copy > 0 ? 'aria-hidden="true"' : '' ?>
+              <?= $copy !== 1 ? 'aria-hidden="true"' : '' ?>
             >
               <?php if ($link): ?>
-                <a href="<?= esc($link, 'attr') ?>" class="obys-product-frame" tabindex="<?= $copy === 0 ? '0' : '-1' ?>">
+                <a href="<?= esc($link, 'attr') ?>" class="obys-product-frame" tabindex="<?= $copy === 1 ? '0' : '-1' ?>">
               <?php else: ?>
                 <div class="obys-product-frame">
               <?php endif ?>
