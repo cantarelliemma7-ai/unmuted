@@ -121,7 +121,7 @@ Layout:
                             "title": "Live Coding",
                             "date": "19/11",
                             "location": "",
-                            "link": "",
+                            "link": "page://re1livecoding001",
                             "description": "<p>Una performance audiovisiva di live coding, in cui suono e grafica generativa hanno preso forma e sono stati modificati in tempo reale.</p>"
                         },
                         "id": "dfddf5bf-adf8-4769-a261-c76006367f17",
@@ -142,7 +142,7 @@ Layout:
                             "title": "Design for children",
                             "date": "16/11",
                             "location": "",
-                            "link": "",
+                            "link": "page://re2designchild02",
                             "description": "<p>Giorgio Camuffo è stato ospite di RISMA per un incontro dedicato al rapporto tra design, infanzia, educazione e immaginazione, moderato da Elena Brigi</p>"
                         },
                         "id": "27796127-0ba4-45bf-86e8-103167777685",
@@ -163,7 +163,7 @@ Layout:
                             "title": "Swag a Risma",
                             "date": "09/11",
                             "location": "",
-                            "link": "",
+                            "link": "page://re3swagarisma003",
                             "description": "<p>Al termine della tavola rotonda prevista per i Workshop Autunnali, i partecipanti si sono spostati presso Risma per un momento informale di confronto e aperitivo tra colleghi, sulle note del set di Swag Marino.</p>"
                         },
                         "id": "30cbabbb-43e8-41eb-b2fb-bc9d84ccb2ba",

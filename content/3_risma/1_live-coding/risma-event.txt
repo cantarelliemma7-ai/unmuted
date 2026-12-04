@@ -1,0 +1,25 @@
+Title: Live Coding
+
+----
+
+Cover: - file://rf1livecoding001
+
+----
+
+Date: 19/11
+
+----
+
+Location: RISMA — San Marino
+
+----
+
+Description: <p>Una performance audiovisiva di live coding, in cui suono e grafica generativa hanno preso forma e sono stati modificati in tempo reale.</p>
+
+----
+
+Layout: []
+
+----
+
+Uuid: re1livecoding001
