@@ -1,0 +1,43 @@
+name: Episodio Podcast
+icon: audio
+preview: fields
+wysiwyg: true
+fields:
+  number:
+    label: Numero episodio
+    type: text
+    placeholder: "es. EP.5"
+    width: 1/4
+  title:
+    label: Titolo episodio
+    type: text
+    required: true
+    placeholder: "es. SWAGgando"
+    width: 1/2
+  date:
+    label: Data uscita
+    type: text
+    placeholder: "es. 25/05/2026"
+    width: 1/4
+  guests:
+    label: Ospiti (opzionale)
+    type: text
+    placeholder: "es. SWAG MARINO"
+    width: 1/2
+  audio_url:
+    label: Link ascolto (Spotify / YouTube / URL)
+    type: link
+    options:
+      - url
+      - page
+    width: 1/2
+  description:
+    label: Descrizione
+    type: writer
+    inline: false
+  cover:
+    label: Copertina episodio (opzionale)
+    type: filepicker
+    multiple: false
+    layout: cards
+    size: small

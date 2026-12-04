@@ -75,13 +75,16 @@ if ($heroRect) {
   </section>
 <?php endif ?>
 
-<?php if ($bodyBlocks->isNotEmpty() || $page->text()->isNotEmpty()): ?>
+<?php $layouts = $page->layout()->toLayouts(); ?>
+<?php if ($bodyBlocks->isNotEmpty() || $layouts->isNotEmpty() || $page->text()->isNotEmpty()): ?>
   <div class="page-scroll-sheet">
     <?php if ($bodyBlocks->isNotEmpty()): ?>
       <section class="home-blocks">
         <?= $bodyBlocks ?>
       </section>
     <?php endif ?>
+
+    <?php snippet('layout', ['layouts' => $layouts]) ?>
 
     <?php if ($page->text()->isNotEmpty()): ?>
       <section class="home-text-section">

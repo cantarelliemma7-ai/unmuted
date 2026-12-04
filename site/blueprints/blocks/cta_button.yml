@@ -1,0 +1,38 @@
+name: Pulsante CTA
+icon: url
+preview: fields
+wysiwyg: true
+fields:
+  label:
+    label: Testo pulsante
+    type: text
+    required: true
+    placeholder: "es. Ascolta l'episodio"
+    width: 1/2
+  link:
+    label: Collegamento
+    type: link
+    required: true
+    options:
+      - page
+      - url
+      - anchor
+    width: 1/2
+  variant:
+    label: Stile pulsante
+    type: select
+    default: burgundy
+    width: 1/2
+    options:
+      burgundy: "Pieno Bordeaux (#64002f)"
+      sky: "Pieno Azzurro (#6DA6D0)"
+      outline: "Solo Bordo Bordeaux"
+  align:
+    label: Allineamento
+    type: select
+    default: left
+    width: 1/2
+    options:
+      left: Sinistra
+      center: Centrato
+      right: Destra

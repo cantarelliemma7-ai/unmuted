@@ -1,0 +1,72 @@
+label: Layout a colonne
+type: layout
+pretty: true
+help: Costruisci sezioni su più colonne scegliendo il layout (1, 2, 3 o 4 colonne) e inserendo i blocchi custom di unmuted.
+layouts:
+  - "1/1"
+  - "1/2, 1/2"
+  - "1/3, 1/3, 1/3"
+  - "1/3, 2/3"
+  - "2/3, 1/3"
+  - "1/4, 1/4, 1/4, 1/4"
+settings:
+  fields:
+    background:
+      label: Sfondo fascia
+      type: select
+      default: cream
+      width: 1/2
+      options:
+        cream: "Crema (#fcfaf2)"
+        sky: "Azzurro (#6DA6D0)"
+        burgundy: "Bordeaux (#64002f)"
+        transparent: "Trasparente"
+    padding_x:
+      label: Margini laterali
+      type: select
+      default: "34"
+      width: 1/2
+      options:
+        "0": "Nessuno (tutta larghezza 0px)"
+        "14": "Stretto (14px)"
+        "34": "Griglia card (34px)"
+    gap:
+      label: Distanza tra colonne
+      type: select
+      default: "53"
+      width: 1/2
+      options:
+        "0": "Nessuna (0px)"
+        "14": "14px"
+        "34": "34px"
+        "53": "53px (griglia eventi)"
+    padding_y:
+      label: Spaziatura verticale
+      type: select
+      default: medium
+      width: 1/2
+      options:
+        none: "Nessuna (0px)"
+        small: "Piccola (24px)"
+        medium: "Media (48px)"
+        large: "Ampia (96px)"
+fieldsets:
+  custom:
+    label: Blocchi custom unmuted
+    type: group
+    fieldsets:
+      - rectangle
+      - event_card
+      - podcast_episode
+      - section_title
+      - product_card
+      - cta_button
+  standard:
+    label: Blocchi base
+    type: group
+    fieldsets:
+      - heading
+      - text
+      - image
+      - gallery
+      - video

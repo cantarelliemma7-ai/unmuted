@@ -1,0 +1,33 @@
+name: Titolo Sezione
+icon: headline
+preview: fields
+wysiwyg: true
+fields:
+  text:
+    label: Testo del titolo
+    type: text
+    required: true
+    placeholder: "es. PAST EVENTS"
+  style:
+    label: Stile tipografico
+    type: select
+    default: wide-black
+    width: 1/3
+    options:
+      wide-black: "Display Grande (ABC Gravity Wide Black 114px)"
+      wide-ultra: "Sottotitolo (ABC Gravity Wide Ultra 30px)"
+  align:
+    label: Allineamento
+    type: select
+    default: center
+    width: 1/3
+    options:
+      center: Centrato
+      left: Sinistra
+      right: Destra
+  color:
+    label: Colore testo
+    type: color
+    format: hex
+    default: "#64002f"
+    width: 1/3
