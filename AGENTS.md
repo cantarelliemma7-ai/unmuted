@@ -12,7 +12,7 @@ Sito web per eventi podcast **unmuted**, basato su **Kirby CMS 6.0.1** (Plainkit
   4. Eseguire sempre `git push origin main` per sincronizzare subito la repository su GitHub.
 
 ## Regole di layout globali (valide per tutte le pagine attuali e future)
-- **Header sticky (`49px`, `#64002f`):** logo a sinistra (`187px`, `14px` da sinistra, `6px` dal basso, nascosto solo sulla Home) e 6 voci menu a destra (`HAL Four Grotesk Book 16px`, `#fcfaf2`, gap `60px`, `14px` da destra, `6px` dal basso).
+- **Header sticky (`49px`, `#64002f`):** logo a sinistra (`187px`, `14px` da sinistra, centrato verticalmente, nascosto solo sulla Home) e 6 voci menu a destra (`HAL Four Grotesk Book 16px`, `#fcfaf2`, gap `60px`, `14px` da destra, centrate verticalmente).
 - **Hero sticky con effetto tendina (su TUTTE le pagine):** la prima foto/video sotto il menu resta fissa (`position: sticky; top: 49px; z-index: 0;`) mentre allo scorrere sale solo la parte sottostante (`.page-scroll-sheet`, `z-index: 2`, sfondo `#fcfaf2`) coprendola.
 - **Footer globale (su TUTTE le pagine):** grande scritta `UNMUTED` in `#64002f` (`1412 × 78,54 px`, margini `14px`) seguita dal footer `#64002f` a 3 colonne con linea `#fcfaf2` e riga legale centrata.
 - **Palette e font:** sfondo pagina `#fcfaf2`, accento bordeaux `#64002f`, azzurro `#6DA6D0`; titoli display in *ABC Gravity* (`Wide Black` / `Wide Ultra`), testi in *HAL Four Grotesk* (`Book` / `Light`).
