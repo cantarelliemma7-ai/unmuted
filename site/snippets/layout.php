@@ -17,9 +17,21 @@ if (empty($layouts) || $layouts->isEmpty()) {
     if (!in_array($gap, ['0', '14', '34', '53'], true)) $gap = '53';
     if (!in_array($py, ['none', 'small', 'medium', 'large'], true)) $py = 'medium';
 
+    $pxMap = [
+      '0'  => '0',
+      '14' => 'clamp(0.75rem, 0.9722vw, 0.875rem)',
+      '34' => 'clamp(1rem, 2.3611vw, 2.125rem)',
+    ];
+    $gapMap = [
+      '0'  => '0',
+      '14' => 'clamp(0.75rem, 0.9722vw, 0.875rem)',
+      '34' => 'clamp(1rem, 2.3611vw, 2.125rem)',
+      '53' => 'clamp(1.25rem, 3.6806vw, 3.3125rem)',
+    ];
+
     $rowStyles = implode('; ', [
-      '--layout-px: ' . $px . 'px',
-      '--layout-gap: ' . $gap . 'px',
+      '--layout-px: ' . $pxMap[$px],
+      '--layout-gap: ' . $gapMap[$gap],
     ]);
     ?>
     <section

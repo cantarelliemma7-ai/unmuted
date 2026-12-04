@@ -24,14 +24,14 @@ $media   = $block->image()->toFile();
 $isVideo = $media && $media->type() === 'video';
 $linkUrl = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
 
-// Sanitize CSS width value: treat 1440 / 1440px (Figma artboard width) as full screen 100%
+// Sanitize CSS width value into relative units: treat 1440 / 1440px (Figma artboard width) as 100%
 $widthCss = null;
 if ($rawWidth !== '') {
   if ($rawWidth === '1440' || strtolower($rawWidth) === '1440px') {
     $widthCss = '100%';
-  } elseif (preg_match('/^\d+(?:\.\d+)?$/', $rawWidth)) {
-    $widthCss = $rawWidth . 'px';
-  } elseif (preg_match('/^(\d+(?:\.\d+)?(?:px|%|vw|rem|em)|auto)$/', $rawWidth)) {
+  } elseif (preg_match('/^(\d+(?:\.\d+)?)(?:px)?$/i', $rawWidth, $m)) {
+    $widthCss = 'min(100%, ' . round(((float)$m[1]) / 16, 4) . 'rem)';
+  } elseif (preg_match('/^(\d+(?:\.\d+)?(?:%|vw|rem|em)|auto)$/', $rawWidth)) {
     $widthCss = $rawWidth;
   }
 }
@@ -39,7 +39,7 @@ if ($rawWidth !== '') {
 $styles = [
   '--rect-bg: ' . $bgColor,
   '--rect-fg: ' . $textColor,
-  '--rect-radius: ' . $radius . 'px',
+  '--rect-radius: ' . ($radius > 0 ? round($radius / 16, 4) . 'rem' : '0'),
   '--rect-overlay-opacity: ' . $overlayOpacity,
 ];
 
@@ -48,7 +48,10 @@ if ($widthCss !== null) {
 }
 
 if ($height !== null && $height > 0) {
-  $styles[] = '--rect-height: ' . $height . 'px';
+  $hRem = round($height / 16, 4);
+  $hVw  = round(($height / 1440) * 100, 4);
+  $hMin = round(min($hRem, max(14, $hRem * 0.52)), 4);
+  $styles[] = '--rect-height: clamp(' . $hMin . 'rem, ' . $hVw . 'vw, ' . $hRem . 'rem)';
 }
 
 $tag  = $linkUrl ? 'a' : 'div';

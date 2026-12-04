@@ -26,7 +26,7 @@ $legalLine = trim((string)$site->footer_legal()->or('Privacy Policy | Termini e 
 $footerStyles = implode('; ', [
   '--footer-bg: #64002f',
   '--footer-fg: #fcfaf2',
-  '--footer-height: 96px',
+  '--footer-height: 6rem',
 ]);
 ?>
   <div class="site-footer-wordmark">

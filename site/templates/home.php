@@ -34,7 +34,10 @@ if ($heroRect) {
 
   $h = $heroRect->height()->isNotEmpty() ? (float)$heroRect->height()->value() : 694;
   if ($h > 0) {
-    $heroStyles[] = '--hero-height: ' . $h . 'px';
+    $hRem = round($h / 16, 4);
+    $hVw  = round(($h / 1440) * 100, 4);
+    $hMin = round(min($hRem, max(20, $hRem * 0.52)), 4);
+    $heroStyles[] = '--hero-height: clamp(' . $hMin . 'rem, ' . $hVw . 'vw, ' . $hRem . 'rem)';
   }
 
   $heroMedia   = $heroRect->image()->toFile();

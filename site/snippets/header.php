@@ -1,8 +1,8 @@
 <?php
 $headerStyles = [
   '--header-bg: #64002f',
-  '--header-height: 49px',
-  '--header-radius: 0px',
+  '--header-height: 3.0625rem',
+  '--header-radius: 0',
 ];
 ?>
 <!DOCTYPE html>
@@ -28,7 +28,19 @@ $headerStyles = [
 
       <?php $menuItems = $site->menu()->toStructure(); ?>
       <?php if ($menuItems->isNotEmpty()): ?>
-        <nav class="site-nav" aria-label="Menu principale">
+        <button
+          type="button"
+          class="site-nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav-menu"
+          aria-label="Apri menu di navigazione"
+        >
+          <span class="site-nav-toggle-bar" aria-hidden="true"></span>
+          <span class="site-nav-toggle-bar" aria-hidden="true"></span>
+          <span class="site-nav-toggle-bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav-menu" aria-label="Menu principale">
           <ul>
             <?php foreach ($menuItems as $item): ?>
               <?php $href = $item->link()->toUrl(); ?>
