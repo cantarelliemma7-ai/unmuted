@@ -27,6 +27,18 @@ fields:
       query: page.cover.toFile ?? page.images.first
     info: "{{ page.price }}"
     empty: Nessun prodotto di Risma ancora inserito.
+  risma_books:
+    label: Libri di Risma
+    type: pagelist
+    templates: risma-book
+    layout: cards
+    size: medium
+    image:
+      ratio: 422/378
+      cover: true
+      query: page.cover.toFile ?? page.images.first
+    info: "{{ page.author }}"
+    empty: Nessun libro di Risma ancora inserito.
   files:
     label: File e media della pagina
     type: filelist
@@ -45,12 +57,15 @@ tabs:
     label: Collezioni
     icon: grid
     columns:
-      - width: 1/2
+      - width: 1/3
         fields:
           - risma_events
-      - width: 1/2
+      - width: 1/3
         fields:
           - risma_products
+      - width: 1/3
+        fields:
+          - risma_books
   files:
     label: Media e Sottopagine
     icon: images
