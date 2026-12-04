@@ -1,0 +1,25 @@
+Title: T-shirt 2
+
+----
+
+Cover: - file://rpf3tshirt000003
+
+----
+
+Price: 
+
+----
+
+Badge: 
+
+----
+
+Description: 
+
+----
+
+Layout: []
+
+----
+
+Uuid: rp3tshirt0000003

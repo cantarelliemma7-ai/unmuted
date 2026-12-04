@@ -1,0 +1,25 @@
+Title: Totebag
+
+----
+
+Cover: - file://rpf1totebag00001
+
+----
+
+Price: 
+
+----
+
+Badge: 
+
+----
+
+Description: 
+
+----
+
+Layout: []
+
+----
+
+Uuid: rp1totebag000001

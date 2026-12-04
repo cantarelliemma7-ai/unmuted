@@ -1,0 +1,25 @@
+Title: T-shirt 3
+
+----
+
+Cover: - file://rpf4tshirt000004
+
+----
+
+Price: 
+
+----
+
+Badge: 
+
+----
+
+Description: 
+
+----
+
+Layout: []
+
+----
+
+Uuid: rp4tshirt0000004

@@ -223,7 +223,7 @@ Layout:
                             "name": "totebag ",
                             "price": "",
                             "badge": "",
-                            "link": "",
+                            "link": "page://rp1totebag000001",
                             "description": ""
                         },
                         "id": "914e581d-14a3-48ea-999c-c9def802db73",
@@ -244,7 +244,7 @@ Layout:
                             "name": "t-shirt ",
                             "price": "",
                             "badge": "",
-                            "link": "",
+                            "link": "page://rp2tshirt0000002",
                             "description": ""
                         },
                         "id": "a1920265-b0eb-4a2c-a398-e90c550d82d6",
@@ -265,7 +265,7 @@ Layout:
                             "name": "t-shirt ",
                             "price": "",
                             "badge": "",
-                            "link": "",
+                            "link": "page://rp3tshirt0000003",
                             "description": ""
                         },
                         "id": "c903fa2f-b9f5-4a6b-8f72-fdbd40f58324",
@@ -286,7 +286,7 @@ Layout:
                             "name": "t-shirt ",
                             "price": "",
                             "badge": "",
-                            "link": "",
+                            "link": "page://rp4tshirt0000004",
                             "description": ""
                         },
                         "id": "faa08b82-1f71-4534-993e-c95648a61965",
@@ -318,7 +318,7 @@ Layout:
                             "name": "t-shirt ",
                             "price": "",
                             "badge": "",
-                            "link": "",
+                            "link": "page://rp5tshirt0000005",
                             "description": ""
                         },
                         "id": "b0f3eee5-a270-4f4d-a269-e871dde956bc",
@@ -339,7 +339,7 @@ Layout:
                             "name": "t-shirt ",
                             "price": "",
                             "badge": "",
-                            "link": "",
+                            "link": "page://rp6tshirt0000006",
                             "description": ""
                         },
                         "id": "49062661-7acf-46e9-a4e7-53f26cc24398",
