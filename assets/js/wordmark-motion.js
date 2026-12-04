@@ -9,17 +9,16 @@
   const TOTAL_W = 1412;
   const SUM_W = TOTAL_W - GAP * 6; // 1316
 
-  // 4 zero-sum poses (each sums to 1316). Pose 0 mirrors the original UNMUTED logo.
+  // 2 zero-sum poses (each sums to 1316):
+  // UN expands & contracts while MUTED scales proportionally to fill the exact remaining width.
   const POSES = [
-    [84, 95, 273, 219, 211, 197, 237],   // Pose 0: UN narrow, MUTED wide (original)
-    [228, 224, 112, 92, 236, 206, 218],  // Pose 1: UN wide, MU narrow, TED wide
-    [212, 198, 256, 228, 90, 96, 236],   // Pose 2: UNMU wide, TE narrow, D wide
-    [90, 216, 266, 232, 214, 208, 90],   // Pose 3: U & D narrow, NMUTE wide
+    [84, 95, 273, 219, 211, 197, 237],   // Pose 0: UN narrow (179), MUTED fills remaining (1137)
+    [232, 248, 201, 161, 155, 145, 174], // Pose 1: UN wide (480), MUTED proportionally fills remaining (836)
   ];
 
-  // Cadence matching tinygiant.tv: ~3.5s morph + ~0.5s hold per pose = 16s loop
-  const SEG_DUR = 4000;
-  const MORPH_DUR = 3500;
+  // Snappier tinygiant-inspired cadence: 1.9s smooth ease-in-out morph + 0.35s crisp hold = 4.5s full cycle
+  const SEG_DUR = 2250;
+  const MORPH_DUR = 1900;
   const TOTAL_DUR = SEG_DUR * POSES.length;
 
   // Exact cubic-bezier(0.497, 0, 0.575, 1) solver (Newton-Raphson)
