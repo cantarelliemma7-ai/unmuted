@@ -1,0 +1,47 @@
+title: Evento Risma
+
+fields:
+  cover:
+    label: Immagine di copertina
+    type: filepicker
+    max: 1
+    width: 1/2
+  date:
+    label: Data
+    type: text
+    placeholder: "19/11"
+    width: 1/4
+  location:
+    label: Luogo (opzionale)
+    type: text
+    placeholder: "RISMA — San Marino"
+    width: 1/4
+  description:
+    label: Descrizione
+    type: writer
+    inline: false
+    marks:
+      - bold
+      - italic
+      - link
+  layout:
+    extends: fields/layout
+  files:
+    label: File e media dell'evento
+    type: filelist
+
+tabs:
+  details:
+    label: Dettagli Evento
+    icon: calendar
+    fields:
+      - cover
+      - date
+      - location
+      - description
+      - layout
+  files:
+    label: Media
+    icon: images
+    fields:
+      - files
