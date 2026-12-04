@@ -3,10 +3,43 @@
 if (empty($layouts) || $layouts->isEmpty()) {
   return;
 }
+
+$isProductOnlyRow = static function (\Kirby\Cms\Layout $layout): array|false {
+  $products = [];
+  foreach ($layout->columns() as $col) {
+    foreach ($col->blocks() as $block) {
+      if ($block->type() !== 'product_card') {
+        return false;
+      }
+      $products[] = $block;
+    }
+  }
+  return count($products) > 0 ? $products : false;
+};
+
+$items = $layouts->values();
+$total = count($items);
 ?>
 <div class="page-layouts">
-  <?php foreach ($layouts as $layout): ?>
+  <?php for ($i = 0; $i < $total; $i++): ?>
     <?php
+    $layout = $items[$i];
+    $rowProducts = $isProductOnlyRow($layout);
+
+    if ($rowProducts !== false) {
+      $groupedProducts = $rowProducts;
+      while ($i + 1 < $total) {
+        $nextProducts = $isProductOnlyRow($items[$i + 1]);
+        if ($nextProducts === false) {
+          break;
+        }
+        $groupedProducts = array_merge($groupedProducts, $nextProducts);
+        $i++;
+      }
+      snippet('obys-products', ['products' => $groupedProducts]);
+      continue;
+    }
+
     $bg  = (string)$layout->attrs()->background()->or('cream')->value();
     $px  = rtrim((string)$layout->attrs()->padding_x()->or('34px')->value(), 'px');
     $gap = rtrim((string)$layout->attrs()->gap()->or('53px')->value(), 'px');
@@ -47,5 +80,5 @@ if (empty($layouts) || $layouts->isEmpty()) {
         <?php endforeach ?>
       </div>
     </section>
-  <?php endforeach ?>
+  <?php endfor ?>
 </div>

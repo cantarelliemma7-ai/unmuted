@@ -951,6 +951,290 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
 }
 
 /* =========================================
+   Obys-Style Horizontal Product Showcase
+   ========================================= */
+.obys-products-runway {
+  position: relative;
+  width: 100%;
+  height: calc(100svh + (var(--obys-count, 6) - 1) * 30svh);
+  background-color: var(--bg);
+  color: var(--burgundy);
+}
+
+.obys-products-stage {
+  position: sticky;
+  top: var(--header-height, 3.0625rem);
+  height: calc(100svh - var(--header-height, 3.0625rem));
+  min-height: 28rem;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  padding: clamp(1rem, 2.5vw, 2rem) 0 clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.obys-products-viewport {
+  position: relative;
+  flex: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.obys-brackets {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 4;
+  width: calc(var(--bracket-w, 14rem) + clamp(1.75rem, 3.2vw, 3rem));
+  height: calc(var(--bracket-h, 16rem) + clamp(1.25rem, 2.4vw, 2.25rem));
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1), height 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.obys-bracket {
+  width: clamp(0.75rem, 1.2vw, 1.125rem);
+  height: 100%;
+  border-top: 0.125rem solid var(--burgundy);
+  border-bottom: 0.125rem solid var(--burgundy);
+}
+
+.obys-bracket--left {
+  border-left: 0.125rem solid var(--burgundy);
+}
+
+.obys-bracket--right {
+  border-right: 0.125rem solid var(--burgundy);
+}
+
+.obys-products-track {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.625rem, 1.1vw, 1.125rem);
+  will-change: transform;
+}
+
+.obys-product-card {
+  position: relative;
+  flex: 0 0 auto;
+  cursor: pointer;
+  transition:
+    transform 0.55s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.45s ease,
+    opacity 0.45s ease;
+  filter: grayscale(100%);
+  opacity: 0.45;
+}
+
+.obys-product-card--portrait {
+  width: clamp(9.5rem, 13.5vw, 13.25rem);
+  aspect-ratio: 0.72;
+}
+
+.obys-product-card--landscape {
+  width: clamp(13rem, 19.5vw, 19rem);
+  aspect-ratio: 1.42;
+}
+
+.obys-product-card--square {
+  width: clamp(10.25rem, 14.2vw, 13.75rem);
+  aspect-ratio: 1 / 1;
+}
+
+.obys-product-card--tall {
+  width: clamp(11rem, 16vw, 15.75rem);
+  aspect-ratio: 0.8;
+}
+
+.obys-product-card--square-lg {
+  width: clamp(11.75rem, 17vw, 16.5rem);
+  aspect-ratio: 1 / 1;
+}
+
+.obys-product-card.is-left {
+  transform: translate3d(clamp(-3.75rem, -3.6vw, -1.75rem), 0, 0);
+}
+
+.obys-product-card.is-right {
+  transform: translate3d(clamp(1.75rem, 3.6vw, 3.75rem), 0, 0);
+}
+
+.obys-product-card.is-active {
+  z-index: 3;
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1.04);
+}
+
+.obys-product-frame {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: rgba(100, 0, 47, 0.06);
+  text-decoration: none;
+}
+
+.obys-product-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.obys-product-badge {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 2;
+  padding: 0.2rem 0.5rem;
+  background-color: var(--burgundy);
+  color: var(--cream);
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 450;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.obys-products-meta {
+  width: 100%;
+  padding: 0 clamp(1rem, 2.3611vw, 2.125rem);
+}
+
+.obys-meta-rule {
+  width: 100%;
+  height: 0.0625rem;
+  background-color: rgba(100, 0, 47, 0.25);
+  margin-bottom: clamp(0.75rem, 1.4vw, 1.25rem);
+}
+
+.obys-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(1rem, 2.5vw, 2.5rem);
+  width: 100%;
+}
+
+.obys-meta-current {
+  display: flex;
+  align-items: baseline;
+  gap: clamp(0.75rem, 1.5vw, 1.5rem);
+  min-width: 0;
+}
+
+.obys-meta-index {
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: clamp(0.875rem, 1.1vw, 1rem);
+  font-weight: 300;
+  font-variation-settings: "wght" 300, "slnt" 0;
+  letter-spacing: 0.06em;
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.obys-meta-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.obys-meta-title {
+  margin: 0;
+  font-family: "ABC Gravity", sans-serif;
+  font-size: clamp(1.25rem, 2.0833vw, 1.875rem);
+  font-weight: 1000;
+  font-stretch: 125%;
+  font-variation-settings: "wdth" 125, "wght" 1000, "slnt" 0;
+  line-height: 1.05;
+  color: var(--burgundy);
+}
+
+.obys-meta-sub {
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: clamp(0.8125rem, 1vw, 0.9375rem);
+  font-weight: 300;
+  font-variation-settings: "wght" 300, "slnt" 0;
+  opacity: 0.8;
+}
+
+.obys-meta-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(0.5rem, 1.4vw, 1.25rem);
+}
+
+.obys-meta-item {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  background: transparent;
+  border: none;
+  padding: 0.25rem 0;
+  cursor: pointer;
+  color: var(--burgundy);
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: clamp(0.8125rem, 1vw, 0.9375rem);
+  font-weight: 450;
+  font-variation-settings: "wght" 450, "slnt" 0;
+  opacity: 0.28;
+  transition: opacity 0.22s ease, font-variation-settings 0.22s ease;
+}
+
+.obys-meta-item:hover,
+.obys-meta-item.is-active {
+  opacity: 1;
+  font-weight: 900;
+  font-variation-settings: "wght" 900, "slnt" 0;
+}
+
+.obys-meta-item-num {
+  font-size: 0.75em;
+  opacity: 0.7;
+}
+
+.obys-meta-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.obys-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.375rem;
+  height: 2.375rem;
+  background: transparent;
+  border: 0.0625rem solid rgba(100, 0, 47, 0.35);
+  color: var(--burgundy);
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.obys-nav-btn:hover {
+  background-color: var(--burgundy);
+  border-color: var(--burgundy);
+  color: var(--cream);
+}
+
+/* =========================================
    Tablet & Smartphone Responsive Rules
    ========================================= */
 @media (max-width: 64em) {
@@ -1060,5 +1344,34 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   .site-main {
     padding-left: 0;
     padding-right: 0;
+  }
+
+  .obys-products-runway {
+    height: auto;
+  }
+
+  .obys-products-stage {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 24rem;
+    gap: 1.5rem;
+    padding: 1.5rem 0 2rem;
+  }
+
+  .obys-products-viewport {
+    min-height: 17rem;
+  }
+
+  .obys-meta-row {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .obys-meta-list {
+    order: 3;
+    width: 100%;
+    justify-content: flex-start;
+    gap: 0.75rem;
   }
 }

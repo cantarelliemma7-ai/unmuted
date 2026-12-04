@@ -176,6 +176,182 @@ Layout:
             }
         ],
         "id": "rl18a210-4000-4000-8000-000000000004"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "text": "PRODUCTS",
+                            "style": "wide-black",
+                            "align": "center",
+                            "color": "#64002f"
+                        },
+                        "id": "13ef2db5-13f4-42a3-a1af-d38241925593",
+                        "isHidden": false,
+                        "type": "section_title"
+                    }
+                ],
+                "id": "eb71f4b5-5dce-4c56-b700-e4a786b5419f",
+                "width": "1/1"
+            }
+        ],
+        "id": "bfd5ac36-32c8-4f60-a829-29b4e24a1be4"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://mrh0ftgzjwx0hjps"
+                            ],
+                            "name": "totebag ",
+                            "price": "",
+                            "badge": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "914e581d-14a3-48ea-999c-c9def802db73",
+                        "isHidden": false,
+                        "type": "product_card"
+                    }
+                ],
+                "id": "37dee2dd-bd58-45c3-9341-4d5abfca53e3",
+                "width": "1/4"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://efb04hvb490mbuyr"
+                            ],
+                            "name": "t-shirt ",
+                            "price": "",
+                            "badge": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1920265-b0eb-4a2c-a398-e90c550d82d6",
+                        "isHidden": false,
+                        "type": "product_card"
+                    }
+                ],
+                "id": "6eb5e8f7-282f-4274-9022-788c4d42138c",
+                "width": "1/4"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://9dxebxhbq85t5scm"
+                            ],
+                            "name": "t-shirt ",
+                            "price": "",
+                            "badge": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "c903fa2f-b9f5-4a6b-8f72-fdbd40f58324",
+                        "isHidden": false,
+                        "type": "product_card"
+                    }
+                ],
+                "id": "dc6e3569-be10-481f-bbc8-536516ee06ce",
+                "width": "1/4"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://aagswkljtasn2h6f"
+                            ],
+                            "name": "t-shirt ",
+                            "price": "",
+                            "badge": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "faa08b82-1f71-4534-993e-c95648a61965",
+                        "isHidden": false,
+                        "type": "product_card"
+                    }
+                ],
+                "id": "73f261de-28c7-42c6-b59e-c3ae3dd1a613",
+                "width": "1/4"
+            }
+        ],
+        "id": "0164d66a-2d9d-4af6-bad7-552e5d206fbd"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://03vzcy8pezfebx6k"
+                            ],
+                            "name": "t-shirt ",
+                            "price": "",
+                            "badge": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "b0f3eee5-a270-4f4d-a269-e871dde956bc",
+                        "isHidden": false,
+                        "type": "product_card"
+                    }
+                ],
+                "id": "72eb3521-ef86-47bd-a583-d26f081b83f7",
+                "width": "1/2"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://fevi6kcc7mtfap25"
+                            ],
+                            "name": "t-shirt ",
+                            "price": "",
+                            "badge": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "49062661-7acf-46e9-a4e7-53f26cc24398",
+                        "isHidden": false,
+                        "type": "product_card"
+                    }
+                ],
+                "id": "bde4c236-0c6b-4b70-95ab-c3549b409c97",
+                "width": "1/2"
+            }
+        ],
+        "id": "7cbe0fa7-bde1-4ddd-a5d4-f472acad4e3d"
     }
 ]
 
