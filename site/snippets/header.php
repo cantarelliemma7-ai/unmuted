@@ -33,7 +33,7 @@ $headerStyles = [
             <?php foreach ($menuItems as $item): ?>
               <?php $href = $item->link()->toUrl(); ?>
               <li>
-                <a href="<?= esc($href, 'attr') ?>"<?= $href === $page->url() ? ' aria-current="page"' : '' ?>>
+                <a href="<?= esc($href, 'attr') ?>" data-label="<?= $item->label()->esc('attr') ?>"<?= $href === $page->url() ? ' aria-current="page"' : '' ?>>
                   <?= $item->label()->esc() ?>
                 </a>
               </li>
