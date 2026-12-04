@@ -9,6 +9,43 @@ $presets = ['portrait', 'landscape', 'square', 'tall', 'square-lg'];
 ?>
 <section class="obys-products-runway" data-obys-products data-count="<?= $count ?>" style="--obys-count: <?= $count ?>">
   <div class="obys-products-stage">
+    <div class="obys-products-meta">
+      <div class="obys-meta-row">
+        <div class="obys-meta-current">
+          <span class="obys-meta-index" data-obys-index>01</span>
+          <div class="obys-meta-text">
+            <h3 class="obys-meta-title" data-obys-title><?= esc(trim((string)$products[0]->name()->or('Prodotto 01')->value())) ?></h3>
+            <p class="obys-meta-sub" data-obys-sub><?= esc(trim((string)$products[0]->price()->value())) ?></p>
+          </div>
+        </div>
+
+        <div class="obys-meta-list" role="tablist" aria-label="Seleziona prodotto">
+          <?php foreach ($products as $index => $block): ?>
+            <?php
+            $label = trim((string)$block->name()->value());
+            $num   = str_pad((string)($index + 1), 2, '0', STR_PAD_LEFT);
+            ?>
+            <button
+              type="button"
+              class="obys-meta-item<?= $index === 0 ? ' is-active' : '' ?>"
+              data-obys-select="<?= $index ?>"
+              role="tab"
+              aria-selected="<?= $index === 0 ? 'true' : 'false' ?>"
+            >
+              <span class="obys-meta-item-num"><?= $num ?></span>
+              <span class="obys-meta-item-name"><?= esc($label !== '' ? $label : 'Prodotto ' . $num) ?></span>
+            </button>
+          <?php endforeach ?>
+        </div>
+
+        <div class="obys-meta-controls">
+          <button type="button" class="obys-nav-btn" data-obys-prev aria-label="Prodotto precedente">←</button>
+          <button type="button" class="obys-nav-btn" data-obys-next aria-label="Prodotto successivo">→</button>
+        </div>
+      </div>
+      <div class="obys-meta-rule" aria-hidden="true"></div>
+    </div>
+
     <div class="obys-products-viewport" role="region" aria-label="Prodotti">
       <div class="obys-products-track" data-obys-track>
         <?php for ($copy = 0; $copy < 2; $copy++): ?>
@@ -59,43 +96,6 @@ $presets = ['portrait', 'landscape', 'square', 'tall', 'square-lg'];
             </article>
           <?php endforeach ?>
         <?php endfor ?>
-      </div>
-    </div>
-
-    <div class="obys-products-meta">
-      <div class="obys-meta-rule" aria-hidden="true"></div>
-      <div class="obys-meta-row">
-        <div class="obys-meta-current">
-          <span class="obys-meta-index" data-obys-index>01</span>
-          <div class="obys-meta-text">
-            <h3 class="obys-meta-title" data-obys-title><?= esc(trim((string)$products[0]->name()->or('Prodotto 01')->value())) ?></h3>
-            <p class="obys-meta-sub" data-obys-sub><?= esc(trim((string)$products[0]->price()->value())) ?></p>
-          </div>
-        </div>
-
-        <div class="obys-meta-list" role="tablist" aria-label="Seleziona prodotto">
-          <?php foreach ($products as $index => $block): ?>
-            <?php
-            $label = trim((string)$block->name()->value());
-            $num   = str_pad((string)($index + 1), 2, '0', STR_PAD_LEFT);
-            ?>
-            <button
-              type="button"
-              class="obys-meta-item<?= $index === 0 ? ' is-active' : '' ?>"
-              data-obys-select="<?= $index ?>"
-              role="tab"
-              aria-selected="<?= $index === 0 ? 'true' : 'false' ?>"
-            >
-              <span class="obys-meta-item-num"><?= $num ?></span>
-              <span class="obys-meta-item-name"><?= esc($label !== '' ? $label : 'Prodotto ' . $num) ?></span>
-            </button>
-          <?php endforeach ?>
-        </div>
-
-        <div class="obys-meta-controls">
-          <button type="button" class="obys-nav-btn" data-obys-prev aria-label="Prodotto precedente">←</button>
-          <button type="button" class="obys-nav-btn" data-obys-next aria-label="Prodotto successivo">→</button>
-        </div>
       </div>
     </div>
   </div>
