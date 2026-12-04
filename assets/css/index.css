@@ -317,9 +317,15 @@ body {
   padding: 1rem 0;
 }
 
-.page-blocks .block-rectangle-text {
+.page-blocks .block-rectangle-text,
+.template-default .layout-row .block-rectangle-text {
   width: 100%;
   max-width: none;
+}
+
+.template-home .layout-row .block-podcast-episode {
+  max-width: 480px;
+  margin-left: 67px;
 }
 
 .event-cards-row {
@@ -877,6 +883,10 @@ body {
 
   .layout-col {
     grid-column: 1 / -1 !important;
+  }
+
+  .template-home .layout-row .block-podcast-episode {
+    margin-left: 0;
   }
 
   .site-header-inner {

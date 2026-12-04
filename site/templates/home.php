@@ -1,23 +1,24 @@
 <?php snippet('header') ?>
 
 <?php
-$allBlocks  = $page->blocks()->toBlocks();
-$rectangles = $allBlocks->filterBy('type', 'rectangle');
-$headerRect = $rectangles->nth(0);
-$heroRect   = $rectangles->nth(1);
-$footerRect = $rectangles->filter(function ($b) {
-  $txt = (string)$b->text()->value();
-  return stripos($txt, 'Privacy Policy') !== false || stripos($txt, 'Via Eugippo') !== false;
-})->first();
+$layouts      = $page->layout()->toLayouts();
+$firstLayout  = $layouts->nth(0);
+$heroRect     = null;
+$bodyLayouts  = $layouts;
 
-$usedIds = array_filter([$headerRect?->id(), $heroRect?->id(), $footerRect?->id()]);
-$bodyBlocks = $allBlocks->filter(fn ($block) => !in_array($block->id(), $usedIds, true));
+// If the first layout row is a single-column media rectangle, render it as the sticky hero
+// with the animated UNMUTED wordmark overlaid on top.
+if ($firstLayout && $firstLayout->columns()->count() === 1) {
+  $firstColBlocks = $firstLayout->columns()->first()->blocks();
+  $candidate      = $firstColBlocks->first();
+  if ($firstColBlocks->count() === 1 && $candidate && $candidate->type() === 'rectangle' && $candidate->image()->toFile()) {
+    $heroRect    = $candidate;
+    $bodyLayouts = $layouts->filter(fn ($l) => $l->id() !== $firstLayout->id());
+  }
+}
 
-$heroLogo = $page->content()->get('hero-logo')->or($page->content()->get('hero_logo'))->toFile();
-
-// Build hero stage styles from the second rectangle block (video + 65% overlay)
-$heroStyles = [];
-$heroMedia  = null;
+$heroStyles  = [];
+$heroMedia   = null;
 $heroIsVideo = false;
 if ($heroRect) {
   $bg = trim((string)$heroRect->bg_color()->or('#64002f')->value());
@@ -36,19 +37,12 @@ if ($heroRect) {
     $heroStyles[] = '--hero-height: ' . $h . 'px';
   }
 
-  $rawW = trim((string)$heroRect->width()->value());
-  if (preg_match('/^\d+(?:\.\d+)?$/', $rawW)) {
-    $heroStyles[] = '--hero-max-width: ' . $rawW . 'px';
-  } elseif (preg_match('/^(\d+(?:\.\d+)?(?:px|%|vw|rem|em)|auto)$/', $rawW)) {
-    $heroStyles[] = '--hero-max-width: ' . $rawW;
-  }
-
   $heroMedia   = $heroRect->image()->toFile();
   $heroIsVideo = $heroMedia && $heroMedia->type() === 'video';
 }
 ?>
 
-<?php if ($heroRect || $heroLogo || $page->headline()->isNotEmpty()): ?>
+<?php if ($heroRect || $page->headline()->isNotEmpty()): ?>
   <section class="home-hero-stage<?= $heroMedia ? ' has-media' : '' ?>"<?= $heroStyles ? ' style="' . implode('; ', $heroStyles) . '"' : '' ?>>
     <?php if ($heroIsVideo): ?>
       <video class="home-hero-media" autoplay muted loop playsinline preload="auto">
@@ -62,37 +56,20 @@ if ($heroRect) {
       <div class="home-hero-overlay" aria-hidden="true"></div>
     <?php endif ?>
 
-    <?php if ($heroLogo || $page->headline()->isNotEmpty()): ?>
-      <div class="home-hero">
-        <h1 class="home-title">
-          <?php snippet('unmuted-wordmark', [
-            'variant' => 'hero',
-            'label'   => $page->headline()->or($site->title())->esc(),
-          ]) ?>
-        </h1>
-      </div>
-    <?php endif ?>
+    <div class="home-hero">
+      <h1 class="home-title">
+        <?php snippet('unmuted-wordmark', [
+          'variant' => 'hero',
+          'label'   => $page->headline()->or($site->title())->esc(),
+        ]) ?>
+      </h1>
+    </div>
   </section>
 <?php endif ?>
 
-<?php $layouts = $page->layout()->toLayouts(); ?>
-<?php if ($bodyBlocks->isNotEmpty() || $layouts->isNotEmpty() || $page->text()->isNotEmpty()): ?>
+<?php if ($bodyLayouts->isNotEmpty()): ?>
   <div class="page-scroll-sheet">
-    <?php if ($bodyBlocks->isNotEmpty()): ?>
-      <section class="home-blocks">
-        <?= $bodyBlocks ?>
-      </section>
-    <?php endif ?>
-
-    <?php snippet('layout', ['layouts' => $layouts]) ?>
-
-    <?php if ($page->text()->isNotEmpty()): ?>
-      <section class="home-text-section">
-        <div class="home-text">
-          <?= $page->text()->kt() ?>
-        </div>
-      </section>
-    <?php endif ?>
+    <?php snippet('layout', ['layouts' => $bodyLayouts]) ?>
   </div>
 <?php endif ?>
 

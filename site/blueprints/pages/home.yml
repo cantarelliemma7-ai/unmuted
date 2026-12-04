@@ -5,57 +5,26 @@ fields:
     label: Titolo homepage
     type: text
     placeholder: unmuted
-    help: Testo alternativo / titolo principale della homepage.
-  hero_logo:
-    label: Grafica titolo homepage
-    type: filepicker
-    multiple: false
-    layout: cards
-    size: small
-    empty: Nessuna immagine selezionata
-    help: File del logo usato come titolo grande sotto il menu (1412 × 78,54 px).
-  blocks:
-    label: Blocchi (header, hero, fasce e footer)
-    type: blocks
-    pretty: true
-    fieldsets:
-      custom:
-        label: Blocchi custom unmuted
-        type: group
-        fieldsets:
-          - rectangle
-          - event_card
-          - podcast_episode
-          - section_title
-          - product_card
-          - cta_button
-      standard:
-        label: Blocchi base
-        type: group
-        fieldsets:
-          - heading
-          - text
-          - image
-          - gallery
-          - video
+    help: Testo alternativo del titolo animato UNMUTED nella hero.
   layout:
     extends: fields/layout
-  text:
-    label: Testo
-    type: textarea
-    size: medium
   files:
-    label: File
+    label: File e media della pagina
     type: filelist
 
-columns:
-  - width: 2/3
+tabs:
+  content:
+    label: Contenuto
+    icon: dashboard
     fields:
-      - headline
-      - hero_logo
-      - blocks
       - layout
-      - text
-  - width: 1/3
-    fields:
-      - files
+  files:
+    label: Media e Impostazioni
+    icon: images
+    columns:
+      - width: 1/3
+        fields:
+          - headline
+      - width: 2/3
+        fields:
+          - files

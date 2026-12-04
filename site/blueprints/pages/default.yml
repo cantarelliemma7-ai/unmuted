@@ -1,51 +1,29 @@
 title: Default Page
 
 fields:
-  blocks:
-    label: Blocchi (hero e sezioni singole)
-    type: blocks
-    pretty: true
-    fieldsets:
-      custom:
-        label: Blocchi custom unmuted
-        type: group
-        fieldsets:
-          - rectangle
-          - event_card
-          - podcast_episode
-          - section_title
-          - product_card
-          - cta_button
-      standard:
-        label: Blocchi base
-        type: group
-        fieldsets:
-          - heading
-          - text
-          - image
-          - gallery
-          - video
   layout:
     extends: fields/layout
-  text:
-    label: Testo
-    type: textarea
-    size: medium
   pages:
     label: Sottopagine
     type: pagelist
     templates: default
   files:
-    label: File
+    label: File e media della pagina
     type: filelist
 
-columns:
-  - width: 2/3
+tabs:
+  content:
+    label: Contenuto
+    icon: dashboard
     fields:
-      - blocks
       - layout
-      - text
-  - width: 1/3
-    fields:
-      - pages
-      - files
+  files:
+    label: Media e Sottopagine
+    icon: images
+    columns:
+      - width: 1/2
+        fields:
+          - files
+      - width: 1/2
+        fields:
+          - pages

@@ -1,97 +1,41 @@
 <?php snippet('header') ?>
 
 <?php
-$blocks        = $page->blocks()->toBlocks();
 $layouts       = $page->layout()->toLayouts();
-$firstBlock    = $blocks->nth(0);
-$hasStickyHero = $firstBlock && $firstBlock->type() === 'rectangle' && $firstBlock->image()->toFile();
+$firstLayout   = $layouts->nth(0);
+$heroRect      = null;
+$bodyLayouts   = $layouts;
+
+// Global sticky-hero rule: if the first layout row is a single-column media rectangle,
+// pin it beneath the header while the rest of the page rises smoothly over it on scroll.
+if ($firstLayout && $firstLayout->columns()->count() === 1) {
+  $firstColBlocks = $firstLayout->columns()->first()->blocks();
+  $candidate      = $firstColBlocks->first();
+  if ($firstColBlocks->count() === 1 && $candidate && $candidate->type() === 'rectangle' && $candidate->image()->toFile()) {
+    $heroRect    = $candidate;
+    $bodyLayouts = $layouts->filter(fn ($l) => $l->id() !== $firstLayout->id());
+  }
+}
 ?>
 
-<?php if ($blocks->isNotEmpty() || $layouts->isNotEmpty()): ?>
-  <?php if ($hasStickyHero): ?>
-    <?php $restBlocks = $blocks->filter(fn ($b) => $b->id() !== $firstBlock->id()); ?>
-    <div class="page-sticky-hero">
-      <?= $firstBlock ?>
-    </div>
+<?php if ($heroRect): ?>
+  <div class="page-sticky-hero">
+    <?= $heroRect ?>
+  </div>
 
+  <?php if ($bodyLayouts->isNotEmpty()): ?>
     <div class="page-scroll-sheet">
-      <?php if ($restBlocks->isNotEmpty()): ?>
-        <section class="page-blocks">
-          <?php
-          $inImageRow = false;
-          foreach ($restBlocks as $block):
-            $isImage = $block->type() === 'image';
-            if ($isImage && !$inImageRow):
-              $inImageRow = true;
-              echo '<div class="event-cards-row">';
-            elseif (!$isImage && $inImageRow):
-              $inImageRow = false;
-              echo '</div>';
-            endif;
-            echo $block;
-          endforeach;
-          if ($inImageRow):
-            echo '</div>';
-          endif;
-          ?>
-        </section>
-      <?php endif ?>
-
-      <?php snippet('layout', ['layouts' => $layouts]) ?>
-
-      <?php if ($page->text()->isNotEmpty()): ?>
-        <section class="page-content">
-          <div class="page-text">
-            <?= $page->text()->kt() ?>
-          </div>
-        </section>
-      <?php endif ?>
+      <?php snippet('layout', ['layouts' => $bodyLayouts]) ?>
     </div>
-  <?php else: ?>
-    <?php if ($blocks->isNotEmpty()): ?>
-      <section class="page-blocks">
-        <?php
-        $inImageRow = false;
-        foreach ($blocks as $block):
-          $isImage = $block->type() === 'image';
-          if ($isImage && !$inImageRow):
-            $inImageRow = true;
-            echo '<div class="event-cards-row">';
-          elseif (!$isImage && $inImageRow):
-            $inImageRow = false;
-            echo '</div>';
-          endif;
-          echo $block;
-        endforeach;
-        if ($inImageRow):
-          echo '</div>';
-        endif;
-        ?>
-      </section>
-    <?php endif ?>
-
-    <?php snippet('layout', ['layouts' => $layouts]) ?>
-
-    <?php if ($page->text()->isNotEmpty()): ?>
-      <section class="page-content">
-        <div class="page-text">
-          <?= $page->text()->kt() ?>
-        </div>
-      </section>
-    <?php endif ?>
   <?php endif ?>
+<?php elseif ($layouts->isNotEmpty()): ?>
+  <div class="page-scroll-sheet">
+    <?php snippet('layout', ['layouts' => $layouts]) ?>
+  </div>
 <?php else: ?>
   <section class="page-content">
     <h1><?= $page->title()->esc() ?></h1>
   </section>
-
-  <?php if ($page->text()->isNotEmpty()): ?>
-    <section class="page-content">
-      <div class="page-text">
-        <?= $page->text()->kt() ?>
-      </div>
-    </section>
-  <?php endif ?>
 <?php endif ?>
 
 <?php snippet('footer') ?>

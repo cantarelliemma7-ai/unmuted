@@ -6,94 +6,116 @@ Headline: unmuted
 
 ----
 
-Hero-logo: 
-
-----
-
-Blocks:
+Layout:
 
 [
     {
-        "content": {
-            "bg_color": "#64002f",
-            "overlay_opacity": "",
-            "text_color": "#0E0E0E",
-            "width": "1440",
-            "height": 49,
-            "radius": 0,
-            "title": "",
-            "link": "page://nmr3oz1rok707lxb",
-            "text": "",
-            "image": []
+        "attrs": {
+            "background": "transparent",
+            "padding_x": "0",
+            "gap": "0",
+            "padding_y": "none"
         },
-        "id": "0a645ea4-395d-47a1-8764-85916057249f",
-        "isHidden": false,
-        "type": "rectangle"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#64002f",
+                            "overlay_opacity": 65,
+                            "text_color": "#0E0E0E",
+                            "width": "1440",
+                            "height": 694,
+                            "radius": 0,
+                            "title": "",
+                            "link": "",
+                            "text": "",
+                            "image": [
+                                "file://lzukezppkfxitgdn"
+                            ]
+                        },
+                        "id": "9d0a308d-f41f-4cec-987c-94b32d5cf778",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "c1f8a210-1001-4000-8000-000000000001",
+                "width": "1/1"
+            }
+        ],
+        "id": "l1f8a210-1000-4000-8000-000000000001"
     },
     {
-        "content": {
-            "bg_color": "#64002f",
-            "overlay_opacity": 65,
-            "text_color": "#0E0E0E",
-            "width": "1440",
-            "height": 694,
-            "radius": 0,
-            "title": "",
-            "link": "",
-            "text": "",
-            "image": [
-                "file://lzukezppkfxitgdn"
-            ]
+        "attrs": {
+            "background": "sky",
+            "padding_x": "0",
+            "gap": "0",
+            "padding_y": "none"
         },
-        "id": "9d0a308d-f41f-4cec-987c-94b32d5cf778",
-        "isHidden": false,
-        "type": "rectangle"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#6DA6D0",
+                            "overlay_opacity": 100,
+                            "text_color": "#64002f",
+                            "width": "1440",
+                            "height": 416,
+                            "radius": 0,
+                            "title": "SAY THE UNSAID",
+                            "link": "",
+                            "text": "<p>Vogliamo creare eventi attraverso un podcast che dia voce agli studenti e a chiunque abbia qualcosa da dire. Uno spazio senza filtri, senza giudizi e senza limiti. Un luogo dove le idee prendono voce, le opinioni si incontrano e ogni pensiero può diventare una conversazione. Qui non esistono voci di troppo. Esistono solo storie ancora da raccontare.</p>",
+                            "image": []
+                        },
+                        "id": "3a6e966a-7436-47c7-b5b4-08fe65514e1d",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "c1f8a210-1002-4000-8000-000000000002",
+                "width": "1/1"
+            }
+        ],
+        "id": "l1f8a210-2000-4000-8000-000000000002"
     },
     {
-        "content": {
-            "bg_color": "#6DA6D0",
-            "overlay_opacity": 100,
-            "text_color": "#64002f",
-            "width": "1440",
-            "height": 416,
-            "radius": 0,
-            "title": "SAY THE UNSAID",
-            "link": "page://nmr3oz1rok707lxb",
-            "text": "<p>Vogliamo creare eventi attraverso un podcast che dia voce agli studenti e a chiunque abbia qualcosa da dire. Uno spazio senza filtri, senza giudizi e senza limiti. Un luogo dove le idee prendono voce, le opinioni si incontrano e ogni pensiero può diventare una conversazione. Qui non esistono voci di troppo.  Esistono solo storie ancora da raccontare.</p>",
-            "image": []
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34",
+            "gap": "53",
+            "padding_y": "large"
         },
-        "id": "3a6e966a-7436-47c7-b5b4-08fe65514e1d",
-        "isHidden": false,
-        "type": "rectangle"
-    },
-    {
-        "content": {
-            "bg_color": "#64002f",
-            "overlay_opacity": 100,
-            "text_color": "#fcfaf2",
-            "width": "1440",
-            "height": 96,
-            "radius": 0,
-            "title": "",
-            "link": "",
-            "text": "<p>Via Eugippo 3                                                unmuted@gmail.com                                 IG: scoinquiline</p><p>47890 Città di San Marino                             scoinquiline@gmail.com                            YT: (s)coinquiline</p><p>San Marino                                                                                                                        SP:(s)coinquiline</p><p>___________________________________________________________________________________________________________________</p><p>Privacy Policy | Termini e Condizioni | Supporto e FAQ</p>",
-            "image": []
-        },
-        "id": "4b30d826-3723-4fb2-b8ca-fc8ce4b26c82",
-        "isHidden": false,
-        "type": "rectangle"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "number": "EP.5",
+                            "title": "SWAGgando",
+                            "date": "25/05/2026",
+                            "guests": "",
+                            "audio_url": "",
+                            "description": "<p>In questa puntata abbiamo gli ospiti più attesi di sempre, dopo averci ghostate, abbiamo con noi gli SWAG MARINO!!!</p>",
+                            "cover": []
+                        },
+                        "id": "e5f8a210-3001-4000-8000-000000000005",
+                        "isHidden": false,
+                        "type": "podcast_episode"
+                    }
+                ],
+                "id": "c1f8a210-1003-4000-8000-000000000003",
+                "width": "1/2"
+            },
+            {
+                "blocks": [],
+                "id": "c1f8a210-1004-4000-8000-000000000004",
+                "width": "1/2"
+            }
+        ],
+        "id": "l1f8a210-3000-4000-8000-000000000003"
     }
 ]
-
-----
-
-Text:
-
-EP.5 - SWAGgando
-
-In questa puntata abbiamo gli ospiti più attesi di sempre, dopo averci ghostate, abbiamo con noi gli SWAG MARINO!!!
-
-25/05/2026
 
 ----
 

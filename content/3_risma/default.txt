@@ -2,110 +2,182 @@ Title: risma
 
 ----
 
-Blocks:
+Layout:
 
 [
     {
-        "content": {
-            "bg_color": "#64002f",
-            "overlay_opacity": 65,
-            "text_color": "#0E0E0E",
-            "width": "1440",
-            "height": 694,
-            "radius": 0,
-            "title": "",
-            "link": "",
-            "text": "",
-            "image": [
-                "file://rnc0jmzzi8n7yqxh"
-            ]
+        "attrs": {
+            "background": "transparent",
+            "padding_x": "0",
+            "gap": "0",
+            "padding_y": "none"
         },
-        "id": "b1736007-50a8-405f-97fc-4684795ec87f",
-        "isHidden": false,
-        "type": "rectangle"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#64002f",
+                            "overlay_opacity": 65,
+                            "text_color": "#0E0E0E",
+                            "width": "1440",
+                            "height": 694,
+                            "radius": 0,
+                            "title": "",
+                            "link": "",
+                            "text": "",
+                            "image": [
+                                "file://rnc0jmzzi8n7yqxh"
+                            ]
+                        },
+                        "id": "b1736007-50a8-405f-97fc-4684795ec87f",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "r1f8a210-1001-4000-8000-000000000001",
+                "width": "1/1"
+            }
+        ],
+        "id": "rl18a210-1000-4000-8000-000000000001"
     },
     {
-        "content": {
-            "bg_color": "#6DA6D0",
-            "overlay_opacity": 100,
-            "text_color": "#64002f",
-            "width": "1440",
-            "height": 416,
-            "radius": 0,
-            "title": "RISMA",
-            "link": "",
-            "text": "<p>Risma è il nuovo spazio di UNIRSM Design a disposizione degli studenti e della comunità universitaria. Nasce come un luogo aperto e flessibile, pensato per accogliere attività diverse: incontri, talk, workshop, momento di scambio e vendita temporanea dei prodotti nati dalle esperienze didattiche. Un sistema aperto, pensato per rinnovarsi e riconfigurarsi in base agli usi dello spazio, diventando parte attiva dell'identità di RISMA senza invaderla.</p>",
-            "image": []
+        "attrs": {
+            "background": "sky",
+            "padding_x": "0",
+            "gap": "0",
+            "padding_y": "none"
         },
-        "id": "8a921379-7119-430e-9d94-495316a9c476",
-        "isHidden": false,
-        "type": "rectangle"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#6DA6D0",
+                            "overlay_opacity": 100,
+                            "text_color": "#64002f",
+                            "width": "1440",
+                            "height": 416,
+                            "radius": 0,
+                            "title": "RISMA",
+                            "link": "",
+                            "text": "<p>Risma è il nuovo spazio di UNIRSM Design a disposizione degli studenti e della comunità universitaria. Nasce come un luogo aperto e flessibile, pensato per accogliere attività diverse: incontri, talk, workshop, momento di scambio e vendita temporanea dei prodotti nati dalle esperienze didattiche. Un sistema aperto, pensato per rinnovarsi e riconfigurarsi in base agli usi dello spazio, diventando parte attiva dell'identità di RISMA senza invaderla.</p>",
+                            "image": []
+                        },
+                        "id": "8a921379-7119-430e-9d94-495316a9c476",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "r1f8a210-1002-4000-8000-000000000002",
+                "width": "1/1"
+            }
+        ],
+        "id": "rl18a210-2000-4000-8000-000000000002"
     },
     {
-        "content": {
-            "level": "h2",
-            "text": "PAST EVENTS"
+        "attrs": {
+            "background": "cream",
+            "padding_x": "14",
+            "gap": "0",
+            "padding_y": "small"
         },
-        "id": "c436e585-d271-4da2-a1a1-0f4bbdfba3fe",
-        "isHidden": false,
-        "type": "heading"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "text": "PAST EVENTS",
+                            "style": "wide-black",
+                            "align": "center",
+                            "color": "#64002f"
+                        },
+                        "id": "c436e585-d271-4da2-a1a1-0f4bbdfba3fe",
+                        "isHidden": false,
+                        "type": "section_title"
+                    }
+                ],
+                "id": "r1f8a210-1003-4000-8000-000000000003",
+                "width": "1/1"
+            }
+        ],
+        "id": "rl18a210-3000-4000-8000-000000000003"
     },
     {
-        "content": {
-            "location": "kirby",
-            "image": [
-                "file://k80cp5x1cheymlng"
-            ],
-            "src": "",
-            "alt": "",
-            "caption": "Live Coding                                         19/11<br>Una performance audiovisiva di live coding, in cui suono e grafica generativa hanno preso forma e sono stati modificati in tempo reale.",
-            "link": "",
-            "ratio": "",
-            "crop": "false"
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34",
+            "gap": "53",
+            "padding_y": "small"
         },
-        "id": "dfddf5bf-adf8-4769-a261-c76006367f17",
-        "isHidden": false,
-        "type": "image"
-    },
-    {
-        "content": {
-            "location": "kirby",
-            "image": [
-                "file://5oemt3racejzil2z"
-            ],
-            "src": "",
-            "alt": "",
-            "caption": "Design for children                                 16/11<br>Giorgio Camuffo è stato ospite di RISMA per un incontro dedicato al rapporto tra design, infanzia, educazione e immaginazione, moderato da Elena Brigi<br>",
-            "link": "",
-            "ratio": "",
-            "crop": "false"
-        },
-        "id": "27796127-0ba4-45bf-86e8-103167777685",
-        "isHidden": false,
-        "type": "image"
-    },
-    {
-        "content": {
-            "location": "kirby",
-            "image": [
-                "file://nxqlnq4cvmr5xiqy"
-            ],
-            "src": "",
-            "alt": "",
-            "caption": "Swag a Risma                                                                09/11 <br>Al termine della tavola rotonda prevista per i  Workshop Autunnali, i partecipanti si sono spostati presso Risma per un momento informale di confronto e aperitivo tra colleghi, sulle note del set di Swag Marino.",
-            "link": "",
-            "ratio": "",
-            "crop": "false"
-        },
-        "id": "30cbabbb-43e8-41eb-b2fb-bc9d84ccb2ba",
-        "isHidden": false,
-        "type": "image"
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://k80cp5x1cheymlng"
+                            ],
+                            "title": "Live Coding",
+                            "date": "19/11",
+                            "location": "",
+                            "link": "",
+                            "description": "<p>Una performance audiovisiva di live coding, in cui suono e grafica generativa hanno preso forma e sono stati modificati in tempo reale.</p>"
+                        },
+                        "id": "dfddf5bf-adf8-4769-a261-c76006367f17",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "r1f8a210-1004-4000-8000-000000000004",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://5oemt3racejzil2z"
+                            ],
+                            "title": "Design for children",
+                            "date": "16/11",
+                            "location": "",
+                            "link": "",
+                            "description": "<p>Giorgio Camuffo è stato ospite di RISMA per un incontro dedicato al rapporto tra design, infanzia, educazione e immaginazione, moderato da Elena Brigi</p>"
+                        },
+                        "id": "27796127-0ba4-45bf-86e8-103167777685",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "r1f8a210-1005-4000-8000-000000000005",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://nxqlnq4cvmr5xiqy"
+                            ],
+                            "title": "Swag a Risma",
+                            "date": "09/11",
+                            "location": "",
+                            "link": "",
+                            "description": "<p>Al termine della tavola rotonda prevista per i Workshop Autunnali, i partecipanti si sono spostati presso Risma per un momento informale di confronto e aperitivo tra colleghi, sulle note del set di Swag Marino.</p>"
+                        },
+                        "id": "30cbabbb-43e8-41eb-b2fb-bc9d84ccb2ba",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "r1f8a210-1006-4000-8000-000000000006",
+                "width": "1/3"
+            }
+        ],
+        "id": "rl18a210-4000-4000-8000-000000000004"
     }
 ]
-
-----
-
-Text: 
 
 ----
 

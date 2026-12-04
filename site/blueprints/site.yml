@@ -34,6 +34,43 @@ fields:
     empty: Nessun logo selezionato
     help: Carica o seleziona il file del logo (es. SVG, PNG o WebP).
 
+  footer_address:
+    label: Footer — Indirizzo (una riga per capo)
+    type: textarea
+    buttons: false
+    size: small
+    width: 1/3
+    placeholder: |
+      Via Eugippo 3
+      47890 Città di San Marino
+      San Marino
+
+  footer_emails:
+    label: Footer — Email (una per riga)
+    type: textarea
+    buttons: false
+    size: small
+    width: 1/3
+    placeholder: |
+      unmuted@gmail.com
+      scoinquiline@gmail.com
+
+  footer_socials:
+    label: Footer — Social (uno per riga)
+    type: textarea
+    buttons: false
+    size: small
+    width: 1/3
+    placeholder: |
+      IG: scoinquiline
+      YT: (s)coinquiline
+      SP: (s)coinquiline
+
+  footer_legal:
+    label: Footer — Riga legale inferiore
+    type: text
+    placeholder: "Privacy Policy | Termini e Condizioni | Supporto e FAQ"
+
 tabs:
   pages:
     label: Pagine
@@ -52,3 +89,7 @@ tabs:
     icon: cog
     fields:
       - logo
+      - footer_address
+      - footer_emails
+      - footer_socials
+      - footer_legal

@@ -1,81 +1,32 @@
   </main>
 
 <?php
-$homePage   = $site->homePage();
-$footerRect = $homePage?->blocks()->toBlocks()->filterBy('type', 'rectangle')->filter(function ($b) {
-  $txt = (string)$b->text()->value();
-  return stripos($txt, 'Privacy Policy') !== false || stripos($txt, 'Via Eugippo') !== false;
-})->first();
+$parseLines = static function (string $raw, array $fallback): array {
+  $lines = array_values(array_filter(
+    array_map('trim', preg_split('/\r\n|\r|\n/', $raw)),
+    static fn (string $l): bool => $l !== ''
+  ));
+  return $lines ?: $fallback;
+};
 
-$footerBg = '#64002f';
-$footerFg = '#fcfaf2';
-$footerH  = 96;
-
-$addressLines = ['Via Eugippo 3', '47890 Città di San Marino', 'San Marino'];
-$emailLines   = ['unmuted@gmail.com', 'scoinquiline@gmail.com'];
-$socialLines  = ['IG: scoinquiline', 'YT: (s)coinquiline', 'SP: (s)coinquiline'];
-$legalLine    = 'Privacy Policy | Termini e Condizioni | Supporto e FAQ';
-
-if ($footerRect) {
-  $bg = trim((string)$footerRect->bg_color()->value());
-  if (preg_match('/^#[0-9a-fA-F]{3,8}$/', $bg)) {
-    $footerBg = $bg;
-  }
-  $fg = trim((string)$footerRect->text_color()->value());
-  if (preg_match('/^#[0-9a-fA-F]{3,8}$/', $fg)) {
-    $footerFg = $fg;
-  }
-  $h = $footerRect->height()->isNotEmpty() ? (float)$footerRect->height()->value() : 96;
-  if ($h > 0) {
-    $footerH = $h;
-  }
-
-  $rawHtml = (string)$footerRect->text()->value();
-  if (preg_match_all('/<p[^>]*>(.*?)<\/p>/is', $rawHtml, $matches) && !empty($matches[1])) {
-    $parsedAddress = [];
-    $parsedEmails  = [];
-    $parsedSocials = [];
-    $parsedLegal   = '';
-
-    foreach ($matches[1] as $lineHtml) {
-      $line = html_entity_decode(strip_tags($lineHtml), ENT_QUOTES | ENT_HTML5, 'UTF-8');
-      $line = str_replace("\u{00A0}", ' ', $line);
-      $trimmed = trim($line);
-      if ($trimmed === '' || preg_match('/^_+$/', $trimmed)) {
-        continue;
-      }
-      if (str_contains($trimmed, '|')) {
-        $parsedLegal = $trimmed;
-        continue;
-      }
-
-      $parts = preg_split('/\s{3,}/u', $trimmed);
-      foreach ($parts as $idx => $part) {
-        $part = trim($part);
-        if ($part === '') {
-          continue;
-        }
-        if (str_contains($part, '@')) {
-          $parsedEmails[] = $part;
-        } elseif (preg_match('/^(IG|YT|SP|FB|TT|X)\s*:/i', $part)) {
-          $parsedSocials[] = $part;
-        } elseif ($idx === 0) {
-          $parsedAddress[] = $part;
-        }
-      }
-    }
-
-    if ($parsedAddress) $addressLines = $parsedAddress;
-    if ($parsedEmails)  $emailLines   = $parsedEmails;
-    if ($parsedSocials) $socialLines  = $parsedSocials;
-    if ($parsedLegal !== '') $legalLine = $parsedLegal;
-  }
-}
+$addressLines = $parseLines(
+  (string)$site->footer_address()->value(),
+  ['Via Eugippo 3', '47890 Città di San Marino', 'San Marino']
+);
+$emailLines = $parseLines(
+  (string)$site->footer_emails()->value(),
+  ['unmuted@gmail.com', 'scoinquiline@gmail.com']
+);
+$socialLines = $parseLines(
+  (string)$site->footer_socials()->value(),
+  ['IG: scoinquiline', 'YT: (s)coinquiline', 'SP:(s)coinquiline']
+);
+$legalLine = trim((string)$site->footer_legal()->or('Privacy Policy | Termini e Condizioni | Supporto e FAQ')->value());
 
 $footerStyles = implode('; ', [
-  '--footer-bg: ' . $footerBg,
-  '--footer-fg: ' . $footerFg,
-  '--footer-height: ' . $footerH . 'px',
+  '--footer-bg: #64002f',
+  '--footer-fg: #fcfaf2',
+  '--footer-height: 96px',
 ]);
 ?>
   <div class="site-footer-wordmark">
