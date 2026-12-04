@@ -1,8 +1,8 @@
-Title: T-shirt 4
+Title: Micio
 
 ----
 
-Cover: - file://rpf5tshirt000005
+Cover: - file://rpf4tshirt000004
 
 ----
 
@@ -22,4 +22,4 @@ Layout: []
 
 ----
 
-Uuid: rp5tshirt0000005
+Uuid: rp4tshirt0000004

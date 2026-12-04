@@ -1,8 +1,8 @@
-Title: T-shirt 5
+Title: Monolite
 
 ----
 
-Cover: - file://rpf6tshirt000006
+Cover: - file://rpf5tshirt000005
 
 ----
 
@@ -22,4 +22,4 @@ Layout: []
 
 ----
 
-Uuid: rp6tshirt0000006
+Uuid: rp5tshirt0000005

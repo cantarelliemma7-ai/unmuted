@@ -1,8 +1,8 @@
-Title: T-shirt 3
+Title: Traliccio
 
 ----
 
-Cover: - file://rpf4tshirt000004
+Cover: - file://rpf2tshirt000002
 
 ----
 
@@ -22,4 +22,4 @@ Layout: []
 
 ----
 
-Uuid: rp4tshirt0000004
+Uuid: rp2tshirt0000002

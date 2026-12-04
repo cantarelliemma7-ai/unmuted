@@ -241,7 +241,7 @@ Layout:
                             "image": [
                                 "file://efb04hvb490mbuyr"
                             ],
-                            "name": "t-shirt ",
+                            "name": "Traliccio",
                             "price": "",
                             "badge": "",
                             "link": "page://rp2tshirt0000002",
@@ -256,23 +256,7 @@ Layout:
                 "width": "1/4"
             },
             {
-                "blocks": [
-                    {
-                        "content": {
-                            "image": [
-                                "file://9dxebxhbq85t5scm"
-                            ],
-                            "name": "t-shirt ",
-                            "price": "",
-                            "badge": "",
-                            "link": "page://rp3tshirt0000003",
-                            "description": ""
-                        },
-                        "id": "c903fa2f-b9f5-4a6b-8f72-fdbd40f58324",
-                        "isHidden": false,
-                        "type": "product_card"
-                    }
-                ],
+                "blocks": [],
                 "id": "dc6e3569-be10-481f-bbc8-536516ee06ce",
                 "width": "1/4"
             },
@@ -283,7 +267,7 @@ Layout:
                             "image": [
                                 "file://aagswkljtasn2h6f"
                             ],
-                            "name": "t-shirt ",
+                            "name": "Micio",
                             "price": "",
                             "badge": "",
                             "link": "page://rp4tshirt0000004",
@@ -315,7 +299,7 @@ Layout:
                             "image": [
                                 "file://03vzcy8pezfebx6k"
                             ],
-                            "name": "t-shirt ",
+                            "name": "Monolite",
                             "price": "",
                             "badge": "",
                             "link": "page://rp5tshirt0000005",
@@ -336,7 +320,7 @@ Layout:
                             "image": [
                                 "file://fevi6kcc7mtfap25"
                             ],
-                            "name": "t-shirt ",
+                            "name": "Miao ",
                             "price": "",
                             "badge": "",
                             "link": "page://rp6tshirt0000006",

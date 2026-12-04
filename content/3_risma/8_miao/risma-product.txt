@@ -1,8 +1,8 @@
-Title: T-shirt 2
+Title: Miao
 
 ----
 
-Cover: - file://rpf3tshirt000003
+Cover: - file://rpf6tshirt000006
 
 ----
 
@@ -22,4 +22,4 @@ Layout: []
 
 ----
 
-Uuid: rp3tshirt0000003
+Uuid: rp6tshirt0000006
