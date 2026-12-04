@@ -951,74 +951,46 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
 }
 
 /* =========================================
-   Obys-Style Horizontal Product Showcase
+   Obys-Style Continuous Horizontal Product Showcase
    ========================================= */
 .obys-products-runway {
   position: relative;
   width: 100%;
-  height: calc(100svh + (var(--obys-count, 6) - 1) * 30svh);
   background-color: var(--bg);
   color: var(--burgundy);
 }
 
 .obys-products-stage {
-  position: sticky;
-  top: var(--header-height, 3.0625rem);
-  height: calc(100svh - var(--header-height, 3.0625rem));
-  min-height: 28rem;
+  position: relative;
   width: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: clamp(1.5rem, 3vw, 2.75rem);
   overflow: hidden;
-  padding: clamp(1rem, 2.5vw, 2rem) 0 clamp(1.25rem, 2.5vw, 2rem);
+  padding: clamp(1.5rem, 3vw, 2.75rem) 0 clamp(2rem, 3.5vw, 3rem);
 }
 
 .obys-products-viewport {
   position: relative;
-  flex: 1;
   width: 100%;
+  min-height: clamp(17rem, 26vw, 23rem);
   display: flex;
   align-items: center;
   overflow: hidden;
   touch-action: pan-y;
   user-select: none;
+  cursor: grab;
 }
 
-.obys-brackets {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  z-index: 4;
-  width: calc(var(--bracket-w, 14rem) + clamp(1.75rem, 3.2vw, 3rem));
-  height: calc(var(--bracket-h, 16rem) + clamp(1.25rem, 2.4vw, 2.25rem));
-  transform: translate(-50%, -50%);
-  pointer-events: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: stretch;
-  transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1), height 0.45s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.obys-bracket {
-  width: clamp(0.75rem, 1.2vw, 1.125rem);
-  height: 100%;
-  border-top: 0.125rem solid var(--burgundy);
-  border-bottom: 0.125rem solid var(--burgundy);
-}
-
-.obys-bracket--left {
-  border-left: 0.125rem solid var(--burgundy);
-}
-
-.obys-bracket--right {
-  border-right: 0.125rem solid var(--burgundy);
+.obys-products-viewport:active {
+  cursor: grabbing;
 }
 
 .obys-products-track {
   display: flex;
   align-items: center;
-  gap: clamp(0.625rem, 1.1vw, 1.125rem);
+  gap: clamp(1.25rem, 2.2vw, 2rem);
   will-change: transform;
 }
 
@@ -1059,12 +1031,9 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   aspect-ratio: 1 / 1;
 }
 
-.obys-product-card.is-left {
-  transform: translate3d(clamp(-3.75rem, -3.6vw, -1.75rem), 0, 0);
-}
-
+.obys-product-card.is-left,
 .obys-product-card.is-right {
-  transform: translate3d(clamp(1.75rem, 3.6vw, 3.75rem), 0, 0);
+  transform: translate3d(0, 0, 0) scale(0.96);
 }
 
 .obys-product-card.is-active {
