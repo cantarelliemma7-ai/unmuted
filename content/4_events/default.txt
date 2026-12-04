@@ -2,6 +2,65 @@ Title: events
 
 ----
 
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#64002f",
+                            "overlay_opacity": 65,
+                            "text_color": "#0E0E0E",
+                            "width": "1440",
+                            "height": 694,
+                            "radius": 0,
+                            "title": "",
+                            "link": "",
+                            "text": "",
+                            "image": [
+                                "file://iunzqfsau6c0hchf"
+                            ]
+                        },
+                        "id": "6b38d10f-8ced-4a1f-9e56-44d08118d86c",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "f56f0230-39ac-4a27-b754-462b5578e032",
+                "width": "1/1"
+            }
+        ],
+        "id": "835aad15-b83a-4262-a8ed-22108fe36a82"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [],
+                "id": "e24e8702-395d-4693-896f-84a08c913823",
+                "width": "1/1"
+            }
+        ],
+        "id": "af48f86f-92ba-432f-a465-8ecd821fab89"
+    }
+]
+
+----
+
 Blocks: 
 
 ----

@@ -9,7 +9,7 @@ Menu:
   link: 'page://ndg2xyko4lnyttrz'
 -
   label: events
-  link: 'page://nmr3oz1rok707lxb'
+  link: 'page://wlb5mrkqzlhkvutm'
 -
   label: shop
   link: 'page://nmr3oz1rok707lxb'
@@ -26,3 +26,19 @@ Menu:
 ----
 
 Logo: - 'file://qmotvea7iqbiyryz'
+
+----
+
+Footer-address: 
+
+----
+
+Footer-emails: 
+
+----
+
+Footer-socials: 
+
+----
+
+Footer-legal: 
