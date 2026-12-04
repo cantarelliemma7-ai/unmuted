@@ -24,22 +24,22 @@ settings:
     padding_x:
       label: Margini laterali
       type: select
-      default: "34"
+      default: 34px
       width: 1/2
       options:
-        "0": "Nessuno (tutta larghezza 0px)"
-        "14": "Stretto (14px)"
-        "34": "Griglia card (34px)"
+        0px: "Nessuno (tutta larghezza 0px)"
+        14px: "Stretto (14px)"
+        34px: "Griglia card (34px)"
     gap:
       label: Distanza tra colonne
       type: select
-      default: "53"
+      default: 53px
       width: 1/2
       options:
-        "0": "Nessuna (0px)"
-        "14": "14px"
-        "34": "34px"
-        "53": "53px (griglia eventi)"
+        0px: "Nessuna (0px)"
+        14px: "14px"
+        34px: "34px"
+        53px: "53px (griglia eventi)"
     padding_y:
       label: Spaziatura verticale
       type: select

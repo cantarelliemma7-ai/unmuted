@@ -12,8 +12,8 @@ Layout:
     {
         "attrs": {
             "background": "transparent",
-            "padding_x": "0",
-            "gap": "0",
+            "padding_x": "0px",
+            "gap": "0px",
             "padding_y": "none"
         },
         "columns": [
@@ -48,8 +48,8 @@ Layout:
     {
         "attrs": {
             "background": "sky",
-            "padding_x": "0",
-            "gap": "0",
+            "padding_x": "0px",
+            "gap": "0px",
             "padding_y": "none"
         },
         "columns": [
@@ -82,8 +82,8 @@ Layout:
     {
         "attrs": {
             "background": "cream",
-            "padding_x": "34",
-            "gap": "53",
+            "padding_x": "34px",
+            "gap": "53px",
             "padding_y": "large"
         },
         "columns": [

@@ -8,8 +8,8 @@ if (empty($layouts) || $layouts->isEmpty()) {
   <?php foreach ($layouts as $layout): ?>
     <?php
     $bg  = (string)$layout->attrs()->background()->or('cream')->value();
-    $px  = (string)$layout->attrs()->padding_x()->or('34')->value();
-    $gap = (string)$layout->attrs()->gap()->or('53')->value();
+    $px  = rtrim((string)$layout->attrs()->padding_x()->or('34px')->value(), 'px');
+    $gap = rtrim((string)$layout->attrs()->gap()->or('53px')->value(), 'px');
     $py  = (string)$layout->attrs()->padding_y()->or('medium')->value();
 
     if (!in_array($bg, ['cream', 'sky', 'burgundy', 'transparent'], true)) $bg = 'cream';
