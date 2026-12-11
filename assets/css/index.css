@@ -1608,6 +1608,11 @@ body.has-lightbox-open {
   aspect-ratio: 3 / 4;
 }
 
+.page-about .layout-col .block-event-card {
+  width: 80%;
+  margin-inline: auto;
+}
+
 .obys-nav-btn {
   display: inline-flex;
   align-items: center;
@@ -1733,6 +1738,10 @@ body.has-lightbox-open {
   }
 
   .page-shop .layout-col .block-event-card {
+    width: 100%;
+  }
+
+  .page-about .layout-col .block-event-card {
     width: 100%;
   }
 

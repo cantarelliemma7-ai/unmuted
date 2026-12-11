@@ -87,13 +87,15 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "image": [],
+                            "image": [
+                                "file://a2ygljwpu3h2drrt"
+                            ],
                             "popup_image": [],
-                            "title": "Blocco 1",
+                            "title": "Emma Cantarelli",
                             "date": "",
                             "location": "",
                             "link": "",
-                            "description": ""
+                            "description": "<p>Social Media Manager - Gestisce la comunicazione e i contenuti digitali. </p>"
                         },
                         "id": "a1000003-0001-4000-8000-000000000001",
                         "isHidden": false,
@@ -107,13 +109,15 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "image": [],
+                            "image": [
+                                "file://4fuyahsikv9hizy1"
+                            ],
                             "popup_image": [],
-                            "title": "Blocco 2",
+                            "title": "Leonida Cobo",
                             "date": "",
                             "location": "",
                             "link": "",
-                            "description": ""
+                            "description": "<p>Art Director - Coordina lo stile creativo e definisce la direzione visiva del progetto.</p>"
                         },
                         "id": "a1000003-0002-4000-8000-000000000002",
                         "isHidden": false,
@@ -127,13 +131,15 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "image": [],
+                            "image": [
+                                "file://1ziteazg1qzyl68o"
+                            ],
                             "popup_image": [],
-                            "title": "Blocco 3",
+                            "title": "Sara Gattei",
                             "date": "",
                             "location": "",
                             "link": "",
-                            "description": ""
+                            "description": "<p>Web Designer - Progetta la struttura e l'aspetto grafico del sito. </p>"
                         },
                         "id": "a1000003-0003-4000-8000-000000000003",
                         "isHidden": false,
@@ -158,13 +164,15 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "image": [],
+                            "image": [
+                                "file://zeophzjs8oi7jlh1"
+                            ],
                             "popup_image": [],
-                            "title": "Blocco 4",
+                            "title": "Anne-Marie-Denise Popescu",
                             "date": "",
                             "location": "",
                             "link": "",
-                            "description": ""
+                            "description": "<p>Graphic Designer-Si occupa della progettazione grafica e della cura dell'identità visiva.</p>"
                         },
                         "id": "a1000004-0001-4000-8000-000000000001",
                         "isHidden": false,
@@ -178,13 +186,15 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "image": [],
+                            "image": [
+                                "file://l5owonsbp9z31wdq"
+                            ],
                             "popup_image": [],
-                            "title": "Blocco 5",
+                            "title": " Nicole Puleo",
                             "date": "",
                             "location": "",
                             "link": "",
-                            "description": ""
+                            "description": "<p>Content Creator - Si occupa della creazione dei testi e dei contenuti</p>"
                         },
                         "id": "a1000004-0002-4000-8000-000000000002",
                         "isHidden": false,
@@ -198,13 +208,15 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "image": [],
+                            "image": [
+                                "file://sdstf3hj8hj0u4vz"
+                            ],
                             "popup_image": [],
-                            "title": "Blocco 6",
+                            "title": "Flavia Terracciano",
                             "date": "",
                             "location": "",
                             "link": "",
-                            "description": ""
+                            "description": "<p>Researcher - Cura la ricerca e la raccolta delle informazioni.</p>"
                         },
                         "id": "a1000004-0003-4000-8000-000000000003",
                         "isHidden": false,
