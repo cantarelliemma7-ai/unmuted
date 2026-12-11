@@ -2,7 +2,7 @@ Title: Traliccio
 
 ----
 
-Cover: - file://rpf2tshirt000002
+Cover: - 'file://rpf2tshirt000002'
 
 ----
 
@@ -14,11 +14,11 @@ Badge:
 
 ----
 
-Description: 
+Description: <p>Risma/UnirsmDesign/Collab-01-2026</p><p>Wash at 30°C. Turn inside out before washing. Do not tumble dry. Do not iron directly on print. Do not dry clean. Screenprinting by Orsetta Rocchetto. </p><p>All subjects were photographed without consenst.</p>
 
 ----
 
-Layout: []
+Layout: 
 
 ----
 

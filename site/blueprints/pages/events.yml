@@ -1,0 +1,46 @@
+title: Eventi
+
+fields:
+  layout:
+    extends: fields/layout
+  events_list:
+    label: Episodi / Eventi
+    type: pagelist
+    templates: event
+    layout: cards
+    size: medium
+    image:
+      ratio: 1/1
+      cover: true
+      query: page.cover.toFile ?? page.images.first
+    info: "{{ page.number }} {{ page.date }}"
+    empty: Nessun evento o episodio ancora inserito.
+  files:
+    label: File e media della pagina
+    type: filelist
+  pages:
+    label: Altre sottopagine
+    type: pagelist
+    templates: default
+
+tabs:
+  content:
+    label: Contenuto
+    icon: dashboard
+    fields:
+      - layout
+  collections:
+    label: Collezione Eventi
+    icon: audio
+    fields:
+      - events_list
+  files:
+    label: Media e Sottopagine
+    icon: images
+    columns:
+      - width: 1/2
+        fields:
+          - files
+      - width: 1/2
+        fields:
+          - pages

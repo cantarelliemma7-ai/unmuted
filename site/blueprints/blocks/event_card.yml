@@ -9,6 +9,15 @@ fields:
     multiple: false
     layout: cards
     size: small
+    width: 1/2
+  popup_image:
+    label: Immagine da aprire al click (opzionale)
+    type: filepicker
+    multiple: false
+    layout: cards
+    size: small
+    width: 1/2
+    help: "Se selezionata, cliccando sull'episodio si aprirà questa immagine a schermo intero."
   title:
     label: Titolo evento
     type: text

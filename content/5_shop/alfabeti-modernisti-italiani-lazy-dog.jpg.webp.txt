@@ -1,0 +1,5 @@
+Uuid: twlban7k8cqbn9gt
+
+----
+
+Template: blocks/image

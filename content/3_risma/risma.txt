@@ -90,7 +90,8 @@ Layout:
                             "text": "PAST EVENTS",
                             "style": "wide-black",
                             "align": "center",
-                            "color": "#64002f"
+                            "color": "#64002f",
+                            "link": ""
                         },
                         "id": "c436e585-d271-4da2-a1a1-0f4bbdfba3fe",
                         "isHidden": false,
@@ -107,7 +108,7 @@ Layout:
         "attrs": {
             "background": "cream",
             "padding_x": "34px",
-            "gap": "53px",
+            "gap": "34px",
             "padding_y": "small"
         },
         "columns": [
@@ -118,6 +119,7 @@ Layout:
                             "image": [
                                 "file://k80cp5x1cheymlng"
                             ],
+                            "popup_image": [],
                             "title": "Live Coding",
                             "date": "19/11",
                             "location": "",
@@ -139,6 +141,7 @@ Layout:
                             "image": [
                                 "file://5oemt3racejzil2z"
                             ],
+                            "popup_image": [],
                             "title": "Design for children",
                             "date": "16/11",
                             "location": "",
@@ -160,6 +163,7 @@ Layout:
                             "image": [
                                 "file://nxqlnq4cvmr5xiqy"
                             ],
+                            "popup_image": [],
                             "title": "Swag a Risma",
                             "date": "09/11",
                             "location": "",
@@ -192,7 +196,8 @@ Layout:
                             "text": "PRODUCTS",
                             "style": "wide-black",
                             "align": "center",
-                            "color": "#64002f"
+                            "color": "#64002f",
+                            "link": "page://kdjb1dayhi4l5pg0"
                         },
                         "id": "13ef2db5-13f4-42a3-a1af-d38241925593",
                         "isHidden": false,
@@ -220,7 +225,7 @@ Layout:
                             "image": [
                                 "file://mrh0ftgzjwx0hjps"
                             ],
-                            "name": "totebag ",
+                            "name": "Totebag",
                             "price": "",
                             "badge": "",
                             "link": "page://rp1totebag000001",

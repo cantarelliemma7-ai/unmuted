@@ -1,0 +1,5 @@
+Uuid: yoick6fthi12zvzq
+
+----
+
+Template: blocks/image

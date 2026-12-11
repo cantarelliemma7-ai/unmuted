@@ -1,0 +1,33 @@
+Title: Facciamo come Baglioni
+
+----
+
+Number: EP. 7
+
+----
+
+Date: 06/07/2026
+
+----
+
+Guests: 
+
+----
+
+Audio-url: https://open.spotify.com/episode/2S5QwW0SUf1JMstUwYbFGa?si=KRvbClt-QA6yeJTtY0eErg
+
+----
+
+Cover: - 'file://g3h90svhwlihlejr'
+
+----
+
+Description: <p>L'ultima puntata della stagione vede Nicole, Emma e Mery salutare tutti quanti prima della pausa estiva con il loro solito tono ironico e spontaneo, messo a dura prova dal caldo sammarinese. Tra aneddoti di vita universitaria, tra sessione, imprevisti del D/20 e il reel girato con Jacopo Semprini, chiacchiere leggere su tarocchi, progetti per l'estate, vite passate e sogni di laurea, le tre tirano le somme della loro prima esperienza su Usmaradio e lanciano qualche anticipazione sulla seconda stagione, in arrivo a settembre con nuovi ospiti e grandi novità.</p>
+
+----
+
+Layout: 
+
+----
+
+Uuid: pe1baglioni00001

@@ -12,16 +12,16 @@ Menu:
   link: 'page://wlb5mrkqzlhkvutm'
 -
   label: shop
-  link: 'page://nmr3oz1rok707lxb'
+  link: 'page://kdjb1dayhi4l5pg0'
 -
   label: podcast
-  link: 'page://nmr3oz1rok707lxb'
+  link: 'page://3xseuxntd9hiozhe'
 -
   label: gallery
-  link: 'page://nmr3oz1rok707lxb'
+  link: 'page://7gallerypage0001'
 -
   label: about
-  link: 'page://nmr3oz1rok707lxb'
+  link: 'page://8aboutpage000001'
 
 ----
 

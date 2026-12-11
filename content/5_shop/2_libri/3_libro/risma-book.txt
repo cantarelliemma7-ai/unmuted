@@ -1,0 +1,33 @@
+Title: Libro
+
+----
+
+Cover: - 'file://7iqje20ssbfu7ofm'
+
+----
+
+Author: 
+
+----
+
+Publisher: 
+
+----
+
+Price: 
+
+----
+
+Isbn: 
+
+----
+
+Description: 
+
+----
+
+Layout: []
+
+----
+
+Uuid: sb3libro00000003

@@ -1,0 +1,33 @@
+Title: CASSINO
+
+----
+
+Number: EP. 6
+
+----
+
+Date: 17/06/2026
+
+----
+
+Guests: 
+
+----
+
+Audio-url: https://open.spotify.com/episode/1ZRAwJoFlaqj4Q2qKz6eKr?si=lg1l_lCAQQCPs1l5V5i0DQ
+
+----
+
+Cover: - 'file://oke91nyiobdtdhc3'
+
+----
+
+Description: <p>La puntata parte subito a bomba SCONSIGLIANDO le diete delle pubblicità, a meno che non vi piaccia il sapore della terra bagnata, e raccontando tutto il cassino combinato ultimamente, complice l'estate che è ormai arrivata e ha fatto sparire qualsiasi idea su quando ci siano le lezioni o inizino gli esami, tra i vari "piani" estivi. Emma e Mery raccontano poi le loro avventure tra swag e Rapublic, l'imbarazzante incapacità di Mery di aprire una bottiglia senza cavatappi e il suo litigio con ChatGPT che l'ha fatta passare a Gemini. A seguire c'è il racconto del sogno di Nicole in cui era segretamente fidanzata con Mery senza essere ricambiata, i saluti alle mamme che ascoltano sempre, un po' di argomenti random a raffica, come sempre, per chiudere in bellezza, i nomi dati da Mery agli insetti.</p>
+
+----
+
+Layout: 
+
+----
+
+Uuid: pe2cassino000002

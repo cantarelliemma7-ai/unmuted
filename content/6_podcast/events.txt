@@ -1,0 +1,308 @@
+Title: Podcast
+
+----
+
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "none"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#64002f",
+                            "overlay_opacity": 65,
+                            "text_color": "#0E0E0E",
+                            "width": "1440",
+                            "height": 694,
+                            "radius": 0,
+                            "title": "",
+                            "link": "",
+                            "text": "",
+                            "image": [
+                                "file://hdbxddx4l6xpraof"
+                            ]
+                        },
+                        "id": "p1000000-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "p1000000-0002-4000-8000-000000000002",
+                "width": "1/1"
+            }
+        ],
+        "id": "p1000000-0003-4000-8000-000000000003"
+    },
+    {
+        "attrs": {
+            "background": "sky",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "none"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#6DA6D0",
+                            "overlay_opacity": 100,
+                            "text_color": "#64002f",
+                            "width": "1440",
+                            "height": 416,
+                            "radius": 0,
+                            "title": "(S)COINQUILINE",
+                            "link": "",
+                            "text": "<p>(S)coinquiline - Sammarinesi importate</p><p>Un podcast di intrattenimento che racconta, senza filtri, la vita da fuorise nella Repubblica di San Marino. Al microfono, Emma, Nicole e Mery: tre amiche iscritte al corso di lauira di design, pronte a condividervi esperienze, errori, gossip e momenti di vita universitaria. In ogni episodio, sarete partecipi insieme a noi e ad altri ospiti, di aneddoti, curiosità, storie leggere e spontanee, con la speranza di divertirvi e farvi rilassare mentre vi portiamo con noi alal scoperta della (nostra) vita da fuorisede </p>",
+                            "image": []
+                        },
+                        "id": "3405a4d6-8b5a-442f-bf23-46b7503d837c",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "230c552f-a9c1-48ac-bda8-b2b8cc0115cf",
+                "width": "1/1"
+            }
+        ],
+        "id": "88cd5525-4dcb-4b39-a5c4-abb26662ef81"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "14px",
+            "gap": "0px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "text": "PREVIOUSLY ON",
+                            "style": "wide-black",
+                            "align": "center",
+                            "color": "#64002f",
+                            "link": ""
+                        },
+                        "id": "p2000000-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "section_title"
+                    }
+                ],
+                "id": "p2000000-0002-4000-8000-000000000002",
+                "width": "1/1"
+            }
+        ],
+        "id": "p2000000-0003-4000-8000-000000000003"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "34px",
+            "padding_y": "small"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://g3h90svhwlihlejr"
+                            ],
+                            "popup_image": [],
+                            "title": "Facciamo come Baglioni ",
+                            "date": "06/07/2026",
+                            "location": "",
+                            "link": "page://pe1baglioni00001",
+                            "description": "<p>Nicole, Emma e Mery chiudono la prima stagione salutando il pubblico prima della pausa estiva con la solita ironia, nonostante il caldo sammarinese.</p>"
+                        },
+                        "id": "p3000001-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "1f2840b3-f261-4893-909e-07ff66aecea0",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://oke91nyiobdtdhc3"
+                            ],
+                            "popup_image": [],
+                            "title": "CASSINO",
+                            "date": "17/06/2026",
+                            "location": "",
+                            "link": "page://pe2cassino000002",
+                            "description": "<p>Tra confusione su lezioni ed esami e i primi piani per l'estate, Emma, Mery e Nicole raccontano senza filtri l'ultimo \"cassino\" combinato. </p>"
+                        },
+                        "id": "p3000001-0002-4000-8000-000000000002",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "8c15ce20-a12d-49f6-9475-953acd61e17e",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://lgrjrrptvplaresf"
+                            ],
+                            "popup_image": [],
+                            "title": "SWAGgando",
+                            "date": "25/05/2026",
+                            "location": "",
+                            "link": "page://pe3swaggando0003",
+                            "description": "<p> Ospiti attesissimi di questa puntata, dopo essersi fatti attendere, gli SWAG MARINO, che raccontano la nascita del progetto, gli inizi alla consolle, le prime feste organizzate e i retroscena su team, merch e progetti futuri.</p>"
+                        },
+                        "id": "p3000001-0003-4000-8000-000000000003",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "1f1fd411-631c-4ae5-878d-4676321f0ef8",
+                "width": "1/3"
+            }
+        ],
+        "id": "f155fa5d-fd1a-4462-9e71-65f8e7500443"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "34px",
+            "padding_y": "small"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://nozf2ml0jhs5eiuw"
+                            ],
+                            "popup_image": [],
+                            "title": "Complotti con il Collettivo 739",
+                            "date": "11/05/2026",
+                            "location": "",
+                            "link": "page://pe4complotti0004",
+                            "description": "<p>Ospiti di questa puntata sono Filippo e Sofia del Collettivo 739, che raccontano la storia, la nascita e i progetti del loro gruppo</p>"
+                        },
+                        "id": "p3000002-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "p3000002-1001-4000-8000-000000000001",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://lorabdyow056nmqj"
+                            ],
+                            "popup_image": [],
+                            "title": "Q&A",
+                            "date": "27/04/2026",
+                            "location": "",
+                            "link": "page://pe5qanda00000005",
+                            "description": "<p> In una puntata dal tono più intimo e malinconico, Emma, Mery e Nicole rispondono alle domande degli ascoltatori raccontando il lato più complesso della vita da fuorisede e la gestione dei rapporti a distanza. </p>"
+                        },
+                        "id": "p3000002-0002-4000-8000-000000000002",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "p3000002-1002-4000-8000-000000000002",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://8tgi374jkappkehs"
+                            ],
+                            "popup_image": [],
+                            "title": "Preferiresti?",
+                            "date": "14/04/2026",
+                            "location": "",
+                            "link": "page://pe6preferirest06",
+                            "description": "<p>mma, Mery e Nicole tornano a raccontare senza filtri la loro quotidianità a San Marino tra nuovi lavori, figure imbarazzanti, serate al casinò e la nuova passione di Nicole per il teatro in solitaria.</p>"
+                        },
+                        "id": "p3000002-0003-4000-8000-000000000003",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "p3000002-1003-4000-8000-000000000003",
+                "width": "1/3"
+            }
+        ],
+        "id": "p3000002-0000-4000-8000-000000000000"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "34px",
+            "padding_y": "small"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [
+                                "file://cdeuctzu7gmyr0ml"
+                            ],
+                            "popup_image": [],
+                            "title": "Pilota",
+                            "date": "13/03/2026",
+                            "location": "",
+                            "link": "page://pe7pilota0000007",
+                            "description": "<p>Emma, Mery e Nicole si presentano e inaugurano il podcast raccontando senza filtri la loro nuova vita da fuorisede a San Marino: dalla scelta dell'università al primo incontro, fino alle feste, alla prima sessione d'esami e agli immancabili litigi sulla spazzatura. </p>"
+                        },
+                        "id": "p3000003-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "p3000003-1001-4000-8000-000000000001",
+                "width": "1/3"
+            },
+            {
+                "blocks": [],
+                "id": "p3000003-1002-4000-8000-000000000002",
+                "width": "1/3"
+            },
+            {
+                "blocks": [],
+                "id": "p3000003-1003-4000-8000-000000000003",
+                "width": "1/3"
+            }
+        ],
+        "id": "p3000003-0000-4000-8000-000000000000"
+    }
+]
+
+----
+
+Uuid: 3xseuxntd9hiozhe

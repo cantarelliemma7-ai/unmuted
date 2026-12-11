@@ -36,3 +36,8 @@ fields:
       left: Sinistra
       center: Centrato
       right: Destra
+  radius:
+    label: Arrotondamento bordi (opzionale)
+    type: text
+    placeholder: "es. 40% oppure 2rem"
+    width: 1/2

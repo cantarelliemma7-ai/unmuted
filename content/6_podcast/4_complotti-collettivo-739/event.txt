@@ -1,0 +1,33 @@
+Title: Complotti con il Collettivo 739
+
+----
+
+Number: EP. 4
+
+----
+
+Date: 11/05/2026
+
+----
+
+Guests: Collettivo 739
+
+----
+
+Audio-url: https://open.spotify.com/episode/5veFwgAiNfHX2RmoBMTJC0?si=2BPpnOzcRDmFIq4ASCt-mA
+
+----
+
+Cover: - 'file://nozf2ml0jhs5eiuw'
+
+----
+
+Description: <p> In questa puntata abbiamo con noi degli ospiti speciali, Filippo e Sofia, che fanno parte del Collettivo 739, che ci raccontano un po’ di loro, di come è nato il collettivo e di cosa si occupa. Poi ci scolleghiamo un attimo dal discorso e parliamo dell’uomo sulla luna, di chirurgia plastica, di bici, di case e dei loro proprietari, di vita da fuorisede, di cibo, di drink, di dare indicazioni e di concerti.</p>
+
+----
+
+Layout: 
+
+----
+
+Uuid: pe4complotti0004

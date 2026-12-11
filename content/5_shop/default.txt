@@ -1,0 +1,171 @@
+Title: shop
+
+----
+
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://h8enhg8fwfmjwnne"
+                            ],
+                            "src": "",
+                            "alt": "Alfazoo",
+                            "caption": "",
+                            "link": "page://qm3s2q3ylwboz1xc",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "4463acd3-8237-43f7-9d73-b577fa23b034",
+                        "isHidden": false,
+                        "type": "image"
+                    },
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://twlban7k8cqbn9gt"
+                            ],
+                            "src": "",
+                            "alt": "Alfabeti modernisti italiani",
+                            "caption": "",
+                            "link": "page://qm3s2q3ylwboz1xc",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "be1b92d9-a3d8-4ad9-bcb4-348e1165a09a",
+                        "isHidden": false,
+                        "type": "image"
+                    },
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://7iqje20ssbfu7ofm"
+                            ],
+                            "src": "",
+                            "alt": "Libro",
+                            "caption": "",
+                            "link": "page://qm3s2q3ylwboz1xc",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "a7e101cb-ca6c-4687-a76c-a9e04c3daa85",
+                        "isHidden": false,
+                        "type": "image"
+                    },
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://excueuvona89kmju"
+                            ],
+                            "src": "",
+                            "alt": "Ameriguns",
+                            "caption": "",
+                            "link": "page://qm3s2q3ylwboz1xc",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "02312de8-321a-4d0b-ad56-e9174e1c40f3",
+                        "isHidden": false,
+                        "type": "image"
+                    }
+                ],
+                "id": "8fb3945d-c88a-418e-aeb1-1bdb319c14f3",
+                "width": "1/2"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://rlliwhzb2aagr6on"
+                            ],
+                            "src": "",
+                            "alt": "Totebag",
+                            "caption": "",
+                            "link": "page://ezczpk5feg5iusyq",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "d3fb961b-3f59-4e2e-b3a3-832dc3429139",
+                        "isHidden": false,
+                        "type": "image"
+                    },
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://wthqjnuqaphdp4ha"
+                            ],
+                            "src": "",
+                            "alt": "Miao",
+                            "caption": "",
+                            "link": "page://ezczpk5feg5iusyq",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "6e6e9d6a-d437-4ddd-8bc2-97465d72675b",
+                        "isHidden": false,
+                        "type": "image"
+                    },
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://3c4w4kg6lk0khczn"
+                            ],
+                            "src": "",
+                            "alt": "Monolite",
+                            "caption": "",
+                            "link": "page://ezczpk5feg5iusyq",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "8df3e508-8291-4d4c-a0b7-25e82dab75c6",
+                        "isHidden": false,
+                        "type": "image"
+                    },
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://rheiminn2ehqlemt"
+                            ],
+                            "src": "",
+                            "alt": "Traliccio",
+                            "caption": "",
+                            "link": "page://ezczpk5feg5iusyq",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "14f415a2-8ade-40ed-b6c7-de67365e434c",
+                        "isHidden": false,
+                        "type": "image"
+                    }
+                ],
+                "id": "34aafe1b-6a16-4d38-901b-b6bc41b406ed",
+                "width": "1/2"
+            }
+        ],
+        "id": "7f8f6468-80fe-4465-861e-1382110e9c8e"
+    }
+]
+
+----
+
+Uuid: kdjb1dayhi4l5pg0

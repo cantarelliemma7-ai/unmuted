@@ -55,6 +55,7 @@ fieldsets:
     label: Blocchi custom unmuted
     type: group
     fieldsets:
+      - collection_item
       - rectangle
       - event_card
       - podcast_episode

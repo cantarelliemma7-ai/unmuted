@@ -13,7 +13,7 @@ $headerStyles = [
   <title><?= $page->isHomePage() ? $site->title()->esc() : $page->title()->esc() . ' | ' . $site->title()->esc() ?></title>
   <?= css('assets/css/index.css') ?>
 </head>
-<body class="template-<?= esc($page->template()->name(), 'attr') ?>">
+<body class="template-<?= esc($page->template()->name(), 'attr') ?> page-<?= esc($page->uid(), 'attr') ?>">
   <header class="site-header has-rect-bg" style="<?= implode('; ', $headerStyles) ?>">
     <div class="site-header-inner">
       <?php if (!$page->isHomePage()): ?>

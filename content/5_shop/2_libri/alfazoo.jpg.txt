@@ -1,0 +1,5 @@
+Uuid: olxdazvjvpe911fh
+
+----
+
+Template: blocks/image

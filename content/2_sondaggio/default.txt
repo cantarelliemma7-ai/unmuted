@@ -2,6 +2,99 @@ Title: sondaggio
 
 ----
 
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "transparent",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "none"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#64002f",
+                            "overlay_opacity": 65,
+                            "text_color": "#0E0E0E",
+                            "width": "1440",
+                            "height": 694,
+                            "radius": 0,
+                            "title": "",
+                            "link": "",
+                            "text": "",
+                            "image": [
+                                "file://nhkmvhvo2zskiqm2"
+                            ]
+                        },
+                        "id": "29a9aad4-1848-4339-bfd7-1eb14c10c08f",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "c4de522d-190b-445b-b652-29e57a947d43",
+                "width": "1/1"
+            }
+        ],
+        "id": "9023be9e-ce29-4217-be5a-ca5a625f5835"
+    },
+    {
+        "attrs": {
+            "background": "sky",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "none"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#6DA6D0",
+                            "overlay_opacity": 100,
+                            "text_color": "#64002f",
+                            "width": "1440",
+                            "height": 416,
+                            "radius": 0,
+                            "title": "SHARE YOUR OPINION",
+                            "link": "",
+                            "text": "<p>Non vogliamo essere noi a scegliere di cosa parlare! Vogliamo dare spazio anche alle vostra idee, curiosità e interessi. Per questo abbiamo creato un sondaggio in cui potrete votare l’argomento che vi piacerebbe approfondire nella prossima puntata. La vostra voce conta: scegliete il tema che vi incuriosisce di più e contribuite a costruire insieme a noi il prossimo episodio di Unmuted. <br>Quindi diteci, di cosa parleremo nella prossima puntata del 11/02/2027???</p>",
+                            "image": []
+                        },
+                        "id": "453a73ad-eb4d-4f91-bcd9-bf79d0383401",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "363cc614-8182-4216-a941-888ec83a42f1",
+                "width": "1/1"
+            }
+        ],
+        "id": "80f1a1e0-345c-4789-b5a4-51819a443c7b"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [],
+                "id": "7408f9e1-ab8d-4979-b833-17cfb87498ae",
+                "width": "1/1"
+            }
+        ],
+        "id": "66961955-f897-4156-a7f8-8d334c186e61"
+    }
+]
+
+----
+
 Text: 
 
 ----

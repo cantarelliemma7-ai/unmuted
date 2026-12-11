@@ -6,15 +6,34 @@ if (empty($layouts) || $layouts->isEmpty()) {
 
 $isProductOnlyRow = static function (\Kirby\Cms\Layout $layout): array|false {
   $products = [];
+  $hasLegacyCard = false;
   foreach ($layout->columns() as $col) {
     foreach ($col->blocks() as $block) {
-      if ($block->type() !== 'product_card') {
-        return false;
+      if ($block->type() === 'product_card') {
+        $products[] = $block;
+        $hasLegacyCard = true;
+        continue;
       }
-      $products[] = $block;
+      if ($block->type() === 'collection_item') {
+        $picked = $block->items()->toPages();
+        if ($picked->isEmpty()) {
+          return false;
+        }
+        foreach ($picked as $pickedPage) {
+          if ($pickedPage->intendedTemplate()->name() !== 'risma-product') {
+            return false;
+          }
+          $products[] = $pickedPage;
+        }
+        continue;
+      }
+      return false;
     }
   }
-  return count($products) > 0 ? $products : false;
+  if (count($products) === 0) {
+    return false;
+  }
+  return ['items' => $products, 'legacy' => $hasLegacyCard];
 };
 
 $items = $layouts->values();
@@ -27,17 +46,23 @@ $total = count($items);
     $rowProducts = $isProductOnlyRow($layout);
 
     if ($rowProducts !== false) {
-      $groupedProducts = $rowProducts;
-      while ($i + 1 < $total) {
-        $nextProducts = $isProductOnlyRow($items[$i + 1]);
+      $groupedProducts = $rowProducts['items'];
+      $hasLegacyCard   = $rowProducts['legacy'];
+      $endIndex        = $i;
+      while ($endIndex + 1 < $total) {
+        $nextProducts = $isProductOnlyRow($items[$endIndex + 1]);
         if ($nextProducts === false) {
           break;
         }
-        $groupedProducts = array_merge($groupedProducts, $nextProducts);
-        $i++;
+        $groupedProducts = array_merge($groupedProducts, $nextProducts['items']);
+        $hasLegacyCard   = $hasLegacyCard || $nextProducts['legacy'];
+        $endIndex++;
       }
-      snippet('obys-products', ['products' => $groupedProducts]);
-      continue;
+      if ($hasLegacyCard || count($groupedProducts) >= 2) {
+        $i = $endIndex;
+        snippet('obys-products', ['products' => $groupedProducts]);
+        continue;
+      }
     }
 
     $bg  = (string)$layout->attrs()->background()->or('cream')->value();
@@ -75,7 +100,28 @@ $total = count($items);
       <div class="layout-grid">
         <?php foreach ($layout->columns() as $column): ?>
           <div class="layout-col" style="--col-span: <?= (int)$column->span() ?>">
-            <?= $column->blocks() ?>
+            <?php
+            $colBlocks = $column->blocks()->values();
+            $colCount  = count($colBlocks);
+            for ($b = 0; $b < $colCount; $b++):
+              $curBlock  = $colBlocks[$b];
+              $nextBlock = $b + 1 < $colCount ? $colBlocks[$b + 1] : null;
+              if (
+                $curBlock->type() === 'rectangle' &&
+                !$curBlock->image()->toFile() &&
+                $nextBlock &&
+                $nextBlock->type() === 'cta_button'
+              ) {
+                snippet('blocks/rectangle', [
+                  'block'    => $curBlock,
+                  'ctaBlock' => $nextBlock,
+                ]);
+                $b++;
+              } else {
+                echo $curBlock;
+              }
+            endfor;
+            ?>
           </div>
         <?php endforeach ?>
       </div>

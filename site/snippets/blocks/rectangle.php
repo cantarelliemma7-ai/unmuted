@@ -68,13 +68,34 @@ $href = $linkUrl ? ' href="' . esc($linkUrl, 'attr') . '"' : '';
     <div class="block-rectangle-overlay" aria-hidden="true"></div>
   <?php endif ?>
 
-  <?php if ($block->title()->isNotEmpty() || $block->text()->isNotEmpty()): ?>
+  <?php if ($block->title()->isNotEmpty() || $block->text()->isNotEmpty() || !empty($ctaBlock)): ?>
     <div class="block-rectangle-content">
       <?php if ($block->title()->isNotEmpty()): ?>
-        <h2 class="block-rectangle-title"><?= $block->title()->esc() ?></h2>
+        <?php
+        $rectTitleText = trim((string)$block->title()->value());
+        $rectTitleLen  = mb_strlen($rectTitleText);
+        $rectTitleStyle = '';
+        if ($rectTitleLen > 14) {
+          $scale = max(0.45, min(1, 13.5 / $rectTitleLen));
+          $vw    = round(7.9167 * $scale, 4);
+          $rem   = round(7.125 * $scale, 4);
+          $min   = round(max(1.5, 2 * $scale), 4);
+          $rectTitleStyle = ' style="font-size: clamp(' . $min . 'rem, ' . $vw . 'vw, ' . $rem . 'rem)"';
+        }
+        ?>
+        <h2 class="block-rectangle-title"<?= $rectTitleStyle ?>><?= $block->title()->esc() ?></h2>
       <?php endif ?>
-      <?php if ($block->text()->isNotEmpty()): ?>
-        <div class="block-rectangle-text"><?= $block->text() ?></div>
+      <?php if ($block->text()->isNotEmpty() || !empty($ctaBlock)): ?>
+        <div class="block-rectangle-body<?= !empty($ctaBlock) ? ' has-cta' : '' ?>">
+          <?php if ($block->text()->isNotEmpty()): ?>
+            <div class="block-rectangle-text"><?= $block->text() ?></div>
+          <?php endif ?>
+          <?php if (!empty($ctaBlock)): ?>
+            <div class="block-rectangle-cta">
+              <?= $ctaBlock ?>
+            </div>
+          <?php endif ?>
+        </div>
       <?php endif ?>
     </div>
   <?php endif ?>

@@ -66,5 +66,6 @@ $footerStyles = implode('; ', [
   <?= js('assets/js/wordmark-motion.js', ['defer' => true]) ?>
   <?= js('assets/js/header-scroll.js', ['defer' => true]) ?>
   <?= js('assets/js/obys-products.js', ['defer' => true]) ?>
+  <?= js('assets/js/media-lightbox.js', ['defer' => true]) ?>
 </body>
 </html>

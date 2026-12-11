@@ -1,0 +1,33 @@
+Title: Q&A
+
+----
+
+Number: EP. 3
+
+----
+
+Date: 27/04/2026
+
+----
+
+Guests: 
+
+----
+
+Audio-url: https://open.spotify.com/episode/4QqcubICoNNsplJtUph76V?si=Qlqg-8IZQDi8hCn6xN9aLw
+
+----
+
+Cover: - 'file://lorabdyow056nmqj'
+
+----
+
+Description: <p>In questa puntata, che ci ha dato un po’ di malinconia, rispondiamo alle vostre domande raccontandovi la parte più “difficile” della vita da fuorisede e consigli sull’università, dei lavori dei nostri sogni da bambine, delle nostre esperienze sportive, dei nostri drink preferiti e di che cibo ci sentiamo, di come gestiamo le relazioni, anche di amicizia, a distanza e le nostre “avventure” coi mezzi. </p>
+
+----
+
+Layout: 
+
+----
+
+Uuid: pe5qanda00000005

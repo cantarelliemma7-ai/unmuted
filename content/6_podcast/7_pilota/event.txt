@@ -1,0 +1,33 @@
+Title: Pilota
+
+----
+
+Number: EP. 1
+
+----
+
+Date: 13/03/2026
+
+----
+
+Guests: 
+
+----
+
+Audio-url: https://open.spotify.com/episode/5rEAlo83P0aAnii0ctq2tg?si=CZPtZYlcTEmcFI2kEfhG7w
+
+----
+
+Cover: - 'file://cdeuctzu7gmyr0ml'
+
+----
+
+Description: <p>Ciao a tutti! Benvenuti in questo nuovo podcast! Siamo Emma, Mery e Nicole, tre amiche che condividono esperienze, errori, gossip e piccole conquiste della vita lontano da casa. Parliamo di università, amicizie e aneddoti personali, senza copioni né filtri, proprio come faremmo sul divano di casa. In questa puntata vi raccontiamo chi siamo e come abbiamo scelto l’università di San Marino, di come ci siamo conosciute, delle nostre nuove casette, delle prime feste, dei corsi universitari e della nostra prima sessione e delle incomprensioni e dei litigi sulla spazzatura.   </p>
+
+----
+
+Layout: 
+
+----
+
+Uuid: pe7pilota0000007

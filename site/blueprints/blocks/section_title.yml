@@ -31,3 +31,10 @@ fields:
     format: hex
     default: "#64002f"
     width: 1/3
+  link:
+    label: Collegamento (opzionale)
+    type: link
+    options:
+      - page
+      - url
+      - anchor

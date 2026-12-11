@@ -1,0 +1,20 @@
+name: Elemento Collezione
+icon: grid
+preview: fields
+wysiwyg: true
+fields:
+  items:
+    label: Oggetti dalle collezioni
+    type: pagepicker
+    multiple: true
+    subpages: false
+    query: site.index.filterBy('intendedTemplate', 'in', ['event', 'risma-event', 'risma-product', 'risma-book'])
+    layout: cards
+    size: small
+    image:
+      ratio: 422/378
+      cover: true
+      query: page.cover.toFile ?? page.images.first
+    text: "{{ page.title }}"
+    info: "{{ page.blueprint.title }}"
+    empty: Seleziona uno o più oggetti dalle collezioni (Eventi, Eventi Risma, Prodotti, Libri).

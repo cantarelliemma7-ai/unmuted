@@ -26,10 +26,9 @@ fields:
     width: 1/2
   audio_url:
     label: Link ascolto (Spotify / YouTube / URL)
-    type: link
-    options:
-      - url
-      - page
+    type: text
+    icon: url
+    placeholder: "https://open.spotify.com/episode/..."
     width: 1/2
   description:
     label: Descrizione

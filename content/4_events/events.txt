@@ -40,22 +40,6 @@ Layout:
             }
         ],
         "id": "835aad15-b83a-4262-a8ed-22108fe36a82"
-    },
-    {
-        "attrs": {
-            "background": "cream",
-            "padding_x": "34px",
-            "gap": "53px",
-            "padding_y": "medium"
-        },
-        "columns": [
-            {
-                "blocks": [],
-                "id": "e24e8702-395d-4693-896f-84a08c913823",
-                "width": "1/1"
-            }
-        ],
-        "id": "af48f86f-92ba-432f-a465-8ecd821fab89"
     }
 ]
 

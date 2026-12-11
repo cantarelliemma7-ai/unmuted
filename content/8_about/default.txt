@@ -1,0 +1,224 @@
+Title: about
+
+----
+
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "transparent",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "none"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#64002f",
+                            "overlay_opacity": 65,
+                            "text_color": "#0E0E0E",
+                            "width": "1440",
+                            "height": 694,
+                            "radius": 0,
+                            "title": "",
+                            "link": "",
+                            "text": "",
+                            "image": [
+                                "file://vbdbmvtwawmitgx6"
+                            ]
+                        },
+                        "id": "a1000001-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "a1000001-1001-4000-8000-000000000001",
+                "width": "1/1"
+            }
+        ],
+        "id": "a1000001-0000-4000-8000-000000000001"
+    },
+    {
+        "attrs": {
+            "background": "sky",
+            "padding_x": "0px",
+            "gap": "0px",
+            "padding_y": "none"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "bg_color": "#6DA6D0",
+                            "overlay_opacity": 100,
+                            "text_color": "#64002f",
+                            "width": "1440",
+                            "height": 416,
+                            "radius": 0,
+                            "title": "ABOUT",
+                            "link": "",
+                            "text": "<p>UNMUTED è un progetto pensato per dare voce agli studenti, offrendo loro uno spazio in cui esprimere liberamente le proprie opinioni, condividere idee e confrontarsi su temi che li riguardano. Il nome richiama proprio il desiderio di non rimanere in silenzio, ma di trasformare i pensieri degli studenti in occasioni di dialogo e partecipazione. Attraverso il podcast, il sito e un sistema di sondaggi, gli utenti potranno contribuire alla scelta degli argomenti delle future puntate, diventando parte attiva del progetto. L'obiettivo è creare uno spazio di condivisione in cui ogni studente possa sentirsi ascoltato e rappresentato.</p>",
+                            "image": []
+                        },
+                        "id": "a1000002-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "rectangle"
+                    }
+                ],
+                "id": "a1000002-1001-4000-8000-000000000001",
+                "width": "1/1"
+            }
+        ],
+        "id": "a1000002-0000-4000-8000-000000000001"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "34px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [],
+                            "popup_image": [],
+                            "title": "Blocco 1",
+                            "date": "",
+                            "location": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1000003-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "a1000003-1001-4000-8000-000000000001",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [],
+                            "popup_image": [],
+                            "title": "Blocco 2",
+                            "date": "",
+                            "location": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1000003-0002-4000-8000-000000000002",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "a1000003-1002-4000-8000-000000000002",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [],
+                            "popup_image": [],
+                            "title": "Blocco 3",
+                            "date": "",
+                            "location": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1000003-0003-4000-8000-000000000003",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "a1000003-1003-4000-8000-000000000003",
+                "width": "1/3"
+            }
+        ],
+        "id": "a1000003-0000-4000-8000-000000000001"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "34px",
+            "padding_y": "small"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [],
+                            "popup_image": [],
+                            "title": "Blocco 4",
+                            "date": "",
+                            "location": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1000004-0001-4000-8000-000000000001",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "a1000004-1001-4000-8000-000000000001",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [],
+                            "popup_image": [],
+                            "title": "Blocco 5",
+                            "date": "",
+                            "location": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1000004-0002-4000-8000-000000000002",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "a1000004-1002-4000-8000-000000000002",
+                "width": "1/3"
+            },
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "image": [],
+                            "popup_image": [],
+                            "title": "Blocco 6",
+                            "date": "",
+                            "location": "",
+                            "link": "",
+                            "description": ""
+                        },
+                        "id": "a1000004-0003-4000-8000-000000000003",
+                        "isHidden": false,
+                        "type": "event_card"
+                    }
+                ],
+                "id": "a1000004-1003-4000-8000-000000000003",
+                "width": "1/3"
+            }
+        ],
+        "id": "a1000004-0000-4000-8000-000000000001"
+    }
+]
+
+----
+
+Uuid: 8aboutpage000001

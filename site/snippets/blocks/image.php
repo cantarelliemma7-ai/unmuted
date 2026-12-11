@@ -40,6 +40,8 @@ if ($caption->isNotEmpty()) {
       $cardTitle = $firstLine;
     }
     $cardText = trim(html_entity_decode(strip_tags(implode("\n", $restLines)), ENT_QUOTES | ENT_HTML5, 'UTF-8'));
+  } elseif ($firstLine !== '') {
+    $cardTitle = $firstLine;
   }
 }
 ?>

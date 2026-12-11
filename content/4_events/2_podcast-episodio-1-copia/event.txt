@@ -1,0 +1,33 @@
+Title: Podcast episodio 1 Copia
+
+----
+
+Number: EP. 5
+
+----
+
+Date: 12/09/1992
+
+----
+
+Guests: SWAG MARINO
+
+----
+
+Audio-url: https://open.spotify.com/intl-it/track/0Sd7Zwy7IVlzskj3YH4xd8?si=fcadbaecd777494c
+
+----
+
+Cover: - ''
+
+----
+
+Description: <h2>Just files and folders</h2><p>Kirby stores your content in simple text files. Folders are pages. Add images, documents and videos and you are ready to go. It’s that simple.</p>
+
+----
+
+Layout: 
+
+----
+
+Uuid: cybscvq3ygbkugsm

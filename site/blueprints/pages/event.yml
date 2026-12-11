@@ -1,0 +1,59 @@
+title: Evento / Episodio Podcast
+
+fields:
+  number:
+    label: Numero episodio
+    type: text
+    placeholder: "es. EP.5"
+    width: 1/4
+  date:
+    label: Data uscita
+    type: text
+    placeholder: "es. 25/05/2026"
+    width: 1/4
+  guests:
+    label: Ospiti (opzionale)
+    type: text
+    placeholder: "es. SWAG MARINO"
+    width: 1/2
+  audio_url:
+    label: Link ascolto / Traccia Spotify
+    type: text
+    icon: url
+    placeholder: "https://open.spotify.com/episode/..."
+    width: 1/2
+    help: "Incolla un link Spotify (es. https://open.spotify.com/episode/... o /track/...) oppure il codice embed per visualizzare il player con i controlli audio."
+  cover:
+    label: Copertina episodio (opzionale)
+    type: filepicker
+    multiple: false
+    layout: cards
+    size: small
+    width: 1/2
+  description:
+    label: Descrizione
+    type: writer
+    inline: false
+  layout:
+    extends: fields/layout
+  files:
+    label: File e media dell'episodio
+    type: filelist
+
+tabs:
+  details:
+    label: Dettagli Episodio
+    icon: audio
+    fields:
+      - number
+      - date
+      - guests
+      - audio_url
+      - cover
+      - description
+      - layout
+  files:
+    label: Media
+    icon: images
+    fields:
+      - files

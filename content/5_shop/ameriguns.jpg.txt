@@ -1,0 +1,5 @@
+Uuid: excueuvona89kmju
+
+----
+
+Template: blocks/image

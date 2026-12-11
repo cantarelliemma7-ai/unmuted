@@ -1,0 +1,33 @@
+Title: Ameriguns
+
+----
+
+Cover: - 'file://excueuvona89kmju'
+
+----
+
+Author: 
+
+----
+
+Publisher: 
+
+----
+
+Price: 
+
+----
+
+Isbn: 
+
+----
+
+Description: 
+
+----
+
+Layout: []
+
+----
+
+Uuid: sb4ameriguns0004

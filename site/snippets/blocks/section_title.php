@@ -18,8 +18,16 @@ if (!in_array($align, ['left', 'center', 'right'], true)) {
 if (!preg_match('/^#[0-9a-fA-F]{3,8}$/', $color)) {
   $color = '#64002f';
 }
+
+$linkUrl = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
 ?>
 <h2
   class="block-section-title block-section-title--<?= $style ?> block-section-title--<?= $align ?>"
   style="color: <?= $color ?>"
-><?= $block->text()->esc() ?></h2>
+>
+  <?php if ($linkUrl): ?>
+    <a href="<?= esc($linkUrl, 'attr') ?>" class="block-section-title-link"><?= $block->text()->esc() ?></a>
+  <?php else: ?>
+    <?= $block->text()->esc() ?>
+  <?php endif ?>
+</h2>

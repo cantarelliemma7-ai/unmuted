@@ -2,10 +2,6 @@ Title: Home
 
 ----
 
-Headline: unmuted
-
-----
-
 Layout:
 
 [
@@ -71,6 +67,18 @@ Layout:
                         "id": "3a6e966a-7436-47c7-b5b4-08fe65514e1d",
                         "isHidden": false,
                         "type": "rectangle"
+                    },
+                    {
+                        "content": {
+                            "label": "ANYTHING TO SAY?",
+                            "link": "page://1dhwcwqcyrb2pabc",
+                            "variant": "burgundy",
+                            "align": "center",
+                            "radius": "40%"
+                        },
+                        "id": "71fec6d0-af78-40e4-97fa-79c20fb293a8",
+                        "isHidden": false,
+                        "type": "cta_button"
                     }
                 ],
                 "id": "c1f8a210-1002-4000-8000-000000000002",
@@ -91,31 +99,53 @@ Layout:
                 "blocks": [
                     {
                         "content": {
-                            "number": "EP.5",
-                            "title": "SWAGgando",
-                            "date": "25/05/2026",
-                            "guests": "",
-                            "audio_url": "",
-                            "description": "<p>In questa puntata abbiamo gli ospiti più attesi di sempre, dopo averci ghostate, abbiamo con noi gli SWAG MARINO!!!</p>",
-                            "cover": []
+                            "items": [
+                                "page://xry6uapzjz1a29vf"
+                            ]
                         },
-                        "id": "e5f8a210-3001-4000-8000-000000000005",
+                        "id": "c7f2a116-f475-4102-aa65-a1848ea727a5",
                         "isHidden": false,
-                        "type": "podcast_episode"
+                        "type": "collection_item"
                     }
                 ],
                 "id": "c1f8a210-1003-4000-8000-000000000003",
-                "width": "1/2"
-            },
-            {
-                "blocks": [],
-                "id": "c1f8a210-1004-4000-8000-000000000004",
-                "width": "1/2"
+                "width": "1/1"
             }
         ],
         "id": "l1f8a210-3000-4000-8000-000000000003"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "large"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "items": [
+                                "page://rp1totebag000001"
+                            ]
+                        },
+                        "id": "5ec0be5e-6d37-4e4b-8695-3d9561d38b15",
+                        "isHidden": false,
+                        "type": "collection_item"
+                    }
+                ],
+                "id": "c1f8a210-1004-4000-8000-000000000004",
+                "width": "1/1"
+            }
+        ],
+        "id": "l1f8a210-4000-4000-8000-000000000004"
     }
 ]
+
+----
+
+Headline: unmuted
 
 ----
 

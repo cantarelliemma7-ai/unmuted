@@ -1,0 +1,33 @@
+Title: Alfazoo
+
+----
+
+Cover: - 'file://h8enhg8fwfmjwnne'
+
+----
+
+Author: 
+
+----
+
+Publisher: 
+
+----
+
+Price: 
+
+----
+
+Isbn: 
+
+----
+
+Description: 
+
+----
+
+Layout: []
+
+----
+
+Uuid: sb1alfazoo000001

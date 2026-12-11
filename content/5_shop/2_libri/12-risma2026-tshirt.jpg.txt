@@ -1,0 +1,5 @@
+Uuid: icxy1gogxdzzdetw
+
+----
+
+Template: blocks/image

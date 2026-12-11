@@ -1,0 +1,5 @@
+Uuid: rheiminn2ehqlemt
+
+----
+
+Template: blocks/image
