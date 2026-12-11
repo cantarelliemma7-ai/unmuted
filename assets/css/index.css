@@ -1608,9 +1608,23 @@ body.has-lightbox-open {
   aspect-ratio: 3 / 4;
 }
 
+.page-about .layout-row--bg-cream {
+  --about-space: clamp(1.5rem, 5.5vw, 5rem);
+  padding: var(--about-space) var(--about-space) 0;
+}
+
+.page-about .layout-row--bg-cream:last-child {
+  padding-bottom: var(--about-space);
+}
+
+.page-about .layout-row--bg-cream .layout-grid {
+  column-gap: var(--about-space);
+  row-gap: var(--about-space);
+}
+
 .page-about .layout-col .block-event-card {
-  width: 80%;
-  margin-inline: auto;
+  width: 100%;
+  margin: 0;
 }
 
 .obys-nav-btn {
