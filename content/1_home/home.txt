@@ -140,6 +140,32 @@ Layout:
             }
         ],
         "id": "l1f8a210-4000-4000-8000-000000000004"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "34px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "level": "h2",
+                            "text": "Test 123"
+                        },
+                        "id": "e4316226-9406-49da-bbc0-c01f935cf883",
+                        "isHidden": false,
+                        "type": "heading"
+                    }
+                ],
+                "id": "b23599c2-0abb-4ae4-b5af-0fc9d113fef7",
+                "width": "1/1"
+            }
+        ],
+        "id": "c3d64963-05cf-4816-80c6-140c51a765bf"
     }
 ]
 
