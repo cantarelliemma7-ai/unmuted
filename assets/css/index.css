@@ -855,10 +855,6 @@ body.has-lightbox-open {
   text-decoration: none;
 }
 
-.block-event-title a:hover {
-  opacity: 0.72;
-}
-
 .block-event-location {
   font-family: "HAL Four Grotesk", sans-serif;
   font-size: 0.875rem;
@@ -995,11 +991,6 @@ body.has-lightbox-open {
 .block-podcast-title a {
   color: inherit;
   text-decoration: none;
-  transition: opacity 0.2s ease;
-}
-
-.block-podcast-title a:hover {
-  opacity: 0.72;
 }
 
 .block-podcast-guests {
