@@ -1626,11 +1626,13 @@ body.has-lightbox-open {
   object-position: center 22%;
 }
 
-.page-podcast-episodio-1 .page-sticky-hero .block-rectangle.has-media {
+.page-podcast-episodio-1 .page-sticky-hero .block-rectangle.has-media,
+.page-oh-my-god-sooo-bad .page-sticky-hero .block-rectangle.has-media {
   background-color: #64002f;
 }
 
-.page-podcast-episodio-1 .page-sticky-hero .block-rectangle-media {
+.page-podcast-episodio-1 .page-sticky-hero .block-rectangle-media,
+.page-oh-my-god-sooo-bad .page-sticky-hero .block-rectangle-media {
   top: var(--header-height, 3.0625rem);
   height: calc(100% - var(--header-height, 3.0625rem));
   object-position: center top;
