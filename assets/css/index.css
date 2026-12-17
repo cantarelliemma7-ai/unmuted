@@ -1626,6 +1626,16 @@ body.has-lightbox-open {
   object-position: center 22%;
 }
 
+.page-podcast-episodio-1 .page-sticky-hero .block-rectangle.has-media {
+  background-color: #64002f;
+}
+
+.page-podcast-episodio-1 .page-sticky-hero .block-rectangle-media {
+  top: var(--header-height, 3.0625rem);
+  height: calc(100% - var(--header-height, 3.0625rem));
+  object-position: center top;
+}
+
 .page-about .block-event-media {
   aspect-ratio: 3 / 4;
 }
