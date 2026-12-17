@@ -1672,6 +1672,15 @@ body.has-lightbox-open {
   height: auto;
 }
 
+.page-oh-my-god-sooo-bad .page-scroll-sheet > .layout-row:first-child {
+  padding-bottom: clamp(0.75rem, 1.5vw, 1.25rem);
+}
+
+.page-oh-my-god-sooo-bad .page-layouts .layout-row {
+  padding-top: clamp(0.75rem, 1.25vw, 1rem);
+  padding-bottom: clamp(0.75rem, 1.25vw, 1rem);
+}
+
 .page-about .block-event-media {
   aspect-ratio: 3 / 4;
 }
