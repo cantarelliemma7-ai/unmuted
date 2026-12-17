@@ -1,0 +1,5 @@
+Uuid: nrjxezlyia6jdaro
+
+----
+
+Template: blocks/image

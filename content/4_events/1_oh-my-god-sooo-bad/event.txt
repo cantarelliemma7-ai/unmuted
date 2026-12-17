@@ -1,4 +1,4 @@
-Title: OH MY GOD, SOOO BAD!!!
+Title: Oh my god, sooo bad!!!
 
 ----
 
@@ -26,8 +26,70 @@ Description: <h2>Nell’Aula Magna, (S)coinquiline e Unmuted hanno portato una p
 
 ----
 
-Layout: 
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "14px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "location": "kirby",
+                            "image": [
+                                "file://nrjxezlyia6jdaro"
+                            ],
+                            "src": "",
+                            "alt": "Nell’Aula Magna, (S)coinquiline e Unmuted hanno portato una puntata di podcast direttamente in università, ricreando un pezzetto di casa e mostrando la vera quotidianità di tre fuorisede. Emma si dedicava allo stretching, Nicole cucinava i broccoli e Mery lavorava all’uncinetto: tre gesti semplici e autentici che raccontano la vita lontano da casa.  L’obiettivo? Mettersi a nudo, abbattere le maschere e mostrarsi per quello che si è, portando un po’ di intimità e spontaneità tra le mura universitarie. L’evento ha coinvolto anche il pubblico, che ha preso parte attivamente a questo momento di condivisione. Proprio da questa esperienza è nata una puntata speciale del podcast, che raccoglie e restituisce l’atmosfera, le voci e le emozioni vissute insieme durante l’incontro.",
+                            "caption": "",
+                            "link": "",
+                            "ratio": "",
+                            "crop": "false"
+                        },
+                        "id": "1b4538be-b73c-4d7f-aba9-266b723187f1",
+                        "isHidden": false,
+                        "type": "image"
+                    }
+                ],
+                "id": "f9306f96-4173-4227-b6f7-066ff0ebf589",
+                "width": "1/1"
+            }
+        ],
+        "id": "2c427434-001e-42bd-b38a-541456484ce7"
+    },
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "14px",
+            "gap": "53px",
+            "padding_y": "medium"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "text": "<p>Nell’Aula Magna, (S)coinquiline e Unmuted hanno portato una puntata di podcast direttamente in università, ricreando un pezzetto di casa e mostrando la vera quotidianità di tre fuorisede. Emma si dedicava allo stretching, Nicole cucinava i broccoli e Mery lavorava all’uncinetto: tre gesti semplici e autentici che raccontano la vita lontano da casa.</p><p>L’obiettivo? Mettersi a nudo, abbattere le maschere e mostrarsi per quello che si è, portando un po’ di intimità e spontaneità tra le mura universitarie. L’evento ha coinvolto anche il pubblico, che ha preso parte attivamente a questo momento di condivisione. Proprio da questa esperienza è nata una puntata speciale del podcast, che raccoglie e restituisce l’atmosfera, le voci e le emozioni vissute insieme durante l’incontro.</p>"
+                        },
+                        "id": "e0086c37-4c93-4a26-9c9a-a0b7765988be",
+                        "isHidden": false,
+                        "type": "text"
+                    }
+                ],
+                "id": "eb2d94d1-9efd-495d-8522-7230fceb8b41",
+                "width": "1/1"
+            }
+        ],
+        "id": "7b6b0e21-171c-4516-9e93-b71917bd5d75"
+    }
+]
 
 ----
 
-Uuid: xry6uapzjz1a29vf
+Uuid: exw5hevgvwjt0o6t

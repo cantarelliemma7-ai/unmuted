@@ -1638,6 +1638,17 @@ body.has-lightbox-open {
   object-position: center top;
 }
 
+.page-oh-my-god-sooo-bad [id="2c427434-001e-42bd-b38a-541456484ce7"] figure {
+  width: clamp(14rem, 30%, 100%);
+  margin: 0;
+}
+
+.page-oh-my-god-sooo-bad [id="2c427434-001e-42bd-b38a-541456484ce7"] figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .page-about .block-event-media {
   aspect-ratio: 3 / 4;
 }
