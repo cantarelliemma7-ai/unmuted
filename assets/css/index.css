@@ -1689,6 +1689,16 @@ body.has-lightbox-open {
 .page-about .layout-col .block-event-card {
   width: 100%;
   margin: 0;
+  transition: none;
+}
+
+.page-about .block-event-card:hover,
+.page-about .block-event-card:focus-within {
+  transform: none;
+}
+
+.page-about .block-event-media::after {
+  display: none;
 }
 
 .obys-nav-btn {
