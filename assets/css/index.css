@@ -1208,23 +1208,34 @@ body.has-lightbox-open {
   white-space: nowrap;
 }
 
-.page-podcast .block-event-media {
+.block-event-media,
+.block-product-media,
+.obys-product-frame {
   position: relative;
 }
 
-.page-podcast .block-event-media::after {
+.block-event-media::after,
+.block-product-media::after,
+.obys-product-frame::after {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 1;
   background-color: #640e32;
   opacity: 0;
   pointer-events: none;
   transition: opacity 0.22s ease;
 }
 
-.page-podcast .block-event-media:hover::after,
-.page-podcast .block-event-media:focus-visible::after,
-.page-podcast .block-event-media:active::after {
+.block-event-media:hover::after,
+.block-event-media:focus-visible::after,
+.block-event-media:active::after,
+.block-product-media:hover::after,
+.block-product-media:focus-visible::after,
+.block-product-media:active::after,
+.obys-product-frame:hover::after,
+.obys-product-frame:focus-visible::after,
+.obys-product-frame:active::after {
   opacity: 0.65;
 }
 
