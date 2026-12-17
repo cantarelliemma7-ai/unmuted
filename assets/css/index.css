@@ -1650,8 +1650,8 @@ body.has-lightbox-open {
 }
 
 .page-oh-my-god-sooo-bad [id="2c427434-001e-42bd-b38a-541456484ce7"] figure {
-  width: clamp(14rem, 30%, 100%);
-  margin: 0;
+  width: clamp(18rem, 70%, 100%);
+  margin: 0 auto;
 }
 
 .page-oh-my-god-sooo-bad [id="2c427434-001e-42bd-b38a-541456484ce7"] figure img {

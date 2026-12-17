@@ -56,20 +56,26 @@ $isSpotify = $audioUrl && preg_match('#(open\.spotify\.com/|spotify:(episode|tra
             <?= $page->description() ?>
           </div>
         <?php endif ?>
-
-        <?php if ($parent = $page->parent()): ?>
-          <div class="block-cta-wrap block-cta-wrap--left">
-            <a href="<?= $parent->url() ?>" class="block-cta-btn block-cta-btn--outline">
-              ← Torna a <?= $parent->title()->esc() ?>
-            </a>
-          </div>
-        <?php endif ?>
       </div>
     </div>
   </section>
 
   <?php if ($layouts->isNotEmpty()): ?>
     <?php snippet('layout', ['layouts' => $layouts]) ?>
+  <?php endif ?>
+
+  <?php if ($parent = $page->parent()): ?>
+    <section class="layout-row layout-row--bg-cream layout-row--py-small" style="--layout-px: var(--edge); --layout-gap: clamp(1.25rem, 3.6806vw, 3.3125rem);">
+      <div class="layout-grid">
+        <div class="layout-col" style="--col-span: 12">
+          <div class="block-cta-wrap block-cta-wrap--left">
+            <a href="<?= $parent->url() ?>" class="block-cta-btn block-cta-btn--outline">
+              ← Torna a <?= $parent->title()->esc() ?>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   <?php endif ?>
 </div>
 
