@@ -35,6 +35,7 @@
   --border: rgba(14, 14, 14, 0.14);
   --edge: 0.875rem;
   --header-height: 3.0625rem;
+  --sticky-hero-height: clamp(18rem, calc(100svh - clamp(11.5rem, 26svh, 16rem)), 42rem);
 }
 
 html {
@@ -226,7 +227,7 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   top: 0;
   z-index: 0;
   width: 100%;
-  height: var(--hero-height, clamp(22.5rem, 48.1944vw, 43.375rem));
+  height: var(--sticky-hero-height);
   overflow: hidden;
   background-color: #000;
 }
@@ -292,6 +293,11 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   top: 0;
   z-index: 0;
   width: 100%;
+}
+
+.page-sticky-hero .block-rectangle {
+  height: var(--sticky-hero-height);
+  min-height: 0;
 }
 
 .page-scroll-sheet {
@@ -1742,6 +1748,10 @@ body.has-lightbox-open {
 }
 
 @media (max-width: 48em) {
+  :root {
+    --sticky-hero-height: clamp(16rem, calc(100svh - clamp(12rem, 32svh, 17rem)), 30rem);
+  }
+
   .site-header-inner {
     flex-wrap: wrap;
     min-height: var(--header-height, 3.0625rem);
