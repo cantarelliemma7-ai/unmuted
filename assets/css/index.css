@@ -1649,6 +1649,14 @@ body.has-lightbox-open {
   object-position: center top;
 }
 
+.page-oh-my-god-sooo-bad .page-sticky-hero .block-rectangle-overlay,
+.page-oh-my-god-sooo-bad .block-rectangle-overlay,
+.page-oh-my-god-sooo-bad .block-event-media::after,
+.page-oh-my-god-sooo-bad .block-podcast-cover::after,
+.page-oh-my-god-sooo-bad .block-product-media::after {
+  display: none;
+}
+
 .page-oh-my-god-sooo-bad [id="2c427434-001e-42bd-b38a-541456484ce7"] figure {
   width: clamp(18rem, 70%, 100%);
   margin: 0 auto;
