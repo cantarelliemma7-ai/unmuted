@@ -1265,14 +1265,14 @@ body.has-lightbox-open {
 
 .page-podcast .block-event-text-link {
   display: block;
+  color: var(--burgundy);
   text-decoration: none;
-  transition: color 0.2s ease;
 }
 
 .page-podcast .block-event-text-link:hover,
 .page-podcast .block-event-text-link:focus-visible,
 .page-podcast .block-event-text-link:active {
-  color: #2b0014;
+  color: var(--burgundy);
 }
 
 .block-cta-wrap {
