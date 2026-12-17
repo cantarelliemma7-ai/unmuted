@@ -18,7 +18,35 @@ Description: <p>Una performance audiovisiva di live coding, in cui suono e grafi
 
 ----
 
-Layout: []
+Layout:
+
+[
+    {
+        "attrs": {
+            "background": "cream",
+            "padding_x": "14px",
+            "gap": "53px",
+            "padding_y": "small"
+        },
+        "columns": [
+            {
+                "blocks": [
+                    {
+                        "content": {
+                            "text": "<p>Il 19 novembre 2026 lo Spazio RISMA di San Marino ha ospitato W—W—W, un evento di live coding in cui suono e grafica generativa prendevano forma in tempo reale attraverso la scrittura di codice.</p><p>Dopo la prima parte a cura di Davide Giorgetta e Alberto Guerra, la serata si è aperta al pubblico: studentə, comunità universitaria e cittadini hanno potuto affiancarsi, provare a programmare dal vivo e intervenire direttamente sulla musica e sui visual proiettati.</p><p>Un appuntamento della Visiting week nato dal Corso di Web Design e Multimedia A (@w_w_w_org), in collaborazione con UNIRSM Design e Usmaradio.</p>"
+                        },
+                        "id": "f58c491a-0d1f-4bf7-b32f-fedbcd05427f",
+                        "isHidden": false,
+                        "type": "text"
+                    }
+                ],
+                "id": "36b71b12-b9fd-47b1-bb33-f912c9307d80",
+                "width": "1/1"
+            }
+        ],
+        "id": "e55221f5-7e02-4397-a641-bb1442d2ad21"
+    }
+]
 
 ----
 
