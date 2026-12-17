@@ -40,7 +40,7 @@ $events = $page->uid() !== 'podcast'
   <?php if ($events->isNotEmpty()): ?>
     <section
       class="layout-row layout-row--bg-cream layout-row--py-medium events-collection-section"
-      style="--layout-px: clamp(1rem, 2.3611vw, 2.125rem); --layout-gap: clamp(1.25rem, 3.6806vw, 3.3125rem);"
+      style="--layout-px: var(--edge); --layout-gap: clamp(1.25rem, 3.6806vw, 3.3125rem);"
     >
       <div class="layout-grid">
         <div class="layout-col" style="--col-span: 12">

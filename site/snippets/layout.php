@@ -66,19 +66,19 @@ $total = count($items);
     }
 
     $bg  = (string)$layout->attrs()->background()->or('cream')->value();
-    $px  = rtrim((string)$layout->attrs()->padding_x()->or('34px')->value(), 'px');
+    $px  = rtrim((string)$layout->attrs()->padding_x()->or('14px')->value(), 'px');
     $gap = rtrim((string)$layout->attrs()->gap()->or('53px')->value(), 'px');
     $py  = (string)$layout->attrs()->padding_y()->or('medium')->value();
 
     if (!in_array($bg, ['cream', 'sky', 'burgundy', 'transparent'], true)) $bg = 'cream';
-    if (!in_array($px, ['0', '14', '34'], true)) $px = '34';
+    if (!in_array($px, ['0', '14', '34'], true)) $px = '14';
     if (!in_array($gap, ['0', '14', '34', '53'], true)) $gap = '53';
     if (!in_array($py, ['none', 'small', 'medium', 'large'], true)) $py = 'medium';
 
     $pxMap = [
       '0'  => '0',
-      '14' => 'clamp(0.75rem, 0.9722vw, 0.875rem)',
-      '34' => 'clamp(1rem, 2.3611vw, 2.125rem)',
+      '14' => 'var(--edge)',
+      '34' => 'var(--edge)',
     ];
     $gapMap = [
       '0'  => '0',

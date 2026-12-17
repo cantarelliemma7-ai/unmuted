@@ -33,7 +33,7 @@
   --sky: #6da6d0;
   --muted: #5c5a54;
   --border: rgba(14, 14, 14, 0.14);
-  --edge: clamp(0.75rem, 0.9722vw, 0.875rem);
+  --edge: 0.875rem;
   --header-height: 3.0625rem;
 }
 
@@ -471,13 +471,13 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   column-gap: clamp(1.25rem, 3.6806vw, 3.3125rem);
   row-gap: clamp(1.75rem, 3.3333vw, 3rem);
   width: 100%;
-  padding: 2rem clamp(1rem, 2.3611vw, 2.125rem);
+  padding: 2rem var(--edge);
 }
 
 .block-event-card {
   align-self: flex-start;
   width: min(100%, 26.375rem);
-  margin: 2rem 0 2rem clamp(1rem, 2.3611vw, 2.125rem);
+  margin: 2rem 0 2rem var(--edge);
   color: var(--burgundy);
 }
 
@@ -641,7 +641,7 @@ body.has-lightbox-open {
    ========================================= */
 .home-text-section {
   width: 100%;
-  padding: clamp(3rem, 8.75vw, 7.875rem) clamp(1rem, 1.6667vw, 1.5rem) clamp(2.5rem, 5.5556vw, 5rem) clamp(1rem, 7.0139vw, 6.3125rem);
+  padding: clamp(3rem, 8.75vw, 7.875rem) var(--edge) clamp(2.5rem, 5.5556vw, 5rem);
 }
 
 .home-text {
@@ -780,8 +780,8 @@ body.has-lightbox-open {
 
 .layout-row {
   width: 100%;
-  padding-left: var(--layout-px, clamp(1rem, 2.3611vw, 2.125rem));
-  padding-right: var(--layout-px, clamp(1rem, 2.3611vw, 2.125rem));
+  padding-left: var(--layout-px, var(--edge));
+  padding-right: var(--layout-px, var(--edge));
 }
 
 .layout-row--bg-cream {
@@ -1437,7 +1437,7 @@ body.has-lightbox-open {
 
 .obys-products-meta {
   width: 100%;
-  padding: 0 clamp(1rem, 2.3611vw, 2.125rem);
+  padding: 0 var(--edge);
 }
 
 .obys-meta-rule {
@@ -1588,7 +1588,7 @@ body.has-lightbox-open {
 .page-risma .layout-row--bg-sky .block-rectangle-content,
 .page-podcast .layout-row--bg-sky .block-rectangle-content,
 .page-about .layout-row--bg-sky .block-rectangle-content {
-  padding: clamp(1.25rem, 2.3611vw, 2.125rem);
+  padding: clamp(1.25rem, 2.3611vw, 2.125rem) var(--edge);
   gap: clamp(0.875rem, 1.5vw, 1.5rem);
   align-items: center;
 }
@@ -1610,7 +1610,7 @@ body.has-lightbox-open {
 
 .page-about .layout-row--bg-cream {
   --about-space: clamp(1.5rem, 5.5vw, 5rem);
-  padding: var(--about-space) var(--about-space) 0;
+  padding: var(--about-space) var(--edge) 0;
 }
 
 .page-about .layout-row--bg-cream:last-child {

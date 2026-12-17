@@ -24,12 +24,12 @@ settings:
     padding_x:
       label: Margini laterali
       type: select
-      default: 34px
+      default: 14px
       width: 1/2
       options:
         0px: "Nessuno (tutta larghezza 0px)"
-        14px: "Stretto (14px)"
-        34px: "Griglia card (34px)"
+        14px: "Standard (14px)"
+        34px: "Griglia card (14px)"
     gap:
       label: Distanza tra colonne
       type: select
