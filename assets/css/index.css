@@ -1009,6 +1009,17 @@ body.has-lightbox-open {
   line-height: 1.2;
 }
 
+.block-podcast-text h1,
+.block-podcast-text h2,
+.block-podcast-text h3,
+.block-podcast-text p {
+  font-size: inherit;
+  font-weight: inherit;
+  font-variation-settings: inherit;
+  line-height: inherit;
+  margin: 0;
+}
+
 .block-podcast-meta {
   display: flex;
   flex-wrap: wrap;

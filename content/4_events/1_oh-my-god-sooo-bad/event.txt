@@ -22,7 +22,7 @@ Cover: - 'file://3npkydigbq2yacos'
 
 ----
 
-Description: <h2>Nell’Aula Magna, (S)coinquiline e Unmuted hanno portato una puntata di podcast direttamente in università, ricreando un pezzetto di casa e mostrando la vera quotidianità di tre fuorisede.</h2>
+Description: <p>Nell’Aula Magna, (S)coinquiline e Unmuted hanno portato una puntata di podcast direttamente in università, ricreando un pezzetto di casa e mostrando la vera quotidianità di tre fuorisede.</p>
 
 ----
 
