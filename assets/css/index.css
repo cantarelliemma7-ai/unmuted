@@ -182,10 +182,6 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   list-style: none;
 }
 
-.site-nav li[data-nav-clone] {
-  display: none;
-}
-
 .site-nav a {
   display: flex;
   flex-direction: column;
@@ -1810,15 +1806,13 @@ body.has-lightbox-open {
     flex-direction: row;
     flex-wrap: nowrap;
     align-items: center;
-    justify-content: flex-start;
-    gap: 2rem;
+    justify-content: space-between;
+    gap: 1.5rem;
     width: max-content;
     min-width: 100%;
   }
 
-  .site-nav li,
-  .site-nav li[data-nav-clone] {
-    display: block;
+  .site-nav li {
     flex: 0 0 auto;
     width: auto;
   }
