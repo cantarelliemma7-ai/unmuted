@@ -1823,16 +1823,24 @@ body.has-lightbox-open {
     width: auto;
   }
 
-  .site-nav li[data-nav-clone] {
-  display: none;
-}
-
-.site-nav a {
+  .site-nav a {
     align-items: center;
     padding: 0.375rem 0;
     font-size: 1rem;
     white-space: nowrap;
     transform-origin: center;
+    transition: none;
+  }
+
+  .site-nav a::after {
+    display: none;
+  }
+
+  .site-nav a:hover,
+  .site-nav a:focus-visible {
+    font-weight: 450;
+    font-variation-settings: "wght" 450, "slnt" 0;
+    transform: none;
   }
 
   .block-rectangle-title {
