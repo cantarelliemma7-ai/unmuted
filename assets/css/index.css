@@ -1643,6 +1643,24 @@ body.has-lightbox-open {
   object-position: center 22%;
 }
 
+@media (min-width: 48.0625em) {
+  .template-event {
+    --sticky-hero-height: clamp(15rem, calc(100svh - clamp(17rem, 38svh, 24rem)), 32rem);
+  }
+}
+
+.template-event .page-scroll-sheet > .layout-row:first-child {
+  padding-top: clamp(1rem, 1.6667vw, 1.5rem);
+}
+
+.template-event .page-scroll-sheet > .layout-row:first-child .layout-col {
+  gap: 0.75rem;
+}
+
+.template-event .block-section-title--wide-black {
+  font-size: clamp(2rem, 5.5vw, 5rem);
+}
+
 .page-podcast-episodio-1 .page-sticky-hero .block-rectangle.has-media,
 .page-oh-my-god-sooo-bad .page-sticky-hero .block-rectangle.has-media {
   background-color: #64002f;
