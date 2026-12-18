@@ -1655,20 +1655,20 @@ body.has-lightbox-open {
 }
 
 @media (min-width: 48.0625em) {
-  .template-event {
+  .template-event.parent-podcast {
     --sticky-hero-height: clamp(17rem, calc(100svh - clamp(13rem, 30svh, 19rem)), 37rem);
   }
 }
 
-.template-event .page-scroll-sheet > .layout-row:first-child {
+.template-event.parent-podcast .page-scroll-sheet > .layout-row:first-child {
   padding-top: clamp(1rem, 1.6667vw, 1.5rem);
 }
 
-.template-event .page-scroll-sheet > .layout-row:first-child .layout-col {
+.template-event.parent-podcast .page-scroll-sheet > .layout-row:first-child .layout-col {
   gap: 0.75rem;
 }
 
-.template-event .block-section-title--wide-black {
+.template-event.parent-podcast .block-section-title--wide-black {
   font-size: clamp(2rem, 5.5vw, 5rem);
 }
 
