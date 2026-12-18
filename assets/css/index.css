@@ -381,13 +381,13 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
 }
 
 .block-rectangle-content {
-  --rect-pad-y: clamp(1.75rem, 3.2vw, 3rem);
+  --rect-pad-y: var(--edge);
   position: relative;
   z-index: 2;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  gap: calc(var(--rect-pad-y) / 2);
+  gap: clamp(0.875rem, 1.6vw, 1.5rem);
   flex: 1;
   width: 100%;
   padding: var(--rect-pad-y) var(--edge);
@@ -1311,7 +1311,7 @@ body.has-lightbox-open {
 }
 
 .layout-row--bg-sky .block-cta-wrap {
-  padding: 0 var(--edge) clamp(1.5rem, 2.5vw, 2.25rem);
+  padding: 0 var(--edge) var(--edge);
 }
 
 .layout-row--bg-sky .block-cta-btn {
