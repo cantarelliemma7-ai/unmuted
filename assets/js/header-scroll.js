@@ -36,6 +36,51 @@
     }, { passive: true });
   }
 
+  // Horizontal drag-to-scroll on mobile nav bar (native touch scroll works automatically)
+  if (nav) {
+    let isPointerDown = false;
+    let hasDragged = false;
+    let startX = 0;
+    let startScrollLeft = 0;
+
+    nav.addEventListener('pointerdown', (e) => {
+      if (e.pointerType === 'touch' || window.innerWidth > 768) return;
+      if (nav.scrollWidth <= nav.clientWidth) return;
+      isPointerDown = true;
+      hasDragged = false;
+      startX = e.clientX;
+      startScrollLeft = nav.scrollLeft;
+      nav.classList.add('is-dragging');
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (!isPointerDown) return;
+      const dx = e.clientX - startX;
+      if (Math.abs(dx) > 4) {
+        hasDragged = true;
+      }
+      if (hasDragged) {
+        nav.scrollLeft = startScrollLeft - dx;
+      }
+    });
+
+    const endDrag = () => {
+      if (!isPointerDown) return;
+      isPointerDown = false;
+      nav.classList.remove('is-dragging');
+    };
+
+    window.addEventListener('pointerup', endDrag);
+    window.addEventListener('pointercancel', endDrag);
+
+    nav.addEventListener('click', (e) => {
+      if (hasDragged) {
+        e.preventDefault();
+        hasDragged = false;
+      }
+    }, true);
+  }
+
   // Reveal burgundy bar over hero as the user approaches the content sheet below
   const hero = document.querySelector('.home-hero-stage, .page-sticky-hero');
   if (!hero) return;

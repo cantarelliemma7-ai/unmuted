@@ -16,6 +16,13 @@ $headerStyles = [
 <body class="template-<?= esc($page->template()->name(), 'attr') ?> page-<?= esc($page->uid(), 'attr') ?>">
   <header class="site-header has-rect-bg" style="<?= implode('; ', $headerStyles) ?>">
     <div class="site-header-inner">
+      <a class="site-mobile-wordmark" href="<?= $site->url() ?>" aria-label="<?= $site->title()->esc() ?>">
+        <?php snippet('unmuted-wordmark', [
+          'variant' => 'mobile-header',
+          'label'   => $site->title()->esc(),
+        ]) ?>
+      </a>
+
       <?php if (!$page->isHomePage()): ?>
         <a class="site-brand" href="<?= $site->url() ?>" aria-label="<?= $site->title()->esc() ?>">
           <?php if ($logo = $site->logo()->toFile()): ?>
