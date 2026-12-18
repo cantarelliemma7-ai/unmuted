@@ -1645,7 +1645,7 @@ body.has-lightbox-open {
 
 @media (min-width: 48.0625em) {
   .template-event {
-    --sticky-hero-height: clamp(15rem, calc(100svh - clamp(17rem, 38svh, 24rem)), 32rem);
+    --sticky-hero-height: clamp(17rem, calc(100svh - clamp(13rem, 30svh, 19rem)), 37rem);
   }
 }
 
