@@ -4,10 +4,10 @@
 $image      = $block->image()->toFile();
 $popupImage = $block->popup_image()->toFile();
 $linkUrl    = $block->link()->isNotEmpty() ? $block->link()->toUrl() : null;
-$isDateTop  = page()->uid() === 'podcast';
+$isPodcast  = page()->uid() === 'podcast';
 
 // Fallback: if no explicit link is set on Podcast cards, automatically link to the matching child episode page.
-if (!$linkUrl && $isDateTop && $block->title()->isNotEmpty()) {
+if (!$linkUrl && $isPodcast && $block->title()->isNotEmpty()) {
   $needle = mb_strtolower(trim((string)$block->title()->value()));
   foreach (page()->children()->listed() as $child) {
     if (mb_strtolower(trim((string)$child->title()->value())) === $needle) {
@@ -23,12 +23,6 @@ $lightboxAttr = $popupImage
   : '';
 ?>
 <article class="block-event-card block-event-card--custom">
-  <?php if ($isDateTop && $block->date()->isNotEmpty()): ?>
-    <div class="block-event-top-meta">
-      <span class="block-event-date"><?= $block->date()->esc() ?></span>
-    </div>
-  <?php endif ?>
-
   <?php if ($image): ?>
     <?php if ($targetHref): ?>
       <a href="<?= esc($targetHref, 'attr') ?>" class="block-event-media"<?= $lightboxAttr ?>>
@@ -62,13 +56,13 @@ $lightboxAttr = $popupImage
           <?php endif ?>
         </h3>
       <?php endif ?>
-      <?php if (!$isDateTop && $block->date()->isNotEmpty()): ?>
+      <?php if ($block->date()->isNotEmpty()): ?>
         <span class="block-event-date"><?= $block->date()->esc() ?></span>
       <?php endif ?>
     </div>
 
     <?php if ($block->description()->isNotEmpty()): ?>
-      <?php if ($isDateTop && $targetHref): ?>
+      <?php if ($isPodcast && $targetHref): ?>
         <a href="<?= esc($targetHref, 'attr') ?>" class="block-event-text block-event-text-link"<?= $lightboxAttr ?>><?= $block->description() ?></a>
       <?php else: ?>
         <div class="block-event-text"><?= $block->description() ?></div>

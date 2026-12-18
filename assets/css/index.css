@@ -1619,13 +1619,15 @@ body.has-lightbox-open {
   font-size: clamp(1.75rem, 4.8611vw, 4.375rem);
 }
 
-.page-risma .layout-col .block-event-card {
+.page-risma .layout-col .block-event-card,
+.page-podcast .layout-col .block-event-card {
   display: flex;
   flex-direction: column;
   height: 100%;
 }
 
-.page-risma .block-event-header {
+.page-risma .block-event-header,
+.page-podcast .block-event-header {
   align-items: flex-start;
   min-height: clamp(3rem, 4.6vw, 4.125rem);
 }
@@ -1961,7 +1963,8 @@ body.has-lightbox-open {
     justify-content: center;
   }
 
-  .page-risma .block-event-header {
+  .page-risma .block-event-header,
+  .page-podcast .block-event-header {
     min-height: 0;
   }
 }
