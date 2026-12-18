@@ -27,7 +27,7 @@ Layout:
                             "link": "",
                             "text": "",
                             "image": [
-                                "file://iunzqfsau6c0hchf"
+                                "file://ugenbctshkcv1frc"
                             ]
                         },
                         "id": "6b38d10f-8ced-4a1f-9e56-44d08118d86c",

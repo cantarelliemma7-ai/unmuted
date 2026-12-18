@@ -124,7 +124,7 @@ Layout:
                             "date": "19/11",
                             "location": "",
                             "link": "page://re1livecoding001",
-                            "description": "<p>Una performance audiovisiva di live coding, in cui suono e grafica generativa hanno preso forma e sono stati modificati in tempo reale.</p>"
+                            "description": "<p>Il 19 novembre 2026 lo Spazio RISMA di San Marino ha ospitato W—W—W, un evento di live coding in cui suono e grafica generativa prendevano forma in tempo reale attraverso la scrittura di codice.</p><p></p>"
                         },
                         "id": "dfddf5bf-adf8-4769-a261-c76006367f17",
                         "isHidden": false,
@@ -146,7 +146,7 @@ Layout:
                             "date": "16/11",
                             "location": "",
                             "link": "page://re2designchild02",
-                            "description": "<p>Giorgio Camuffo è stato ospite di RISMA per un incontro dedicato al rapporto tra design, infanzia, educazione e immaginazione, moderato da Elena Brigi</p>"
+                            "description": "<p>Lunedì 16 novembre 2026 lo spazio RISMA di San Marino ha ospitato Giorgio Camuffo per un incontro dedicato al progetto per l'infanzia, a partire dal suo libro Design for Children e da altre pubblicazioni come Macchine da disegno, Progettare per bambini e Le macchine del maestro Paolini.</p>"
                         },
                         "id": "27796127-0ba4-45bf-86e8-103167777685",
                         "isHidden": false,
@@ -168,7 +168,7 @@ Layout:
                             "date": "09/11",
                             "location": "",
                             "link": "page://re3swagarisma003",
-                            "description": "<p>Al termine della tavola rotonda prevista per i Workshop Autunnali, i partecipanti si sono spostati presso Risma per un momento informale di confronto e aperitivo tra colleghi, sulle note del set di Swag Marino.</p>"
+                            "description": "<p>Mercoledì 9 settembre 2026, subito dopo la tavola rotonda dei Workshop Autunnali – Tracce Erranti, la serata si è spostata allo Spazio RISMA per un aperitivo aperto a tutta la comunità universitaria.</p>"
                         },
                         "id": "30cbabbb-43e8-41eb-b2fb-bc9d84ccb2ba",
                         "isHidden": false,
