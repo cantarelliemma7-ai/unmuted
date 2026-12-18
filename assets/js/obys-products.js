@@ -27,8 +27,10 @@
     let rafId = null;
     let isPointerDown = false;
     let isDragging = false;
+    let dragAxis = null;
     let activePointerId = null;
     let dragStartX = 0;
+    let dragStartY = 0;
     let dragStartTarget = 0;
     let lastDragX = 0;
     let dragVelocity = 0;
@@ -163,23 +165,23 @@
       }
     };
 
-    // Wheel scrolling with cursor over the strip drives infinite horizontal motion
+    // Only horizontal trackpad/wheel scrolling drives the strip; vertical scrolling scrolls the page normally
     viewport.addEventListener('wheel', (e) => {
-      const delta = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
-      if (delta === 0) return;
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) || e.deltaX === 0) return;
       e.preventDefault();
-      targetX -= delta * 1.15;
+      targetX -= e.deltaX * 1.15;
       startLoop();
     }, { passive: false });
 
-    // Pointer / mouse / touch drag with momentum (only capture pointer once dragged > 6px
-    // so normal clicks on product <a> links navigate directly to the product detail page)
+    // Pointer / mouse / touch drag with momentum (horizontal axis only — vertical swipes scroll the page)
     viewport.addEventListener('pointerdown', (e) => {
       if (e.button !== 0 && e.pointerType === 'mouse') return;
       isPointerDown = true;
       isDragging = false;
+      dragAxis = null;
       activePointerId = e.pointerId;
       dragStartX = e.clientX;
+      dragStartY = e.clientY;
       lastDragX = e.clientX;
       dragStartTarget = targetX;
       dragVelocity = 0;
@@ -187,9 +189,16 @@
     });
 
     viewport.addEventListener('pointermove', (e) => {
-      if (!isPointerDown) return;
+      if (!isPointerDown || dragAxis === 'y') return;
       const dx = e.clientX - dragStartX;
-      if (!isDragging && Math.abs(dx) > 6) {
+      const dy = e.clientY - dragStartY;
+      if (dragAxis === null) {
+        if (Math.abs(dx) <= 6 && Math.abs(dy) <= 6) return;
+        if (Math.abs(dy) >= Math.abs(dx)) {
+          dragAxis = 'y';
+          return;
+        }
+        dragAxis = 'x';
         isDragging = true;
         suppressNextClick = true;
         if (activePointerId !== null) {
@@ -214,6 +223,7 @@
       }
       isPointerDown = false;
       isDragging = false;
+      dragAxis = null;
       activePointerId = null;
     };
 
