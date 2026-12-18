@@ -231,7 +231,7 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   top: 0;
   z-index: 0;
   width: 100%;
-  height: var(--sticky-hero-height);
+  height: var(--hero-height, clamp(22.5rem, 48.1944vw, 43.375rem));
   overflow: hidden;
   background-color: #000;
 }
@@ -298,11 +298,6 @@ body:has(.home-hero-stage, .page-sticky-hero) .site-header.is-menu-open {
   top: 0;
   z-index: 0;
   width: 100%;
-}
-
-.page-sticky-hero .block-rectangle {
-  height: var(--sticky-hero-height);
-  min-height: 0;
 }
 
 .page-scroll-sheet {
@@ -1655,8 +1650,9 @@ body.has-lightbox-open {
 }
 
 @media (min-width: 48.0625em) {
-  .template-event.parent-podcast {
-    --sticky-hero-height: clamp(17rem, calc(100svh - clamp(13rem, 30svh, 19rem)), 37rem);
+  .template-event.parent-podcast .page-sticky-hero .block-rectangle {
+    height: clamp(17rem, calc(100svh - clamp(13rem, 30svh, 19rem)), 37rem);
+    min-height: 0;
   }
 }
 
