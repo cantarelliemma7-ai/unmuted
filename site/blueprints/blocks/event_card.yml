@@ -28,6 +28,11 @@ fields:
     type: text
     placeholder: "es. 19/11 oppure 25/05/2026"
     width: 1/3
+  role:
+    label: Ruolo / Sottotitolo (opzionale)
+    type: text
+    placeholder: "es. Social Media Manager"
+    width: 1/2
   location:
     label: Luogo / Tag (opzionale)
     type: text
@@ -40,7 +45,7 @@ fields:
       - page
       - url
       - anchor
-    width: 1/2
+    width: 1/1
   description:
     label: Descrizione
     type: writer

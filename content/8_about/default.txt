@@ -93,9 +93,10 @@ Layout:
                             "popup_image": [],
                             "title": "Emma Cantarelli",
                             "date": "",
+                            "role": "Social Media Manager",
                             "location": "",
                             "link": "",
-                            "description": "<p>Social Media Manager - Gestisce la comunicazione e i contenuti digitali. </p>"
+                            "description": "<p>Gestisce la comunicazione e i contenuti digitali.</p>"
                         },
                         "id": "a1000003-0001-4000-8000-000000000001",
                         "isHidden": false,
@@ -115,9 +116,10 @@ Layout:
                             "popup_image": [],
                             "title": "Leonida Cobo",
                             "date": "",
+                            "role": "Art Director",
                             "location": "",
                             "link": "",
-                            "description": "<p>Art Director - Coordina lo stile creativo e definisce la direzione visiva del progetto.</p>"
+                            "description": "<p>Coordina lo stile creativo e definisce la direzione visiva del progetto.</p>"
                         },
                         "id": "a1000003-0002-4000-8000-000000000002",
                         "isHidden": false,
@@ -137,9 +139,10 @@ Layout:
                             "popup_image": [],
                             "title": "Sara Gattei",
                             "date": "",
+                            "role": "Web Designer",
                             "location": "",
                             "link": "",
-                            "description": "<p>Web Designer - Progetta la struttura e l'aspetto grafico del sito. </p>"
+                            "description": "<p>Progetta la struttura e l'aspetto grafico del sito.</p>"
                         },
                         "id": "a1000003-0003-4000-8000-000000000003",
                         "isHidden": false,
@@ -170,9 +173,10 @@ Layout:
                             "popup_image": [],
                             "title": "Anne-Marie-Denise Popescu",
                             "date": "",
+                            "role": "Graphic Designer",
                             "location": "",
                             "link": "",
-                            "description": "<p>Graphic Designer-Si occupa della progettazione grafica e della cura dell'identità visiva.</p>"
+                            "description": "<p>Si occupa della progettazione grafica e della cura dell'identità visiva.</p>"
                         },
                         "id": "a1000004-0001-4000-8000-000000000001",
                         "isHidden": false,
@@ -190,11 +194,12 @@ Layout:
                                 "file://l5owonsbp9z31wdq"
                             ],
                             "popup_image": [],
-                            "title": " Nicole Puleo",
+                            "title": "Nicole Puleo",
                             "date": "",
+                            "role": "Content Creator",
                             "location": "",
                             "link": "",
-                            "description": "<p>Content Creator - Si occupa della creazione dei testi e dei contenuti</p>"
+                            "description": "<p>Si occupa della creazione dei testi e dei contenuti.</p>"
                         },
                         "id": "a1000004-0002-4000-8000-000000000002",
                         "isHidden": false,
@@ -214,9 +219,10 @@ Layout:
                             "popup_image": [],
                             "title": "Flavia Terracciano",
                             "date": "",
+                            "role": "Researcher",
                             "location": "",
                             "link": "",
-                            "description": "<p>Researcher - Cura la ricerca e la raccolta delle informazioni.</p>"
+                            "description": "<p>Cura la ricerca e la raccolta delle informazioni.</p>"
                         },
                         "id": "a1000004-0003-4000-8000-000000000003",
                         "isHidden": false,

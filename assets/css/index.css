@@ -643,6 +643,17 @@ body.has-lightbox-open {
   color: var(--burgundy);
 }
 
+.block-event-role {
+  margin: 0 0 0.375rem;
+  text-align: left;
+  font-family: "HAL Four Grotesk", sans-serif;
+  font-size: clamp(0.875rem, 1.1806vw, 1.0625rem);
+  font-weight: 700;
+  font-variation-settings: "wght" 700, "slnt" 0;
+  line-height: 1.2;
+  color: var(--burgundy);
+}
+
 .block-event-text {
   width: 100%;
   text-align: left;
@@ -1730,6 +1741,10 @@ body.has-lightbox-open {
 
 .page-about .block-event-media::after {
   display: none;
+}
+
+.page-about .block-event-header {
+  margin-bottom: 0.25rem;
 }
 
 .obys-nav-btn {

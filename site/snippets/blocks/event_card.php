@@ -61,6 +61,10 @@ $lightboxAttr = $popupImage
       <?php endif ?>
     </div>
 
+    <?php if ($block->role()->isNotEmpty()): ?>
+      <p class="block-event-role"><?= $block->role()->esc() ?></p>
+    <?php endif ?>
+
     <?php if ($block->description()->isNotEmpty()): ?>
       <?php if ($isPodcast && $targetHref): ?>
         <a href="<?= esc($targetHref, 'attr') ?>" class="block-event-text block-event-text-link"<?= $lightboxAttr ?>><?= $block->description() ?></a>
